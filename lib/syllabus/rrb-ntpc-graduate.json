@@ -1,0 +1,2324 @@
+{
+ "exam": "rrb-ntpc-graduate",
+ "papers": 11,
+ "questions": 1100,
+ "generated": "2026-11-27",
+ "subjects": [
+  {
+   "key": "maths",
+   "name": "Quantitative Aptitude",
+   "questions": 330,
+   "perPaper": 30,
+   "topics": [
+    {
+     "key": "algebra",
+     "name": "Algebra",
+     "questions": 34,
+     "chapters": [
+      {
+       "name": "Quadratic Equations",
+       "questions": 11,
+       "papers": 11,
+       "learn": [
+        "Find roots by factorising",
+        "Equal roots: discriminant b² − 4ac = 0",
+        "Common roots between two quadratics (proportional coefficients)",
+        "Form a quadratic from its roots; minimum at x = −b/2a"
+       ]
+      },
+      {
+       "name": "Algebraic Identities",
+       "questions": 10,
+       "papers": 10,
+       "learn": [
+        "x + 1/x and x − 1/x forms to find x² + 1/x², x³ ± 1/x³",
+        "(a ± b)², (a + b)³, a³ ± b³ expansions",
+        "a³ + b³ + c³ − 3abc and the a + b + c = 0 case"
+       ],
+       "note": "Asked in almost every paper."
+      },
+      {
+       "name": "Linear Equations",
+       "questions": 7,
+       "papers": 7,
+       "learn": [
+        "Form and solve one-variable equations from words",
+        "Two and three equations in two or three unknowns",
+        "Consistency: unique, infinite or no solutions"
+       ]
+      },
+      {
+       "name": "Problems on Ages",
+       "questions": 6,
+       "papers": 6,
+       "learn": [
+        "Form equations from present, past and future ages",
+        "Age ratios now and after n years",
+        "Ages from group averages"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "ratio-proportion",
+     "name": "Ratio Proportion",
+     "questions": 33,
+     "chapters": [
+      {
+       "name": "Ratio and Proportion",
+       "questions": 29,
+       "papers": 11,
+       "learn": [
+        "Third (b²/a), fourth (bc/a) and mean (√ab) proportional",
+        "Dividing a total in a ratio; coins and purchases in a ratio",
+        "Combining ratios; ratio after adding or subtracting a number",
+        "Provisions: men × days constant; direct and inverse variation",
+        "Comparing ratios as decimals"
+       ],
+       "note": "The most asked maths chapter in RRB NTPC."
+      },
+      {
+       "name": "Partnership",
+       "questions": 4,
+       "papers": 4,
+       "learn": [
+        "Profit shared in ratio of capital × time",
+        "Partner joining or withdrawing midway"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "profit-loss-discount",
+     "name": "Profit Loss Discount",
+     "questions": 32,
+     "chapters": [
+      {
+       "name": "Profit and Loss",
+       "questions": 20,
+       "papers": 11,
+       "learn": [
+        "Find CP from SP and gain or loss %",
+        "Overall profit or loss on two items",
+        "Selling n items at the cost of m; dozen-based buying and selling",
+        "False weights and dishonest dealer",
+        "Comparing discount schemes and successive resales"
+       ],
+       "note": "One of the most asked maths chapters."
+      },
+      {
+       "name": "Discount and Marked Price",
+       "questions": 12,
+       "papers": 9,
+       "learn": [
+        "MP × (1 − d) = CP × (1 + p)",
+        "Successive discounts and their single equivalent",
+        "Markup then discount to find profit %"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "simplification",
+     "name": "Simplification",
+     "questions": 28,
+     "chapters": [
+      {
+       "name": "BODMAS Simplification",
+       "questions": 19,
+       "papers": 11,
+       "learn": [
+        "BODMAS order including 'of' and vinculum",
+        "Fractions, decimals, negatives and square roots in one expression"
+       ],
+       "note": "Easy marks; asked in almost every paper."
+      },
+      {
+       "name": "Surds and Indices",
+       "questions": 9,
+       "papers": 8,
+       "learn": [
+        "Laws of exponents; equate powers of the same base",
+        "Square, cube, fourth roots of perfect powers",
+        "Simplifying √x − 1/√x type surds"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "mensuration",
+     "name": "Mensuration",
+     "questions": 26,
+     "chapters": [
+      {
+       "name": "Area and Perimeter of Plane Figures",
+       "questions": 10,
+       "papers": 8,
+       "learn": [
+        "Regular hexagon area (3√3/2)a²; equilateral triangle (√3/4)a²",
+        "Heron's formula",
+        "Circle area, circumference and sector area",
+        "Splitting a quadrilateral into triangles"
+       ]
+      },
+      {
+       "name": "Cone and Frustum",
+       "questions": 7,
+       "papers": 6,
+       "learn": [
+        "Volume ⅓πr²h, CSA πrl, TSA πr(l + r)",
+        "Largest cone in a cube; cone from rotating a right triangle",
+        "Similar cones: volume scales as cube"
+       ]
+      },
+      {
+       "name": "Sphere and Hemisphere",
+       "questions": 4,
+       "papers": 4,
+       "learn": [
+        "Sphere surface 4πr²; hemisphere volume (2/3)πr³, TSA 3πr²",
+        "Melting and recasting keeps volume equal"
+       ]
+      },
+      {
+       "name": "Cube and Cuboid",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "TSA 2(lb + bh + hl); four walls and ceiling",
+        "Volumes of composite solids"
+       ]
+      },
+      {
+       "name": "Cylinder",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "CSA 2πrh and TSA 2πr(h + r)",
+        "Cutting cylinders from a cube and costing"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "percentage",
+     "name": "Percentage",
+     "questions": 24,
+     "chapters": [
+      {
+       "name": "Percentage",
+       "questions": 9,
+       "papers": 7,
+       "learn": [
+        "Form equations from percentage statements",
+        "Exam marks: maximum marks from a shortfall",
+        "If A is r% more than B, B is r/(100 + r) less than A"
+       ]
+      },
+      {
+       "name": "Income, Expenditure and Savings",
+       "questions": 8,
+       "papers": 7,
+       "learn": [
+        "Savings = income − expenditure as a percentage",
+        "Find the whole income from the savings or spent percentage"
+       ]
+      },
+      {
+       "name": "Successive Change and Population Growth",
+       "questions": 7,
+       "papers": 6,
+       "learn": [
+        "Net effect of successive changes (e.g. −16% then +10% = −7.6%)",
+        "Population growth and depreciation: P(1 ± r)ⁿ, past value = present ÷ (1 + r)ⁿ"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "time-speed-distance",
+     "name": "Time Speed Distance",
+     "questions": 22,
+     "chapters": [
+      {
+       "name": "Speed, Time and Distance",
+       "questions": 11,
+       "papers": 8,
+       "learn": [
+        "Average speed = total distance ÷ total time; round trips",
+        "Required speed for remaining distance",
+        "Time inversely proportional to speed",
+        "Meeting on a circular track"
+       ]
+      },
+      {
+       "name": "Boats and Streams",
+       "questions": 7,
+       "papers": 6,
+       "learn": [
+        "Downstream b + s, upstream b − s",
+        "Still-water and stream speed from the two"
+       ]
+      },
+      {
+       "name": "Problems on Trains",
+       "questions": 4,
+       "papers": 4,
+       "learn": [
+        "Train crossing a bridge covers its own length plus the bridge",
+        "Relative speed in same and opposite directions"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "statistics",
+     "name": "Statistics",
+     "questions": 22,
+     "chapters": [
+      {
+       "name": "Mean, Median and Mode",
+       "questions": 22,
+       "papers": 11,
+       "learn": [
+        "Mode = 3 Median − 2 Mean",
+        "Mean of grouped data Σfx/Σf, including a missing frequency",
+        "Grouped mode formula l + h(f1 − f0)/(2f1 − f0 − f2)",
+        "Median for odd and even counts"
+       ],
+       "note": "Asked far more than in SSC; learn the grouped-data formulas."
+      }
+     ]
+    },
+    {
+     "key": "average",
+     "name": "Average",
+     "questions": 21,
+     "chapters": [
+      {
+       "name": "Average",
+       "questions": 21,
+       "papers": 11,
+       "learn": [
+        "Average = sum ÷ count; missing value = total − known",
+        "Weighted and combined average of groups",
+        "Change in average when values are added, removed, corrected or multiplied",
+        "Averages of first n natural, even, prime numbers"
+       ],
+       "note": "One of the most asked maths chapters."
+      }
+     ]
+    },
+    {
+     "key": "interest",
+     "name": "Interest",
+     "questions": 21,
+     "chapters": [
+      {
+       "name": "Simple Interest",
+       "questions": 11,
+       "papers": 11,
+       "learn": [
+        "SI = PRT/100 and finding P, R or T",
+        "Rate for a sum to become n times",
+        "Difference in SI on different principals"
+       ],
+       "note": "Asked in almost every paper."
+      },
+      {
+       "name": "Compound Interest",
+       "questions": 10,
+       "papers": 10,
+       "learn": [
+        "A = P(1 + r/100)ⁿ; half-yearly and quarterly compounding",
+        "CI − SI for 2 years = P(r/100)²",
+        "Dividing a sum so amounts are equal after different periods"
+       ],
+       "note": "Asked in almost every paper."
+      }
+     ]
+    },
+    {
+     "key": "time-work",
+     "name": "Time Work",
+     "questions": 21,
+     "chapters": [
+      {
+       "name": "Time and Work",
+       "questions": 11,
+       "papers": 11,
+       "learn": [
+        "Add work rates; one person's rate = combined − others",
+        "Work on alternate days or hours",
+        "Someone leaves midway",
+        "Man-days and machine-hours scaling"
+       ]
+      },
+      {
+       "name": "Pipes and Cisterns",
+       "questions": 10,
+       "papers": 10,
+       "learn": [
+        "Net rate = filling rates − emptying rates",
+        "Leaks and pipes that cancel out",
+        "Finding one pipe's time from combined time"
+       ],
+       "note": "Asked in almost every paper."
+      }
+     ]
+    },
+    {
+     "key": "geometry",
+     "name": "Geometry",
+     "questions": 18,
+     "chapters": [
+      {
+       "name": "Lines, Angles and Polygons",
+       "questions": 6,
+       "papers": 5,
+       "learn": [
+        "Supplementary and co-interior angles with parallel lines",
+        "Polygon angle sums: (n − 2) × 180° and exterior sum 360°"
+       ]
+      },
+      {
+       "name": "Circles and Tangents",
+       "questions": 5,
+       "papers": 5,
+       "learn": [
+        "Perpendicular from centre bisects a chord",
+        "Angles subtended by arcs; cyclic quadrilateral exterior angle",
+        "Alternate segment theorem"
+       ]
+      },
+      {
+       "name": "Triangles and Similarity",
+       "questions": 4,
+       "papers": 4,
+       "learn": [
+        "Areas of similar triangles vary as squares of sides",
+        "Pythagoras for sides and area",
+        "Incentre angle ∠BIC = 90° + A/2"
+       ]
+      },
+      {
+       "name": "Quadrilaterals",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "Properties of parallelogram, rhombus, square diagonals",
+        "Rhombus side from diagonals",
+        "Trapezium angle and midpoint results"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "number-system",
+     "name": "Number System",
+     "questions": 17,
+     "chapters": [
+      {
+       "name": "LCM and HCF",
+       "questions": 11,
+       "papers": 11,
+       "learn": [
+        "Product of two numbers = LCM × HCF",
+        "Largest container or same-remainder divisor: HCF (of differences)",
+        "Bells and events coinciding: LCM; least number = LCM + remainder",
+        "Numbers in a ratio: LCM = HCF × product of ratio terms"
+       ],
+       "note": "Asked in almost every paper."
+      },
+      {
+       "name": "Decimals, Fractions and Number Basics",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "Recurring decimals to fractions",
+        "Shifting decimal places in products",
+        "Reversing two-digit numbers changes them by 9 × digit difference"
+       ]
+      },
+      {
+       "name": "Divisibility Rules",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "Rules for 4 (last two digits), 9 (digit sum), 6 and 24 (co-prime factors)",
+        "Finding a missing digit or appended digit for divisibility"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "trigonometry",
+     "name": "Trigonometry",
+     "questions": 11,
+     "chapters": [
+      {
+       "name": "Heights and Distances",
+       "questions": 6,
+       "papers": 6,
+       "learn": [
+        "Height = distance × tan(elevation); 45° means height = distance",
+        "Kite string and line-of-sight with sine",
+        "30-60-90 triangle side ratios"
+       ]
+      },
+      {
+       "name": "Trigonometric Identities",
+       "questions": 5,
+       "papers": 5,
+       "learn": [
+        "sin² + cos² = 1, sec² − tan² = 1, cosec² − cot² = 1",
+        "Simplifying expressions to a single ratio"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "reasoning",
+   "name": "Reasoning",
+   "questions": 330,
+   "perPaper": 30,
+   "topics": [
+    {
+     "key": "seating-arrangement",
+     "name": "Seating Arrangement",
+     "questions": 52,
+     "chapters": [
+      {
+       "name": "Circular Seating Arrangement",
+       "questions": 19,
+       "papers": 11,
+       "learn": [
+        "People around a circular table facing the centre",
+        "Left/right and neighbour clues; gaps between people"
+       ],
+       "note": "Asked in almost every paper."
+      },
+      {
+       "name": "Floor Puzzle",
+       "questions": 16,
+       "papers": 10,
+       "learn": [
+        "Place people on floors from above/below and gap clues",
+        "Clues using odd/even, prime, sum or product of floor numbers"
+       ],
+       "note": "RRB-style puzzle, asked in most papers."
+      },
+      {
+       "name": "Scheduling Puzzle",
+       "questions": 7,
+       "papers": 6,
+       "learn": [
+        "Place people, exams or flights on days of a week from before/after clues"
+       ]
+      },
+      {
+       "name": "Box Arrangement",
+       "questions": 7,
+       "papers": 5,
+       "learn": [
+        "Stack boxes vertically from above/below and gap clues"
+       ]
+      },
+      {
+       "name": "Linear Seating Arrangement",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "People in a single row from adjacency and end-position clues"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "order-ranking",
+     "name": "Order Ranking",
+     "questions": 50,
+     "chapters": [
+      {
+       "name": "Number and Digit Arrangement",
+       "questions": 29,
+       "papers": 11,
+       "learn": [
+        "Set of three-digit numbers: pick highest and lowest and operate on their digits",
+        "Arrange digits in ascending or descending order and find unchanged positions",
+        "Apply odd/even digit rules (add 1 to odd digits etc.) and compare"
+       ],
+       "note": "RRB-style question, very frequent."
+      },
+      {
+       "name": "Alphanumeric and Symbol Sequences",
+       "questions": 18,
+       "papers": 10,
+       "learn": [
+        "Count elements with a symbol, number or letter immediately before or after",
+        "Position of an element after removing some elements",
+        "Read the nth element from left or right"
+       ],
+       "note": "RRB-style question, asked in most papers."
+      },
+      {
+       "name": "Rank and Position",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "Total = rank from top + rank from bottom − 1",
+        "Convert a position from one end to the other"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "series",
+     "name": "Series",
+     "questions": 44,
+     "chapters": [
+      {
+       "name": "Number Series",
+       "questions": 22,
+       "papers": 11,
+       "learn": [
+        "Differences that are constant, increase or decrease by a fixed step",
+        "Differences that are primes, squares or odd numbers",
+        "Multiplicative patterns (×3 − 1, doubling differences)"
+       ],
+       "note": "Asked in almost every paper."
+      },
+      {
+       "name": "Letter-Number Series",
+       "questions": 15,
+       "papers": 9,
+       "learn": [
+        "Letter clusters shifting by a fixed step together with a number series",
+        "Number parts with constant or increasing differences"
+       ]
+      },
+      {
+       "name": "Letter Series",
+       "questions": 7,
+       "papers": 5,
+       "learn": [
+        "Letter clusters where each letter moves by a fixed step",
+        "Letter series with fixed jumps"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "analogy",
+     "name": "Analogy",
+     "questions": 40,
+     "chapters": [
+      {
+       "name": "Letter and Alphanumeric Analogy",
+       "questions": 36,
+       "papers": 11,
+       "learn": [
+        "Find the letter shift in the given pair (uniform, alternating or decreasing) and apply it",
+        "Letter-cluster triads following the same gap pattern",
+        "Mixed letter-number clusters where letters and numbers each move by fixed steps"
+       ],
+       "note": "The most asked reasoning chapter; practise alphabet positions until instant."
+      },
+      {
+       "name": "Number Analogy",
+       "questions": 4,
+       "papers": 3,
+       "learn": [
+        "Find the rule linking number pairs (e.g. 3n − 6, 6n + 1)",
+        "Number triads related by a × b or a × b − k"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "coding-decoding",
+     "name": "Coding Decoding",
+     "questions": 31,
+     "chapters": [
+      {
+       "name": "Sentence and Word Coding",
+       "questions": 12,
+       "papers": 8,
+       "learn": [
+        "Find a word's code from the code common to two sentences",
+        "Find a letter's code by comparing common letters and digits"
+       ],
+       "note": "Asked in almost every paper."
+      },
+      {
+       "name": "Conditional Coding",
+       "questions": 8,
+       "papers": 6,
+       "learn": [
+        "Code a group from a letter/digit/symbol table",
+        "Apply conditions on first and last elements (swap, both coded as one symbol)"
+       ]
+      },
+      {
+       "name": "Letter-Number Coding",
+       "questions": 8,
+       "papers": 6,
+       "learn": [
+        "Find a letter's digit code from codes common to two words",
+        "Codes from sums of letter positions"
+       ]
+      },
+      {
+       "name": "Letter Coding",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "Each letter shifted forward or back by a fixed number",
+        "Vowel and consonant shifts",
+        "Rearranging letter positions"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "classification",
+     "name": "Classification",
+     "questions": 22,
+     "chapters": [
+      {
+       "name": "Letter Classification",
+       "questions": 22,
+       "papers": 11,
+       "learn": [
+        "Find the odd letter cluster by checking gaps between letters",
+        "Forward and backward step patterns",
+        "Odd pair among letter-cluster pairs"
+       ],
+       "note": "Asked in almost every paper."
+      }
+     ]
+    },
+    {
+     "key": "mathematical-operations",
+     "name": "Mathematical Operations",
+     "questions": 20,
+     "chapters": [
+      {
+       "name": "Symbol Substitution",
+       "questions": 14,
+       "papers": 9,
+       "learn": [
+        "Replace symbols or letters with operators as defined, then apply BODMAS",
+        "Find which interchange makes an equation correct"
+       ]
+      },
+      {
+       "name": "Interchange of Signs and Numbers",
+       "questions": 6,
+       "papers": 4,
+       "learn": [
+        "Interchange the given signs or numbers, then apply BODMAS"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "direction-distance",
+     "name": "Direction Distance",
+     "questions": 17,
+     "chapters": [
+      {
+       "name": "Direction and Distance",
+       "questions": 17,
+       "papers": 11,
+       "learn": [
+        "Trace left and right turns step by step",
+        "Net displacement using coordinates and Pythagoras",
+        "Relative direction from chained positions"
+       ],
+       "note": "Asked in almost every paper."
+      }
+     ]
+    },
+    {
+     "key": "missing-number",
+     "name": "Missing Number",
+     "questions": 17,
+     "chapters": [
+      {
+       "name": "Number Set Relations",
+       "questions": 17,
+       "papers": 10,
+       "learn": [
+        "Find the rule linking numbers in a triad (e.g. middle = product of outer two, third = 3 × first + second)",
+        "Same chain of operations across sets (e.g. ×3, +10, ×2)",
+        "Pick the set that follows the same relation"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "blood-relations",
+     "name": "Blood Relations",
+     "questions": 16,
+     "chapters": [
+      {
+       "name": "Blood Relations",
+       "questions": 16,
+       "papers": 11,
+       "learn": [
+        "Coded relations: decode symbols such as A + B, A × B into family links",
+        "Draw a family tree marking gender",
+        "Common targets: son-in-law, father's sister, maternal grandmother"
+       ],
+       "note": "Mostly symbol-coded questions."
+      }
+     ]
+    },
+    {
+     "key": "syllogism",
+     "name": "Syllogism",
+     "questions": 13,
+     "chapters": [
+      {
+       "name": "Syllogism",
+       "questions": 13,
+       "papers": 8,
+       "learn": [
+        "All + Some gives Some; Some + Some gives no definite conclusion",
+        "Universal statements cannot be reversed; conversion of All",
+        "Negative premises and possibility cases"
+       ],
+       "note": "Asked in almost every paper."
+      }
+     ]
+    },
+    {
+     "key": "statement-conclusion",
+     "name": "Statement Conclusion",
+     "questions": 5,
+     "chapters": [
+      {
+       "name": "Data Sufficiency",
+       "questions": 5,
+       "papers": 5,
+       "learn": [
+        "Decide if one, both or neither statement fixes a ranking or order"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "venn-diagram",
+     "name": "Venn Diagram",
+     "questions": 3,
+     "chapters": [
+      {
+       "name": "Venn Diagrams",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "Read the region in two sets but outside the third",
+        "Read the common region of three overlapping sets"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "current-affairs",
+   "name": "Current Affairs",
+   "questions": 96,
+   "perPaper": 8.7,
+   "topics": [
+    {
+     "key": "national",
+     "name": "National",
+     "questions": 38,
+     "chapters": [
+      {
+       "name": "Reports, Indices and Rankings",
+       "questions": 11,
+       "papers": 8,
+       "current": 11,
+       "learn": [
+        "Which body publishes which index (WIPO: Global Innovation Index; UNDP: HDR; FAO: GFRA; IMF: GFSR)",
+        "India's rank and the top country in major indices",
+        "NITI Aayog reports: SDG index, Trade Watch, Future Front, higher education",
+        "UN reports such as World Urbanization Prospects and the Global Methane Status Report"
+       ],
+       "note": "Repeats often: learn publisher, India's rank and the topper for each index."
+      },
+      {
+       "name": "Environment and Disasters News",
+       "questions": 7,
+       "papers": 6,
+       "current": 7,
+       "learn": [
+        "Environment Day and campaign themes (World Environment Day 2025: end plastic pollution)",
+        "Project Cheetah updates (Kuno, Gandhi Sagar)",
+        "Pollution steps and rankings (cloud seeding in Delhi, cleanest-air cities)",
+        "Avalanches, landslides and other disasters in news and where they happened",
+        "Climate rules such as the GHG Emission Intensity Target Rules"
+       ],
+       "note": "Mostly current affairs: follow the last 12 months."
+      },
+      {
+       "name": "Economy and Banking News",
+       "questions": 7,
+       "papers": 5,
+       "current": 7,
+       "learn": [
+        "RBI decisions and initiatives in news",
+        "Banking Laws (Amendment) Act 2025 changes",
+        "Budget announcements such as the insurance FDI cap rising to 100%",
+        "Latest GDP, GVA and export data releases"
+       ],
+       "note": "Mostly current affairs: follow the last 12 months."
+      },
+      {
+       "name": "Laws and Court Judgments",
+       "questions": 5,
+       "papers": 5,
+       "current": 5,
+       "learn": [
+        "New bills and acts and what they regulate (e.g. Broadcasting Services Bill)",
+        "Important Supreme Court judgments and Presidential References (Article 143)",
+        "Court orders on environment (no mining within 1 km of protected areas) and policies on AI in courts"
+       ],
+       "note": "Mostly current affairs: follow the last 12 months."
+      },
+      {
+       "name": "National Events and Elections",
+       "questions": 4,
+       "papers": 4,
+       "current": 4,
+       "learn": [
+        "State election results: winning party, CM and seats (Jharkhand, J&K 2024)",
+        "Major government conferences and their venues (DGP-IGP conference)",
+        "Themes of observance days in news (World Polio Day)",
+        "New organisations and cultural events launched"
+       ],
+       "note": "Mostly current affairs: follow the last 12 months."
+      },
+      {
+       "name": "Defence and Security",
+       "questions": 4,
+       "papers": 3,
+       "current": 4,
+       "learn": [
+        "Joint military exercises: partner country and venue (Cyclone with Egypt, Agni Warrior with Singapore)",
+        "Navy Day and other defence-day themes",
+        "New weapons shown at defence expos abroad"
+       ],
+       "note": "Mostly current affairs: follow the last 12 months."
+      }
+     ]
+    },
+    {
+     "key": "international",
+     "name": "International",
+     "questions": 19,
+     "chapters": [
+      {
+       "name": "Foreign Relations and Agreements",
+       "questions": 11,
+       "papers": 7,
+       "current": 11,
+       "learn": [
+        "India's trade agreements: India–UK FTA, India–EFTA TEPA (signed 2024, in force Oct 2025), India–MERCOSUR PTA",
+        "India's relief operations named in news (Operation Brahma for Myanmar, Operation Sagar Bandhu for Sri Lanka)",
+        "PM's visits and projects in neighbours (e.g. Punatsangchhu-II in Bhutan, Mauritius National Day)",
+        "MoUs between India and other countries (e.g. India–Liberia on medicine regulation)",
+        "Other countries' treaties and moves in news (Kensington Treaty, Panama leaving BRI, places like Bagram Air Base)"
+       ],
+       "note": "Mostly current affairs: follow the last 12 months."
+      },
+      {
+       "name": "Summits and Organisations",
+       "questions": 8,
+       "papers": 6,
+       "current": 8,
+       "learn": [
+        "Who holds a rotating chair or presidency (BRICS, BOBP-IGO) and new members of bodies (Tuvalu in IUCN)",
+        "Themes and venues of summits and expos (Indian Ocean Conference, Expo 2025 Osaka, WEF Davos)",
+        "UN body meetings (CSW at New York) and WHO disease-elimination certifications",
+        "Where major film festivals are held (Cannes, France)"
+       ],
+       "note": "Mostly current affairs: follow the last 12 months."
+      }
+     ]
+    },
+    {
+     "key": "sports",
+     "name": "Sports",
+     "questions": 11,
+     "chapters": [
+      {
+       "name": "Other Sports and Awards",
+       "questions": 6,
+       "papers": 6,
+       "current": 6,
+       "learn": [
+        "Football winners and individual awards (ISL, PFA Player of the Year)",
+        "World cups and championships won by India or others (Squash World Cup, ITTF, snooker)",
+        "Hosts of upcoming events",
+        "National sports awards (Hockey India awards)"
+       ],
+       "note": "Mostly current affairs: follow the last 12 months."
+      },
+      {
+       "name": "Cricket",
+       "questions": 5,
+       "papers": 5,
+       "current": 5,
+       "learn": [
+        "Winners of ICC events and leagues (Champions Trophy 2025, WPL, IPL)",
+        "Records set by Indian players",
+        "ICC rankings and honours to cricketers"
+       ],
+       "note": "Mostly current affairs: follow the last 12 months."
+      }
+     ]
+    },
+    {
+     "key": "science-tech",
+     "name": "Science Tech",
+     "questions": 11,
+     "chapters": [
+      {
+       "name": "Defence Technology",
+       "questions": 7,
+       "papers": 5,
+       "current": 7,
+       "learn": [
+        "DRDO's laser weapon (DEW Mk-II(A), 30 kW) and countries that have one",
+        "DRDO tests and systems shown at Aero India (electromagnetic launch, escape-system sled test)",
+        "HAL tie-ups such as the SJ-100 civil aircraft"
+       ],
+       "note": "Frequent: DRDO laser weapon tests were asked several times."
+      },
+      {
+       "name": "Space Missions",
+       "questions": 3,
+       "papers": 3,
+       "current": 3,
+       "learn": [
+        "ISRO launches and their purpose (NVS-02 for NavIC, NISAR with NASA)",
+        "Upcoming joint missions (Chandrayaan-5/LUPEX with JAXA)",
+        "Astronauts in news (Sunita Williams' return, first disabled astronaut)"
+       ],
+       "note": "Mostly current affairs: follow the last 12 months."
+      },
+      {
+       "name": "Science and Technology News",
+       "questions": 1,
+       "papers": 1,
+       "current": 1,
+       "learn": [
+        "Indian-made chips and tech (IIT Madras SHAKTI/IRIS chip)",
+        "Cybersecurity awareness initiatives",
+        "New research findings by Indian institutes (microplastics in Sundarbans)"
+       ],
+       "note": "Mostly current affairs: follow the last 12 months."
+      }
+     ]
+    },
+    {
+     "key": "awards-honours",
+     "name": "Awards Honours",
+     "questions": 6,
+     "chapters": [
+      {
+       "name": "Awards and Honours",
+       "questions": 6,
+       "papers": 5,
+       "current": 6,
+       "learn": [
+        "International prizes and their latest winners (Abel Prize, Grammys, Goya International Award)",
+        "Film awards such as IIFA categories and winners",
+        "Padma awards to well-known artists and achievers",
+        "Indian awards named after people (e.g. MS Swaminathan Environment Protection Award)"
+       ],
+       "note": "Mostly current affairs: follow the last 12 months."
+      }
+     ]
+    },
+    {
+     "key": "appointments-persons",
+     "name": "Appointments Persons",
+     "questions": 5,
+     "chapters": [
+      {
+       "name": "Appointments",
+       "questions": 5,
+       "papers": 5,
+       "current": 5,
+       "learn": [
+        "Constitutional posts filled recently: CAG (K. Sanjay Murthy, Nov 2024), Vice-President",
+        "State Governors and their order (e.g. Thawar Chand Gehlot, Karnataka; C.P. Radhakrishnan's moves)",
+        "Union Ministers and their portfolios (e.g. Piyush Goyal, Commerce and Industry)",
+        "Indians and others heading international bodies (e.g. Tomoko Akane, President of the ICC)"
+       ],
+       "note": "Mostly current affairs: follow the last 12 months."
+      }
+     ]
+    },
+    {
+     "key": "schemes",
+     "name": "Schemes",
+     "questions": 5,
+     "chapters": [
+      {
+       "name": "Government Schemes",
+       "questions": 5,
+       "papers": 4,
+       "current": 5,
+       "learn": [
+        "Employment schemes: ELI scheme (PM Viksit Bharat Rozgar Yojana) and its benefits",
+        "VB–G RAM G Act 2025 replacing MGNREGA (125 days of work)",
+        "Health and welfare schemes and their days (Jan Aushadhi Diwas, PMJVK)"
+       ],
+       "note": "Mostly current affairs: follow the last 12 months."
+      }
+     ]
+    },
+    {
+     "key": "books-authors",
+     "name": "Books Authors",
+     "questions": 1,
+     "chapters": [
+      {
+       "name": "Books and Authors",
+       "questions": 1,
+       "papers": 1,
+       "current": 1,
+       "learn": [
+        "Recently released books and their authors (e.g. 'Black Salt Queen' by Samantha Bansil)"
+       ],
+       "note": "Rare; one question in all papers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "science",
+   "name": "General Science",
+   "questions": 90,
+   "perPaper": 8.2,
+   "topics": [
+    {
+     "key": "computers",
+     "name": "Computers",
+     "questions": 50,
+     "chapters": [
+      {
+       "name": "Operating Systems and File Management",
+       "questions": 11,
+       "papers": 8,
+       "learn": [
+        "OS vs applications; multitasking and RAM",
+        "Windows features: Control Panel, Task View, File Explorer, MSConfig",
+        "File names, extensions (.msi), folders and Recycle Bin",
+        "Command-line basics (del /q, touch)"
+       ],
+       "note": "Most asked computer chapter."
+      },
+      {
+       "name": "Computer Fundamentals",
+       "questions": 9,
+       "papers": 6,
+       "learn": [
+        "Characteristics of computers (diligence, GIGO)",
+        "Father of computers and generations (4th: microprocessor)",
+        "Abbreviations (BIOS, CD) and ASCII codes",
+        "Types of network (LAN)"
+       ],
+       "note": "Computers are asked heavily in RRB; this is the base chapter."
+      },
+      {
+       "name": "Computer Hardware and Memory",
+       "questions": 7,
+       "papers": 6,
+       "learn": [
+        "CPU parts (ALU, CU, registers), clock speed and IPC",
+        "Memory units (1 PB = 1024 TB) and virtual memory",
+        "Input and storage devices (touchscreens, CD drives)"
+       ]
+      },
+      {
+       "name": "Keyboard Shortcuts",
+       "questions": 6,
+       "papers": 5,
+       "learn": [
+        "Windows shortcuts: Alt + Tab, Alt + Space, Win + E, Ctrl + Shift + Esc",
+        "Common editing shortcuts: Ctrl + A, C, V, Tab in dialog boxes"
+       ]
+      },
+      {
+       "name": "MS PowerPoint",
+       "questions": 5,
+       "papers": 4,
+       "learn": [
+        "Slide Master",
+        "Shortcuts: Ctrl + M new slide, Ctrl + N new presentation",
+        "Paste options and saving as PDF"
+       ]
+      },
+      {
+       "name": "Computer Software",
+       "questions": 4,
+       "papers": 3,
+       "learn": [
+        "System vs application software with examples",
+        "Utility software (Disk Cleanup) and Task Manager",
+        "Customised application software, device drivers"
+       ]
+      },
+      {
+       "name": "MS Word",
+       "questions": 4,
+       "papers": 3,
+       "learn": [
+        "Find and Replace (Ctrl + H)",
+        "Margins, lists and numbering",
+        "Copy and paste"
+       ]
+      },
+      {
+       "name": "MS Excel",
+       "questions": 4,
+       "papers": 2,
+       "learn": [
+        "Spreadsheet basics: rows, columns, cells",
+        "Printing and page breaks; read-only workbooks"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "chemistry",
+     "name": "Chemistry",
+     "questions": 15,
+     "chapters": [
+      {
+       "name": "Chemical Reactions and Changes",
+       "questions": 4,
+       "papers": 4,
+       "learn": [
+        "Types of reactions: decomposition, electrolysis of water (H₂:O₂ = 2:1)",
+        "Limiting reagent",
+        "Physical vs chemical changes; complete combustion (blue flame)"
+       ]
+      },
+      {
+       "name": "Periodic Table and Elements",
+       "questions": 4,
+       "papers": 4,
+       "learn": [
+        "Blocks and groups (p-block 13–18, d-block transition)",
+        "Synthetic radioactive elements; elements in ores",
+        "Metals vs non-metals"
+       ]
+      },
+      {
+       "name": "Atomic Structure and Mole Concept",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "Discovery of electron (J. J. Thomson) and limits of Dalton's theory",
+        "Avogadro number 6.022 × 10²³"
+       ]
+      },
+      {
+       "name": "Acids, Bases and Salts",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "Neutralisation",
+        "Nature of salts from strong/weak acids and bases (NH₄Cl is acidic)"
+       ]
+      },
+      {
+       "name": "Chemistry in Everyday Life",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "Uses of common chemicals (baking soda, CFCs/freon)"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "biology",
+     "name": "Biology",
+     "questions": 11,
+     "chapters": [
+      {
+       "name": "Plant Tissues and Physiology",
+       "questions": 4,
+       "papers": 4,
+       "learn": [
+        "Xylem and phloem, guard and subsidiary cells",
+        "Stomata and gas exchange",
+        "Chlorophyll's magnesium ion"
+       ]
+      },
+      {
+       "name": "Classification of Living Things",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "Features of living things",
+        "Animal phyla traits (echinoderm water vascular system)",
+        "Plant and fungal life cycles"
+       ]
+      },
+      {
+       "name": "Human Body Systems",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "Digestion: bile and fats, proteins to amino acids",
+        "Nervous system: synapses and neurotransmitters",
+        "Respiration and glycolysis"
+       ]
+      },
+      {
+       "name": "Genetics and Ecology",
+       "questions": 1,
+       "papers": 1,
+       "learn": [
+        "Incomplete dominance (pink flowers)",
+        "Logistic population growth and carrying capacity"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "physics",
+     "name": "Physics",
+     "questions": 7,
+     "chapters": [
+      {
+       "name": "Fluids and Properties of Matter",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "Pascal's law and hydraulic machines",
+        "Heating and kinetic energy of particles"
+       ]
+      },
+      {
+       "name": "Force, Motion and Units",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "SI units (newton, momentum kg m/s)",
+        "Inertia (Galileo) and laws of motion",
+        "Types of friction"
+       ]
+      },
+      {
+       "name": "Sound and Waves",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "Sound as a longitudinal wave",
+        "Amplitude decides loudness"
+       ]
+      },
+      {
+       "name": "Light",
+       "questions": 1,
+       "papers": 1,
+       "learn": [
+        "Dispersion by a prism",
+        "Polarisation (sunglasses)"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "health-disease",
+     "name": "Health Disease",
+     "questions": 5,
+     "chapters": [
+      {
+       "name": "Diseases and Health Surveys",
+       "questions": 3,
+       "papers": 2,
+       "learn": [
+        "Malaria parasite life cycle",
+        "Symptoms of common infections (influenza)",
+        "NFHS-5 figures (TFR 2.0)"
+       ]
+      },
+      {
+       "name": "Vitamins and Nutrition",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "Vitamin deficiency diseases (B1: beri-beri) and Vitamin D with calcium",
+        "Role of proteins"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "technology-space",
+     "name": "Technology Space",
+     "questions": 2,
+     "chapters": [
+      {
+       "name": "Space and Solar System",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "Chandrayaan-3 instruments (ChaSTE)",
+        "Planet facts (Venus's sulphuric acid clouds)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "history",
+   "name": "History",
+   "questions": 75,
+   "perPaper": 6.8,
+   "topics": [
+    {
+     "key": "modern-india",
+     "name": "Modern India",
+     "questions": 23,
+     "chapters": [
+      {
+       "name": "Socio-Religious Reform Movements",
+       "questions": 5,
+       "papers": 4,
+       "learn": [
+        "Brahmo Samaj and Prarthana Samaj leaders and work",
+        "Rammohan Roy's institutions",
+        "Ambedkar's Bahishkrit Hitakarini Sabha (1924)"
+       ]
+      },
+      {
+       "name": "Early and Tribal Revolts",
+       "questions": 5,
+       "papers": 3,
+       "learn": [
+        "Tribal revolts and their leaders (Tilka Manjhi, Tamar, Chuar, Koya)",
+        "Paika Rebellion and Sanyasi–Fakir rebellion",
+        "Faraizi movement (Dudu Mian)"
+       ],
+       "note": "Tribal revolts come up more than expected."
+      },
+      {
+       "name": "British Conquest and Administration",
+       "questions": 4,
+       "papers": 3,
+       "learn": [
+        "Battle of Plassey and dual government in Bengal",
+        "Land revenue systems (Mahalwari)",
+        "First Law Commission (Macaulay) and first municipal corporation (Madras)"
+       ]
+      },
+      {
+       "name": "Revolt of 1857",
+       "questions": 4,
+       "papers": 3,
+       "learn": [
+        "Start at Meerut (10 May 1857) and the Enfield cartridge cause",
+        "Recapture of Delhi",
+        "Act of 1858: Company rule passed to the Crown"
+       ]
+      },
+      {
+       "name": "Advent of Europeans",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "Portuguese came first and left last",
+        "Dutch, Portuguese and English rivalries (Cochin 1663, Hormuz 1622)"
+       ]
+      },
+      {
+       "name": "Constitutional Development",
+       "questions": 2,
+       "papers": 1,
+       "learn": [
+        "Morley-Minto Reforms 1909 (separate electorates)",
+        "GoI Act 1919 (dyarchy)"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "ancient-india",
+     "name": "Ancient India",
+     "questions": 21,
+     "chapters": [
+      {
+       "name": "Gupta and Post-Gupta Period",
+       "questions": 6,
+       "papers": 6,
+       "bihar": 1,
+       "learn": [
+        "Gupta and post-Gupta administrative terms (bhukti, samantas, Tirabhukti)",
+        "Harshavardhana: Banabhatta's Harshacharita, defeat by Pulakeshin II on the Narmada",
+        "Smaller dynasties such as the Maitrakas"
+       ],
+       "note": "Post-Gupta period is asked more than expected."
+      },
+      {
+       "name": "Mauryan and Post-Mauryan Empires",
+       "questions": 6,
+       "papers": 5,
+       "learn": [
+        "Mauryan succession (Dasharatha after Ashoka) and Pushyamitra Shunga",
+        "Indo-Greeks, Shakas and Parthians: Gondophernes, Takht-i-Bahi inscription, Rudradaman",
+        "Kanishka and the Fourth Buddhist Council"
+       ]
+      },
+      {
+       "name": "Sangam Age",
+       "questions": 4,
+       "papers": 4,
+       "learn": [
+        "Sangam texts: Ettuttokai anthologies, Purananuru, Patirruppattu",
+        "Sangam literature was in Tamil; dating of later works"
+       ]
+      },
+      {
+       "name": "Prehistory and Indus Valley",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "Harappan sites and their finds (Lothal dockyard, Kalibangan ploughed field, Rakhigarhi)",
+        "Grid-pattern town planning",
+        "Bhimbetka rock shelters"
+       ],
+       "note": "Harappan sites repeat often."
+      },
+      {
+       "name": "Buddhism and Ancient Universities",
+       "questions": 1,
+       "papers": 1,
+       "learn": [
+        "Buddhist texts (Vinaya Pitaka: monastic rules)",
+        "Founders of universities (Dharmapala: Vikramshila)"
+       ]
+      },
+      {
+       "name": "Vedic Literature",
+       "questions": 1,
+       "papers": 1,
+       "learn": [
+        "Vedic recitation styles (pathas)"
+       ],
+       "note": "Rare; one question in all papers."
+      }
+     ]
+    },
+    {
+     "key": "medieval-india",
+     "name": "Medieval India",
+     "questions": 11,
+     "chapters": [
+      {
+       "name": "Delhi Sultanate",
+       "questions": 7,
+       "papers": 5,
+       "learn": [
+        "Alauddin Khalji: market control, Diwan-i-Riyasat, Mongol attacks",
+        "Iltutmish and the Chahalgani; Razia Sultan's reign",
+        "Amir Khusrau's writings",
+        "Sayyid dynasty and its chronicler"
+       ],
+       "note": "Most asked medieval chapter."
+      },
+      {
+       "name": "Early Medieval Kingdoms and Cholas",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "Tripartite Struggle for Kannauj",
+        "Chola titles and land terms (Rajendra I Gangaikonda, agraharas)"
+       ]
+      },
+      {
+       "name": "Bhakti Movement",
+       "questions": 1,
+       "papers": 1,
+       "learn": [
+        "Ramananda and the spread of Bhakti to North India"
+       ]
+      },
+      {
+       "name": "Mughal Administration",
+       "questions": 1,
+       "papers": 1,
+       "learn": [
+        "Mansabdari system",
+        "Officials: Mir Bakshi, Subedar, Daroga-i-Dak"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "freedom-struggle",
+     "name": "Freedom Struggle",
+     "questions": 10,
+     "chapters": [
+      {
+       "name": "Moderates, Extremists and Early Congress",
+       "questions": 5,
+       "papers": 5,
+       "learn": [
+        "Moderate vs Extremist leaders (Gokhale, Tilak, Aurobindo)",
+        "Dadabhai Naoroji's drain theory",
+        "Early INC sessions and demands",
+        "Newspapers and books of leaders (Young India, Gita Rahasya)"
+       ]
+      },
+      {
+       "name": "Gandhian Movements and Simon Commission",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "Kheda and Bardoli satyagrahas and Sardar Patel's role",
+        "Simon Commission (1928): all-white, boycotted; Lala Lajpat Rai's death"
+       ]
+      },
+      {
+       "name": "Partition of Bengal and Swadeshi",
+       "questions": 2,
+       "papers": 1,
+       "learn": [
+        "Swadeshi-era institutions and samitis (Bengal National College, Swadesh Bandhab Samiti)"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "art-culture",
+     "name": "Art Culture",
+     "questions": 10,
+     "chapters": [
+      {
+       "name": "Temple and Cave Architecture",
+       "questions": 5,
+       "papers": 5,
+       "learn": [
+        "Nagara vs Dravida styles: shikhara, vimana, gopuram",
+        "Sun temples (Konark, Modhera, Martand)",
+        "Famous temples and their images (Khajuraho Lakshmana, Jageshwar)",
+        "Cave temples (Undavalli reclining Vishnu)"
+       ],
+       "note": "Most asked art-and-culture chapter."
+      },
+      {
+       "name": "Indo-Islamic Architecture and Monuments",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "Features of Sultanate buildings (arabesque)",
+        "Monuments inside forts (Daulatabad) and UNESCO sites"
+       ]
+      },
+      {
+       "name": "Folk Paintings",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "State of each folk painting (Warli: Maharashtra, Pattachitra: Odisha, Gond: MP)",
+        "Tools and terms of folk art (Gond brush 'koochi')"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "polity",
+   "name": "Polity",
+   "questions": 63,
+   "perPaper": 5.7,
+   "topics": [
+    {
+     "key": "constitution",
+     "name": "Constitution",
+     "questions": 19,
+     "chapters": [
+      {
+       "name": "Citizenship",
+       "questions": 9,
+       "papers": 7,
+       "learn": [
+        "Articles 5–11: citizenship at commencement, migrants (Art. 6), no dual citizenship (Art. 9)",
+        "Citizenship Act 1955: acquisition by descent and naturalisation (12 years), loss by renunciation and deprivation",
+        "CAA 2019: six communities from Afghanistan, Bangladesh and Pakistan"
+       ],
+       "note": "Most asked polity chapter in RRB NTPC."
+      },
+      {
+       "name": "Constitutional Amendments",
+       "questions": 6,
+       "papers": 4,
+       "learn": [
+        "Key amendments: 26th (privy purses), 40th, 42nd, 86th, 97th, 105th",
+        "Amendment procedure and President's assent"
+       ]
+      },
+      {
+       "name": "Preamble and Schedules",
+       "questions": 4,
+       "papers": 4,
+       "learn": [
+        "42nd Amendment words in the Preamble",
+        "Eighth Schedule languages and the amendments that added them (71st, 92nd)",
+        "Ninth Schedule and Article 31B"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "judiciary",
+     "name": "Judiciary",
+     "questions": 12,
+     "chapters": [
+      {
+       "name": "Supreme Court and High Courts",
+       "questions": 7,
+       "papers": 5,
+       "learn": [
+        "Supreme Court jurisdiction: original (Art. 131), writ (Art. 32), binding rulings (Art. 141)",
+        "High Court writs under Article 226",
+        "Judicial review and landmark cases (Golaknath, Kesavananda)"
+       ]
+      },
+      {
+       "name": "Subordinate Courts, Lok Adalats and Tribunals",
+       "questions": 5,
+       "papers": 5,
+       "learn": [
+        "Lok Adalats and the first e-Lok Adalat",
+        "Civil and criminal courts; death sentence confirmation by High Court",
+        "CAT under the Administrative Tribunals Act 1985"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "state-local-government",
+     "name": "State Local Government",
+     "questions": 9,
+     "chapters": [
+      {
+       "name": "Urban Local Bodies and Co-operatives",
+       "questions": 5,
+       "papers": 5,
+       "learn": [
+        "74th Amendment: Part IX-A, 12th Schedule, Articles 243P–243ZG",
+        "Types of urban bodies and re-election within six months",
+        "District and Metropolitan Planning Committees",
+        "Co-operative societies reforms"
+       ]
+      },
+      {
+       "name": "Panchayati Raj",
+       "questions": 4,
+       "papers": 4,
+       "learn": [
+        "73rd Amendment features",
+        "Three tiers: Gram Panchayat, Panchayat Samiti, Zila Parishad; Gram Sabha as the base"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "rights-duties",
+     "name": "Rights Duties",
+     "questions": 8,
+     "chapters": [
+      {
+       "name": "Directive Principles of State Policy",
+       "questions": 6,
+       "papers": 6,
+       "learn": [
+        "DPSPs are non-justiciable (Art. 37)",
+        "Gandhian and socialist DPSPs (Art. 39(d), 43, 48A)",
+        "DPSPs added by amendments (42nd, 97th) and the FR–DPSP balance"
+       ]
+      },
+      {
+       "name": "Fundamental Rights and Duties",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "Article 23: no trafficking or forced labour",
+        "Fundamental Duty 51A(k) added by the 86th Amendment"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "governance-schemes",
+     "name": "Governance Schemes",
+     "questions": 7,
+     "chapters": [
+      {
+       "name": "Schemes, Laws and Good Governance",
+       "questions": 7,
+       "papers": 5,
+       "current": 2,
+       "learn": [
+        "Flagship schemes and their features (Smart Cities, SVAMITVA, Digital Agriculture Mission, NMEO-Oil Palm, DDU-GKY)",
+        "Good-governance tools: Citizen's Charter, Sevottam, 2nd ARC",
+        "IT Intermediary Guidelines Rules 2021"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "union-government",
+     "name": "Union Government",
+     "questions": 6,
+     "chapters": [
+      {
+       "name": "President, PM and Council of Ministers",
+       "questions": 3,
+       "papers": 2,
+       "learn": [
+        "Ranks of ministers and collective responsibility",
+        "Cabinet committees and who chairs them",
+        "Vice-President presides over the Rajya Sabha"
+       ]
+      },
+      {
+       "name": "Emergency and Centre-State Relations",
+       "questions": 1,
+       "papers": 1,
+       "learn": [
+        "Article 356 President's Rule",
+        "Article 275 grants-in-aid"
+       ]
+      },
+      {
+       "name": "Parliament and Committees",
+       "questions": 1,
+       "papers": 1,
+       "learn": [
+        "President's special address (Art. 87)",
+        "Parliamentary committees and how members are chosen"
+       ]
+      },
+      {
+       "name": "States and Union Territories",
+       "questions": 1,
+       "papers": 1,
+       "learn": [
+        "UTs with legislatures and Lieutenant Governors",
+        "Ladakh and J&K reorganisation (2019)"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "constitutional-bodies",
+     "name": "Constitutional Bodies",
+     "questions": 2,
+     "chapters": [
+      {
+       "name": "Constitutional and Statutory Bodies",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "Finance Commission (Art. 280) and tax devolution",
+        "National Commissions for SCs and STs (65th Amendment)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geography",
+   "name": "Geography",
+   "questions": 59,
+   "perPaper": 5.4,
+   "topics": [
+    {
+     "key": "india-physical",
+     "name": "India Physical",
+     "questions": 26,
+     "chapters": [
+      {
+       "name": "India's Location, Borders and Neighbours",
+       "questions": 7,
+       "papers": 6,
+       "learn": [
+        "Land border lengths with each neighbour; Myanmar is the only ASEAN neighbour",
+        "Which neighbour borders which state (Myanmar east of Arunachal)",
+        "Latitudes of state capitals, landlocked states, Palk Strait"
+       ]
+      },
+      {
+       "name": "Coastal Plains and Islands",
+       "questions": 5,
+       "papers": 5,
+       "learn": [
+        "Eastern vs Western Coastal Plains (Utkal plain; submerged west coast)",
+        "Andaman and Nicobar: number of islands, Ten Degree Channel, Barren Island volcano"
+       ]
+      },
+      {
+       "name": "Rivers of India",
+       "questions": 4,
+       "papers": 4,
+       "learn": [
+        "Origins of rivers (Sabarmati in the Aravallis)",
+        "Rivers draining plateaus (Damodar, Chotanagpur)",
+        "West-flowing rivers form estuaries (Tapti, Narmada)",
+        "Drainage history (Indo-Brahma river)"
+       ]
+      },
+      {
+       "name": "Soils of India",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "Black soil: best water retention, ideal for cotton",
+        "Saline and alkaline soils in dry areas"
+       ],
+       "note": "Black soil and cotton repeats."
+      },
+      {
+       "name": "Climate and Monsoon",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "Monsoon mechanism: seasonal reversal of winds",
+        "Retreating monsoon gives Tamil Nadu coast its rain"
+       ]
+      },
+      {
+       "name": "Himalayas and Northern Plains",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "Climatic role of the Himalayas",
+        "Purvanchal hills and their extension",
+        "Bhabar belt where streams disappear"
+       ]
+      },
+      {
+       "name": "Thar Desert",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "Thar is the Great Indian Desert and the states it covers"
+       ]
+      },
+      {
+       "name": "Natural Vegetation",
+       "questions": 1,
+       "papers": 1,
+       "learn": [
+        "Rainfall decides forest types",
+        "Tropical deciduous forests are the most widespread (teak)"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "india-economic-human",
+     "name": "India Economic Human",
+     "questions": 16,
+     "chapters": [
+      {
+       "name": "Agriculture and Irrigation",
+       "questions": 7,
+       "papers": 5,
+       "learn": [
+        "Local names of shifting cultivation (Ponam, Podu, Kuruwa)",
+        "Terrace, intensive and extensive farming; rice-wheat in the Indo-Gangetic plains",
+        "Leading states for crops (West Bengal: jute)",
+        "Irrigation: tube wells need alluvium; Indira Gandhi Canal in the Thar"
+       ],
+       "note": "Most asked chapter of Indian human geography."
+      },
+      {
+       "name": "Population, Census and Tribes",
+       "questions": 4,
+       "papers": 4,
+       "learn": [
+        "Census 2011: lowest and highest density, literacy gap",
+        "Tribes and their customs (Jarawa)"
+       ]
+      },
+      {
+       "name": "Transport and Tourism",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "Inland waterways and national waterway numbers (NW 57 on Kopili)",
+        "Transport terms such as node",
+        "Hospitality as the core of tourism"
+       ]
+      },
+      {
+       "name": "Economic Activities, Industries and Energy",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "Primary, secondary and tertiary activities",
+        "Locations of steel plants (Salem) and power stations (Vindhyachal, Singrauli)",
+        "Renewable vs non-renewable resources"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "environment-ecology",
+     "name": "Environment Ecology",
+     "questions": 9,
+     "chapters": [
+      {
+       "name": "Climate Change and Conventions",
+       "questions": 4,
+       "papers": 4,
+       "current": 3,
+       "learn": [
+        "Stockholm 1972, Kyoto Protocol and UNFCCC reporting (Biennial Update Reports)",
+        "Climate Change Performance Index: countries covered and top rank",
+        "Green India Mission"
+       ]
+      },
+      {
+       "name": "National Parks and Wildlife",
+       "questions": 3,
+       "papers": 2,
+       "current": 1,
+       "learn": [
+        "Keibul Lamjao: the only floating national park",
+        "Desert National Park and the Great Indian Bustard",
+        "Sanctuaries in news"
+       ]
+      },
+      {
+       "name": "Pollution and Disasters",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "Thermal pollution from heated cooling water",
+        "Flash floods and their effects (Himachal 2023)"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "physical",
+     "name": "Physical",
+     "questions": 5,
+     "chapters": [
+      {
+       "name": "Atmosphere, Winds and Rainfall",
+       "questions": 3,
+       "papers": 3,
+       "learn": [
+        "Planetary winds and pressure belts",
+        "Coriolis force direction in each hemisphere",
+        "Types of rainfall (orographic on the Western Ghats)"
+       ]
+      },
+      {
+       "name": "Earth's Interior and Motions",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "Outer core and Earth's magnetic field",
+        "Solstices and where the Sun is overhead"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "world",
+     "name": "World",
+     "questions": 3,
+     "chapters": [
+      {
+       "name": "World Regions and Population",
+       "questions": 3,
+       "papers": 3,
+       "current": 1,
+       "learn": [
+        "Natural regions of the world (taiga)",
+        "Country population facts (lowest median age: Niger)",
+        "Services dominate developed economies"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "economy",
+   "name": "Economy",
+   "questions": 39,
+   "perPaper": 3.5,
+   "topics": [
+    {
+     "key": "agriculture-industry",
+     "name": "Agriculture Industry",
+     "questions": 12,
+     "chapters": [
+      {
+       "name": "Industrial Policy and 1991 Reforms",
+       "questions": 8,
+       "papers": 7,
+       "learn": [
+        "Indian economy 1950–1990: rising industry share, agriculture still the main employer",
+        "Import substitution and its effect on technology",
+        "Industrial Policy 1991: industries that still need a licence",
+        "LPG reforms and their results (Indian multinationals, telecom policy 1994)",
+        "Textiles as the second-largest employer after agriculture"
+       ],
+       "note": "Questions follow the NCERT Indian Economic Development book."
+      },
+      {
+       "name": "Infrastructure and Energy",
+       "questions": 4,
+       "papers": 2,
+       "current": 2,
+       "learn": [
+        "Industrial corridors (DMIC, CBIC, VCIC) and which ones exist",
+        "Bharatmala and national highway targets",
+        "India's 500 GW non-fossil energy target by 2030"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "planning-poverty",
+     "name": "Planning Poverty",
+     "questions": 10,
+     "chapters": [
+      {
+       "name": "Unemployment and Employment Surveys",
+       "questions": 4,
+       "papers": 4,
+       "current": 2,
+       "learn": [
+        "Types of unemployment (underemployment, disguised)",
+        "Latest unemployment rates from PLFS and Labour Bureau surveys",
+        "PLFS findings on vocational training"
+       ]
+      },
+      {
+       "name": "Poverty and Human Development Indices",
+       "questions": 3,
+       "papers": 3,
+       "current": 1,
+       "learn": [
+        "HDI dimensions: health, education, GNI per capita",
+        "MPI's 10 indicators and what is not one; NITI Aayog uses MPI",
+        "India's rank in the UNDP Gender Inequality Index"
+       ]
+      },
+      {
+       "name": "Rural Development",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "Aims of rural development (growth with social justice)",
+        "MGNREGA as the main rural programme",
+        "Role of skills and education for rural women"
+       ]
+      },
+      {
+       "name": "Five Year Plans",
+       "questions": 1,
+       "papers": 1,
+       "learn": [
+        "First Plan (Harrod-Domar, agriculture) vs Second Plan (Mahalanobis, industry)"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "budget-taxation",
+     "name": "Budget Taxation",
+     "questions": 9,
+     "chapters": [
+      {
+       "name": "Budget and Fiscal Policy",
+       "questions": 5,
+       "papers": 4,
+       "current": 5,
+       "learn": [
+        "FRBM framework on deficits and debt",
+        "Budget figures and schemes (tonnage tax, ministry capital spending)",
+        "NITI Aayog's Fiscal Health Index (Odisha topped)"
+       ]
+      },
+      {
+       "name": "Taxation and GST",
+       "questions": 4,
+       "papers": 3,
+       "learn": [
+        "GST basics: input tax credit removes cascading",
+        "Article 246A and who legislates GST on inter-state supply",
+        "Anti-profiteering moved to CCI",
+        "Chelliah Committee tax reforms (1991)"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "banking-finance",
+     "name": "Banking Finance",
+     "questions": 6,
+     "chapters": [
+      {
+       "name": "Banking, RBI and Monetary Policy",
+       "questions": 6,
+       "papers": 5,
+       "current": 1,
+       "learn": [
+        "RBI founding (1935) and its role",
+        "Inflation target of 4% ± 2% set by the MPC",
+        "Banking terms such as Capital Adequacy Ratio",
+        "Post-1991 move to market-determined interest rates"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "national-income-growth",
+     "name": "National Income Growth",
+     "questions": 1,
+     "chapters": [
+      {
+       "name": "Economic Survey and Growth",
+       "questions": 1,
+       "papers": 1,
+       "current": 1,
+       "learn": [
+        "Key Economic Survey figures (e.g. R&D spending about 0.64% of GDP)"
+       ],
+       "note": "Rare; one question in all papers."
+      }
+     ]
+    },
+    {
+     "key": "international",
+     "name": "International",
+     "questions": 1,
+     "chapters": [
+      {
+       "name": "Exchange Rate and Foreign Exchange",
+       "questions": 1,
+       "papers": 1,
+       "current": 1,
+       "learn": [
+        "FEMA 1999 replaced FERA",
+        "How RBI dollar sales support the rupee"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "static-gk",
+   "name": "Static GK",
+   "questions": 18,
+   "perPaper": 1.6,
+   "topics": [
+    {
+     "key": "dance-music-art",
+     "name": "Dance Music Art",
+     "questions": 10,
+     "chapters": [
+      {
+       "name": "Music and Musical Instruments",
+       "questions": 6,
+       "papers": 4,
+       "learn": [
+        "Classes of instruments: avanaddha (drums), sushira (wind), tata, ghana",
+        "Instruments and their type (tabla, magudi)",
+        "Folk songs by state (Kajri: UP, Ragini: Haryana)"
+       ]
+      },
+      {
+       "name": "Classical and Folk Dances",
+       "questions": 4,
+       "papers": 3,
+       "learn": [
+        "Classical dances and their features (Sattriya: Chali, Jhumura)",
+        "Folk dances by state (Giddha: Punjab; Chhau)",
+        "Dance institutions (Nrityagram by Protima Gauri)"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "important-days",
+     "name": "Important Days",
+     "questions": 5,
+     "chapters": [
+      {
+       "name": "Important Days",
+       "questions": 5,
+       "papers": 4,
+       "learn": [
+        "National days and whom they honour (Women's Day 13 Feb, Milk Day 26 Nov, Janjatiya Gaurav Divas 15 Nov)",
+        "International days (Education 24 Jan) and health days (Vaccination Day 16 March)"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "miscellaneous",
+     "name": "Miscellaneous",
+     "questions": 2,
+     "chapters": [
+      {
+       "name": "Indian Railways and Places",
+       "questions": 2,
+       "papers": 2,
+       "learn": [
+        "Indian Railways basic figures (route length)",
+        "Nicknames of Indian places"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "organisations",
+     "name": "Organisations",
+     "questions": 1,
+     "chapters": [
+      {
+       "name": "Indian and International Organisations",
+       "questions": 1,
+       "papers": 1,
+       "learn": [
+        "Founders of Indian institutes (ISI by Mahalanobis)",
+        "UN bodies' full forms and regional bodies (UNDP, CIRDAP)"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
