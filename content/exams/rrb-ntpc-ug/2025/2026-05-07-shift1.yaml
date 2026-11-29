@@ -1,0 +1,1273 @@
+slug: 2026-05-07-shift1
+title: RRB NTPC Undergraduate 2025 CBT 1
+date: 2026-05-07
+label: 7 May, Shift 1
+source: RRB candidate response sheet with the official answer marked (public copy).
+questions:
+  - slug: ntpcu-2026-05-07-s1-q001
+    difficulty: medium
+    stem: A dealer sells a product at 15% profit. If he had bought it at 10% less and sold it for ₹126 less, he would have gained 20%. Find the cost price.
+    options:
+      A: ₹1,400
+      B: ₹1,800
+      C: ₹2,000
+      D: ₹1,200
+    answer: B
+    explanation: Let CP = x, SP = 1.15x. New CP = 0.9x and new SP = 1.2 × 0.9x = 1.08x. So 1.15x − 1.08x = 126, giving x = ₹1,800.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q002
+    difficulty: medium
+    stem: "Three numbers are in the ratio 4 : 13 : 9, and their LCM is 6084. Their HCF is:"
+    options:
+      A: "23"
+      B: "13"
+      C: "12"
+      D: "48"
+    answer: B
+    explanation: The numbers are 4k, 13k, 9k with LCM = 4 × 13 × 9 × k = 468k = 6084, so k = HCF = 13.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q003
+    difficulty: medium
+    stem: The present age of a man is 4 years more than twice the present age of his son. After 6 years, the sum of their ages will be 58 years. What is the present age of the son?
+    options:
+      A: 10 years
+      B: 11 years
+      C: 14 years
+      D: 9 years
+    answer: C
+    explanation: Man = 2s + 4. (2s + 10) + (s + 6) = 58 gives 3s = 42, so s = 14.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q004
+    difficulty: medium
+    stem: What sum (in ₹) will earn a simple interest of ₹1,320 in 3 years at 20% per year rate of interest?
+    options:
+      A: 4,400
+      B: 2,200
+      C: 1,100
+      D: "792"
+    answer: B
+    explanation: P = SI × 100/(R × T) = 132000/60 = ₹2,200.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q005
+    difficulty: medium
+    stem: If a triangle has sides a, b, c, and fixed sum a + b + c = 18, then the maximum possible area (in cm²) of the triangle is
+    options:
+      A: 6√3
+      B: 3√3
+      C: 9√3
+      D: 12√3
+    answer: C
+    explanation: "For a fixed perimeter the equilateral triangle has the largest area: side 6, area = (√3/4) × 36 = 9√3."
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q006
+    difficulty: medium
+    stem: A fruit seller sold mangoes at ₹600 per box last month. This month, he first increased the price by 10% due to transportation costs and then offered a discount of 15% on the increased price. What is the final price of one box of mangoes?
+    options:
+      A: ₹571
+      B: ₹541
+      C: ₹561
+      D: ₹551
+    answer: C
+    explanation: 600 × 1.10 × 0.85 = ₹561.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q007
+    difficulty: medium
+    stem: A train of length 180 meters is running at a speed of 72 km/h. How much time will it take to cross a bridge 350 meters long?
+    options:
+      A: 26.5 seconds
+      B: 24.5 seconds
+      C: 23.5 seconds
+      D: 27.5 seconds
+    answer: A
+    explanation: 72 km/h = 20 m/s. Distance = 180 + 350 = 530 m, so time = 26.5 s.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q008
+    difficulty: medium
+    stem: "The sum of two positive numbers is 27 and their product is 170. The positive difference between them is:"
+    options:
+      A: "7"
+      B: "12"
+      C: "19"
+      D: "2"
+    answer: A
+    explanation: (a − b)² = (a + b)² − 4ab = 729 − 680 = 49, so a − b = 7.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q009
+    difficulty: medium
+    stem: A streaming service charges ₹150 per month. If you buy an annual plan (12 months) with a 15% discount, what is your total savings (in ₹) compared to paying monthly for a year?
+    options:
+      A: "180"
+      B: "300"
+      C: "240"
+      D: "270"
+    answer: D
+    explanation: A year costs 12 × 150 = ₹1800; 15% of 1800 = ₹270 saved.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q010
+    difficulty: medium
+    stem: If the interest on a sum of ₹y at 10% per annum compounded annually for 2 years is ₹462, then the total amount payable at the end of the two-year period will be _________.
+    options:
+      A: ₹2,762
+      B: ₹2,962
+      C: ₹2,662
+      D: ₹2,862
+    answer: C
+    explanation: CI for 2 years at 10% = 0.21y = 462, so y = 2200. Amount = 2200 + 462 = ₹2,662.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q011
+    difficulty: medium
+    stem: |-
+      Find the diameter of a sphere of surface area 28962 cm². (round off to the closest integer)  
+      (Use π = 22/7)
+    options:
+      A: 108 cm
+      B: 48 cm
+      C: 98 cm
+      D: 96 cm
+    answer: D
+    explanation: 4πr² = 28962 gives r² = 28962 × 7/88 ≈ 2304, so r ≈ 48 and diameter ≈ 96 cm.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q012
+    difficulty: medium
+    stem: The value of a machine depreciates by 10% every year. What is the total percentage depreciation after 2 years?
+    options:
+      A: 21%
+      B: 20%
+      C: 19%
+      D: 22%
+    answer: C
+    explanation: Value after 2 years = 0.9 × 0.9 = 0.81, so total depreciation = 19%.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q013
+    difficulty: medium
+    stem: |-
+      A shopkeeper offers the following schemes on toys of the same marked price.  
+      (A) Successive discounts of 16% and 29% on any number of toys bought.  
+      (B) Successive discounts of 4%, 34% and 37% on any number of toys bought.  
+      (C) 12% discount on the first 4 toys and 27% discount on each toy thereon.  
+      (D) 4 toys free of cost on buying 10 toys.  
+      A customer wants to buy 10 toys. Which of the above schemes is the least beneficial to her?
+    options:
+      A: B
+      B: C
+      C: A
+      D: D
+    answer: B
+    explanation: "Price paid as a share of marked price: A = 0.84 × 0.71 ≈ 59.6%, B = 0.96 × 0.66 × 0.63 ≈ 39.9%, C = (4 × 0.88 + 6 × 0.73)/10 = 79%, D = 10/14 ≈ 71.4% per toy. C costs the most, so it is the least beneficial."
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q014
+    difficulty: medium
+    stem: Pipes X, Y, and Z together can fill a tank in 8 hours. If all three work together for 3 hours, and then pipe Z is closed, the remaining tank is filled by X and Y in 10 hours. In how many hours can pipe Z alone fill the empty tank?
+    options:
+      A: "18"
+      B: "16"
+      C: "32"
+      D: "24"
+    answer: B
+    explanation: In 3 hours they fill 3/8; X and Y fill 5/8 in 10 hours, so X + Y = 1/16. Z = 1/8 − 1/16 = 1/16, i.e. 16 hours.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q015
+    difficulty: medium
+    stem: Two bells are rung at intervals of 1,764 seconds and 2,268 seconds, respectively. They are rung together at the start. After how much time will the two bells ring together again for the first time?
+    options:
+      A: 4 hours 24 minutes 36 seconds
+      B: 4 hours 36 minutes 24 seconds
+      C: 4 hours 18 minutes 12 seconds
+      D: 4 hours 12 minutes 18 seconds
+    answer: A
+    explanation: 1764 = 2²·3²·7² and 2268 = 2²·3⁴·7, so LCM = 2²·3⁴·7² = 15876 s = 4 h 24 min 36 s.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q016
+    difficulty: medium
+    stem: Two taps can fill a cistern in 2 hours and 37 hours, respectively. A third tap can empty it in 37 hours. How long (in hours) will it take to fill half of the empty cistern if all the taps are opened together?
+    options:
+      A: "3"
+      B: "1"
+      C: "2"
+      D: "4"
+    answer: B
+    explanation: The 37-hour filling and emptying taps cancel, leaving 1/2 per hour. Half the cistern fills in 1 hour.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q017
+    difficulty: medium
+    stem: "The ratio of two numbers is 3 : 5. If 6 is subtracted from each, the resulting numbers are in the ratio 1 : 2. Find the difference between the two original numbers."
+    options:
+      A: "14"
+      B: "16"
+      C: "10"
+      D: "12"
+    answer: D
+    explanation: (3x − 6)/(5x − 6) = 1/2 gives x = 6. The numbers are 18 and 30, difference 12.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q018
+    difficulty: medium
+    stem: If a two-digit number has a digit sum of 9 and adding 27 reverses its digits, determine the unit digit of the number.
+    options:
+      A: "3"
+      B: "5"
+      C: "4"
+      D: "6"
+    answer: D
+    explanation: Adding 27 = 9 × 3 means unit digit − tens digit = 3. With sum 9, the digits are 3 and 6 (36 + 27 = 63). Unit digit = 6.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q019
+    difficulty: medium
+    stem: |-
+      Simplify the following expression using the BODMAS rule:  
+      3/4 + (5/6 × 9/10) − 2/3
+    options:
+      A: 3/5
+      B: 6/5
+      C: 13/5
+      D: 5/6
+    answer: D
+    explanation: 5/6 × 9/10 = 3/4. 3/4 + 3/4 − 2/3 = 3/2 − 2/3 = 5/6.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q020
+    difficulty: medium
+    stem: The arithmetic mean of the first 15 numbers is 82. The mean is reduced by 6 when one of the numbers is removed. Find the number that is excluded?
+    options:
+      A: "142"
+      B: "100"
+      C: "166"
+      D: "164"
+    answer: C
+    explanation: Total = 15 × 82 = 1230. New total = 14 × 76 = 1064. Removed number = 166.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q021
+    difficulty: medium
+    stem: The perimeter of a rhombus is 100 meters and one of its diagonals is 14 meters long. What is the length of the other diagonal?
+    options:
+      A: 48 meters
+      B: 40 meters
+      C: 42 meters
+      D: 50 meters
+    answer: A
+    explanation: Side = 25 m and half-diagonal = 7 m, so the other half-diagonal = √(625 − 49) = 24 m. Other diagonal = 48 m.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q022
+    difficulty: medium
+    stem: Which of the ratios given below is the greatest among them?
+    options:
+      A: "5 : 8"
+      B: "3 : 5"
+      C: "7 : 11"
+      D: "4 : 7"
+    answer: C
+    explanation: "As decimals: 0.625, 0.6, 0.636, 0.571. 7 : 11 is the greatest."
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q023
+    difficulty: medium
+    stem: If 4sinθ + cosecθ = 4, 0° < θ < 90°, then the value of sin3θ + cos3θ is
+    options:
+      A: "-1"
+      B: "0"
+      C: "1"
+      D: "2"
+    answer: C
+    explanation: 4sin²θ − 4sinθ + 1 = 0 gives sinθ = 1/2, θ = 30°. sin 90° + cos 90° = 1 + 0 = 1.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q024
+    difficulty: medium
+    stem: In a class, the average score of 8 boys is 56 and the average score of 4 girls is 80. What is the average score of all 12 students?
+    options:
+      A: "62"
+      B: "66"
+      C: "68"
+      D: "64"
+    answer: D
+    explanation: (8 × 56 + 4 × 80)/12 = (448 + 320)/12 = 64.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q025
+    difficulty: medium
+    stem: The 7-digit number 46A484B is divisible by 24. What is the minimum value of (A + B)?
+    options:
+      A: "6"
+      B: "3"
+      C: "1"
+      D: "4"
+    answer: C
+    explanation: "Divisible by 8: 84B must be divisible by 8, so B = 0 or 8. Divisible by 3: 26 + A + B must be a multiple of 3. With B = 0, A = 1 works, giving A + B = 1."
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q026
+    difficulty: medium
+    stem: "Simplify: {12/33 ÷ 12/2} ÷ (3/7 × 14/9 + 3/11) + 2/8 ÷ 31/25 of 25/8"
+    options:
+      A: 4/31
+      B: 5/36
+      C: 7/38
+      D: 5/24
+    answer: A
+    explanation: '12/33 ÷ 6 = 2/33. Bracket = 2/3 + 3/11 = 31/33, so the first part = 2/31. "of" first: 31/25 × 25/8 = 31/8, and 1/4 ÷ 31/8 = 2/31. Total = 4/31.'
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q027
+    difficulty: medium
+    stem: Sunil purchased a microwave oven for ₹7,000. He spent ₹400 on its transportation and ₹600 on repairs. He sold the oven for ₹9,800. What is his percentage profit on total investment?
+    options:
+      A: 22.5%
+      B: 23.5%
+      C: 20.5%
+      D: 21.5%
+    answer: A
+    explanation: Total cost = 7000 + 400 + 600 = ₹8000. Profit = 1800, i.e. 22.5%.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q028
+    difficulty: medium
+    stem: "A and B invest in a business in the ratio 5 : 7. After 4 months, C joins the business with an investment equal to the amount invested by A. At the end of one year, the total profit is ₹92,000. Find the sum (in ₹) of the shares of partners B and C."
+    options:
+      A: ₹66,800
+      B: ₹49,600
+      C: ₹62,000
+      D: ₹64,400
+    answer: C
+    explanation: "Capital × months: A = 60, B = 84, C = 5 × 8 = 40 (total 184). B + C = 124/184 × 92000 = ₹62,000."
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q029
+    difficulty: medium
+    stem: Which of the following numbers is completely divisible by 6?
+    options:
+      A: 5,47,821
+      B: 7,53,216
+      C: 8,91,452
+      D: 6,42,538
+    answer: B
+    explanation: 753216 is even and its digit sum 24 is divisible by 3, so it is divisible by 6.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q030
+    difficulty: medium
+    stem: A person walks from point P to Q at 5 km/hr and returns from Q to P along the same route jogging at 10 km/hr. If the total time taken is 3 hours, what is the distance between P and Q?
+    options:
+      A: 10 km
+      B: 5 km
+      C: 15 km
+      D: 20 km
+    answer: A
+    explanation: d/5 + d/10 = 3 gives 3d/10 = 3, so d = 10 km.
+    tags:
+      - quant
+  - slug: ntpcu-2026-05-07-s1-q031
+    difficulty: medium
+    stem: By which Amendment Act were the words ‘socialist’, ‘secular’, and ‘integrity’ added to the Preamble of the Indian Constitution?
+    options:
+      A: 42nd Amendment Act
+      B: 52nd Amendment Act
+      C: 32nd Amendment Act
+      D: 62nd Amendment Act
+    answer: A
+    explanation: The 42nd Amendment Act, 1976 added ‘socialist’, ‘secular’ and ‘integrity’ to the Preamble.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q032
+    difficulty: medium
+    stem: Who presided over the National Level Conclave of Ministers of States/UTs for Minority Welfare held on 13 September 2025, at Vanijya Bhawan, New Delhi?
+    options:
+      A: George Kurian
+      B: Md. Zama Khan
+      C: Kiren Rijiju
+      D: Om Prakash Rajbhar
+    answer: C
+    explanation: Union Minority Affairs Minister Kiren Rijiju chaired the national conclave of State/UT ministers for minority welfare in September 2025.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q033
+    difficulty: medium
+    stem: Where does the Indian Prime Minister hoist the national flag on the occasion of Independence Day?
+    options:
+      A: Qutb Minar
+      B: Red Fort
+      C: Jantar Mantar
+      D: India Gate
+    answer: B
+    explanation: On 15 August the Prime Minister hoists the national flag at the Red Fort in Delhi and addresses the nation.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q034
+    difficulty: medium
+    stem: In which state of India did Pattachitra paintings originate?
+    options:
+      A: Odisha
+      B: Bihar
+      C: Punjab
+      D: Rajasthan
+    answer: A
+    explanation: Pattachitra is the traditional cloth-scroll painting of Odisha (Puri, Raghurajpur).
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q035
+    difficulty: medium
+    stem: Which factor most directly contributed to the emergence of the Sanyasi–Fakir rebellion in Bengal?
+    options:
+      A: Increased protection from British officials improved rural living conditions.
+      B: Expansion of irrigated farming reduced dependence on religious leaders.
+      C: Stable land rights allowed peasants to negotiate with revenue contractors.
+      D: Forced taxation and famine pushed dispossessed peasants into rebel groups.
+    answer: D
+    explanation: The 1770 Bengal famine and harsh Company revenue demands drove dispossessed peasants and ascetics into the Sanyasi–Fakir revolt.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q036
+    difficulty: medium
+    stem: During the electrolysis of water, hydrogen and oxygen are released in which ratio?
+    options:
+      A: 4:1
+      B: 1:1
+      C: 3:1
+      D: 2:1
+    answer: D
+    explanation: "2H₂O → 2H₂ + O₂, so hydrogen and oxygen are released in a 2 : 1 ratio by volume."
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q037
+    difficulty: medium
+    stem: Which of the following sites contains prehistoric paintings ranging from the Mesolithic to the historic period?
+    options:
+      A: Hampi
+      B: Nalanda
+      C: Pattadakal
+      D: Bhimbetka
+    answer: D
+    explanation: The Bhimbetka rock shelters (Madhya Pradesh) have paintings from the Mesolithic period through historic times.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q038
+    difficulty: medium
+    stem: The Vindhyachal Super Thermal Power Station is located in __________.
+    options:
+      A: Madhya Pradesh
+      B: Gujarat
+      C: Chhattisgarh
+      D: Rajasthan
+    answer: A
+    explanation: NTPC's Vindhyachal plant, India's largest thermal power station, is in Singrauli district, Madhya Pradesh.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q039
+    difficulty: medium
+    stem: When did Ladakh become a union territory of India?
+    options:
+      A: "2020"
+      B: "2019"
+      C: "2021"
+      D: "2017"
+    answer: B
+    explanation: Under the J&K Reorganisation Act, 2019, Ladakh became a separate Union Territory on 31 October 2019.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q040
+    difficulty: medium
+    stem: Which Article of the Indian Constitution provides for the Constitution of municipalities?
+    options:
+      A: Article 243S
+      B: Article 243R
+      C: Article 243P
+      D: Article 243Q
+    answer: D
+    explanation: Article 243Q provides for constituting municipalities (Nagar Panchayats, Municipal Councils and Corporations).
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q041
+    difficulty: medium
+    stem: How does increasing the Amplitude of a sound wave affect the sound produced?
+    options:
+      A: The loudness increases
+      B: The pitch increases
+      C: The frequency decreases
+      D: The speed of the sound increases
+    answer: A
+    explanation: Loudness depends on amplitude; pitch depends on frequency.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q042
+    difficulty: medium
+    stem: Which Indian actor was honored with the ‘Master Humor Award’ at the Macau International Comedy Festival 2025 held in China?
+    options:
+      A: Hrithik Roshan
+      B: Aamir Khan
+      C: Ram Charan
+      D: Akshay Kumar
+    answer: B
+    explanation: Aamir Khan received the Master Humor Award at the Macau International Comedy Festival in 2025.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q043
+    difficulty: medium
+    stem: Extended ASCII, an 8-bit evolution of the original 7-bit ASCII standard, supports international text by expanding the character set. How many total codes does it provide?
+    options:
+      A: 512 codes for voice recordings
+      B: 1024 codes for video compression
+      C: 128 codes limited to English letters
+      D: 256 codes including accented characters
+    answer: D
+    explanation: 8 bits give 2⁸ = 256 codes; the extra 128 cover accented and other characters.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q044
+    difficulty: medium
+    stem: In the Windows 11 File System, a file named mydriver.sys is found in the C:\Windows\System32\drivers folder. Based on its file extension and location, which of the following best describes the purpose and classification of this file?
+    options:
+      A: It is an Application Data File used for temporary user settings and can be safely deleted to free up disk space.
+      B: It is a System Driver File that allows the operating system to communicate with a specific hardware component.
+      C: It is a System Configuration File that holds graphical settings and can be edited with a standard text editor.
+      D: It is an Operating System Log File that records system events and is only read by the Task Manager.
+    answer: B
+    explanation: .sys files in System32\drivers are device drivers that let Windows talk to hardware.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q045
+    difficulty: medium
+    stem: Which institution was founded by Prasanta Chandra Mahalanobis?
+    options:
+      A: Indian Economic Forum
+      B: Indian Statistical Institute
+      C: Planning Commission
+      D: Reserve Bank of India
+    answer: B
+    explanation: P.C. Mahalanobis founded the Indian Statistical Institute in Kolkata in 1931.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q046
+    difficulty: medium
+    stem: Which of the following services is a core component of the tourism industry?
+    options:
+      A: Banking
+      B: Hospitality
+      C: Teaching
+      D: Insurance
+    answer: B
+    explanation: Hospitality (hotels, food, lodging) is at the core of tourism.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q047
+    difficulty: medium
+    stem: What was the Dual Government system introduced after the Battle of Buxar?
+    options:
+      A: A system where the Company collected revenue, and Nawab handled administration
+      B: A system where the French and British shared governance
+      C: A system where the Nawab collected revenue and the Company maintained the army
+      D: A system where the British ruled directly
+    answer: A
+    explanation: Under Clive's Dual Government in Bengal (1765) the Company held the Diwani (revenue) while the Nawab kept Nizamat (administration).
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q048
+    difficulty: medium
+    stem: The Mansabdari System, introduced by Akbar in 1571, was mainly a system of __________.
+    options:
+      A: Land Revenue Collection
+      B: Judicial Reforms
+      C: Military Administration
+      D: Religious Reformation
+    answer: C
+    explanation: Akbar's mansabdari system graded officers by rank (zat and sawar) for military and civil administration.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q049
+    difficulty: medium
+    stem: Which academic institution was responsible for designing the IRIS chip based on the SHAKTI microprocessor, India's push for self-reliance in semiconductor technology, in February 2025?
+    options:
+      A: IIT Madras
+      B: IIT Delhi
+      C: NIT Trichy
+      D: IISc Bangalore
+    answer: A
+    explanation: IIT Madras, which developed the SHAKTI processor, designed the IRIS chip built on it.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q050
+    difficulty: medium
+    stem: Which football player was named the Professional Footballers’ Association (PFA) Player of the Year in August 2025, becoming the first player to win the award three times?
+    options:
+      A: Casemiro
+      B: Lionel Messi
+      C: Mohamed Salah
+      D: Neymar
+    answer: C
+    explanation: Mohamed Salah won the PFA Players' Player of the Year for 2024-25, the first to win it three times.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q051
+    difficulty: medium
+    stem: In November 2025, PM Modi chaired the 60th All India Conference of Directors General and Inspectors General of Police in which city of Chhattisgarh?
+    options:
+      A: Bilaspur
+      B: Raipur
+      C: Korba
+      D: Bhilai
+    answer: B
+    explanation: The 60th DGsP/IGsP Conference was held at Raipur (Nava Raipur), Chhattisgarh, in November 2025.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q052
+    difficulty: medium
+    stem: Which of the following is NOT a characteristic of tertiary services?
+    options:
+      A: Directly processes natural resources
+      B: Often located in urban areas
+      C: Includes tourism, banking, and trade
+      D: Involves face-to-face or remote interaction
+    answer: A
+    explanation: Processing natural resources is primary/secondary activity; tertiary activities provide services.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q053
+    difficulty: medium
+    stem: Which of the following belts of the Northern Plains consists of porous rocky soil where stream water seeps underground?
+    options:
+      A: Delta belt
+      B: Bhabar belt
+      C: Terai belt
+      D: Khadar belt
+    answer: B
+    explanation: In the Bhabar belt along the Shiwalik foothills, pebbly porous deposits make streams disappear underground.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q054
+    difficulty: medium
+    stem: Which wildlife sanctuary is set to host its inaugural female cheetah (Dheera) as part of a breeding/translocation initiative in 2025?
+    options:
+      A: Kuno National Park
+      B: Gandhi Sagar Wildlife Sanctuary
+      C: Gir Wildlife Sanctuary
+      D: Ranthambore National Park
+    answer: B
+    explanation: The female cheetah Dheera was moved from Kuno to Gandhi Sagar Wildlife Sanctuary (Madhya Pradesh) in 2025, its first female cheetah.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q055
+    difficulty: medium
+    stem: |-
+      Which statement is True or False about the Windows 11 Operating System (OS)?
+
+      (i) The OS loads program code directly onto the hard disk for execution, as the CPU can only execute code from permanent storage.  
+      (ii) For multitasking, the OS allocates small CPU time slices to processes, rapidly switching between them, a technique known as Time-Sharing.
+    options:
+      A: (i) True, (ii) False
+      B: (i) False, (ii) False
+      C: (i) True, (ii) True
+      D: (i) False, (ii) True
+    answer: D
+    explanation: Programs are loaded into RAM, not run from the hard disk, so (i) is false. Time-sharing by CPU time slices is how multitasking works, so (ii) is true.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q056
+    difficulty: medium
+    stem: Which of the following indicators is NOT a component of the Human Development Index (HDI)?
+    options:
+      A: Poverty line ratio
+      B: Education index
+      C: Life expectancy
+      D: Gross National Income per capita
+    answer: A
+    explanation: HDI combines life expectancy, education and GNI per capita; poverty ratio is not part of it.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q057
+    difficulty: medium
+    stem: Which of the following is a fat-soluble vitamin that helps in promotion of calcium absorption in the gut for bone health?
+    options:
+      A: Vitamin D
+      B: Vitamin A
+      C: Vitamin B
+      D: Vitamin C
+    answer: A
+    explanation: Vitamin D (fat-soluble) increases calcium absorption from the gut and keeps bones healthy.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q058
+    difficulty: medium
+    stem: Which of the following was the first international agreement to establish legally binding emission reduction targets specifically for developed countries?
+    options:
+      A: Kyoto Protocol
+      B: Rio Declaration
+      C: Paris Agreement
+      D: Basel Convention
+    answer: A
+    explanation: The Kyoto Protocol (1997) set legally binding emission cuts for developed (Annex I) countries.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q059
+    difficulty: medium
+    stem: "In which country was the International Conference on 'Reimagining Existence: Emerging Perspectives in World Literature and Language' held in March 2025?"
+    options:
+      A: India
+      B: Italy
+      C: China
+      D: Russia
+    answer: A
+    explanation: The conference was held on 10–11 March 2025 by the Department of English, XIM University, Bhubaneswar, India.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q060
+    difficulty: medium
+    stem: Which of the following correctly differentiates system software from application software?
+    options:
+      A: Application software loads the operating system; system software performs user tasks
+      B: Both perform the same functions
+      C: System software manages hardware; application software performs user tasks
+      D: System software performs user tasks; application software controls hardware
+    answer: C
+    explanation: System software (e.g. the OS) manages the hardware; application software does the user's tasks.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q061
+    difficulty: medium
+    stem: Under which Article of the Indian Constitution may the President of India proclaim President’s Rule when Constitutional machinery fails in a state?
+    options:
+      A: Article 350
+      B: Article 249
+      C: Article 356
+      D: Article 355
+    answer: C
+    explanation: Article 356 allows President's Rule when constitutional machinery fails in a State.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q062
+    difficulty: medium
+    stem: Which of the following optical properties of light enables sunglasses to reduce glare from sunlight reflected off surfaces such as water or roads?
+    options:
+      A: Refraction
+      B: Diffraction
+      C: Interference
+      D: Polarization
+    answer: D
+    explanation: Reflected glare is largely polarised; polarising sunglasses block that component.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q063
+    difficulty: medium
+    stem: Which type of natural vegetation covers the largest geographical area in India?
+    options:
+      A: Mountain vegetation
+      B: Tidal mangrove vegetation
+      C: Tropical Deciduous vegetation
+      D: Dry Tropical Thorn vegetation
+    answer: C
+    explanation: Tropical deciduous (monsoon) forests are the most widespread vegetation type in India.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q064
+    difficulty: medium
+    stem: In which year did FEMA replace FERA?
+    options:
+      A: "1990"
+      B: "1998"
+      C: "1994"
+      D: "1999"
+    answer: D
+    explanation: The Foreign Exchange Management Act, 1999 replaced FERA, 1973 (in force from June 2000).
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q065
+    difficulty: medium
+    stem: With which country did the United Kingdom (UK) sign the Kensington Treaty, the first treaty between the two countries since the Second World War, in July 2025?
+    options:
+      A: United States
+      B: Japan
+      C: Germany
+      D: France
+    answer: C
+    explanation: The UK and Germany signed the Kensington Treaty in July 2025, their first bilateral treaty since World War II.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q066
+    difficulty: medium
+    stem: Which of the following baskets of the Buddhist Tipitaka contains monastic rules?
+    options:
+      A: Jataka Pitaka
+      B: Sutta Pitaka
+      C: Abhidhamma Pitaka
+      D: Vinaya Pitaka
+    answer: D
+    explanation: The Vinaya Pitaka holds the rules for monks and nuns; the Sutta Pitaka has the Buddha's teachings and the Abhidhamma philosophy.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q067
+    difficulty: medium
+    stem: |-
+      Consider the following statements regarding the provincial administration in the Mughal period and select the correct option.
+
+      **Statement I:** Each Suba was placed under a Subedar or provincial governor who was directly appointed by the Emperor.  
+      **Statement II:** Daroga-i-Dak was responsible for maintaining the communication channel.
+    options:
+      A: Both statements I and II are incorrect.
+      B: Statement I is incorrect, while statement II is correct.
+      C: Both statements I and II are correct.
+      D: Statement I is correct, while statement II is incorrect.
+    answer: C
+    explanation: The Subedar was appointed directly by the emperor, and the Daroga-i-Dak ran the postal and communication system. Both are correct.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q068
+    difficulty: medium
+    stem: Which of the following Union Territories has a Legislative Assembly?
+    options:
+      A: Lakshadweep
+      B: Ladakh
+      C: National Capital Territory of Delhi
+      D: Andaman and Nicobar Islands
+    answer: C
+    explanation: Delhi (with Puducherry and J&K) has a Legislative Assembly; Lakshadweep, Ladakh and A&N Islands do not.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q069
+    difficulty: medium
+    stem: Which Amendment restored the primacy of Fundamental Rights over Directive Principles?
+    options:
+      A: 44th Amendment
+      B: 42nd Amendment
+      C: 74th Amendment
+      D: 84th Amendment
+    answer: A
+    explanation: The 42nd Amendment gave all Directive Principles priority over Fundamental Rights; that was undone after 1977 (the Minerva Mills case, 1980, struck it down). Of the options, the post-Emergency 44th Amendment is the intended answer.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q070
+    difficulty: medium
+    stem: Who among the following led the large-scale armed attack on the Chittagong armoury in April 1930?
+    options:
+      A: Surya Sen
+      B: Chandrasekhar Azad
+      C: Jatin Das
+      D: Bhagat Singh
+    answer: A
+    explanation: Surya Sen (Masterda) led the Chittagong Armoury Raid on 18 April 1930.
+    tags:
+      - general-awareness
+  - slug: ntpcu-2026-05-07-s1-q071
+    difficulty: medium
+    stem: |-
+      Refer to the following series and answer the question. (Counting to be done from left to right only.) (all numbers are single digit numbers only.)  
+      (Left) 9 2 3 1 4 5 6 8 5 4 3 2 1 9 3 4 5 6 7 8 1 2 9 8 3 4 5 2 6 8 2 (Right)  
+      How many such even digits are there, each of which is immediately preceded by a perfect square and immediately followed by an odd digit? (NOTE: 1 is also a perfect square.)
+    options:
+      A: Three
+      B: More than three
+      C: Two
+      D: One
+    answer: B
+    explanation: "Qualifying: 9 2 3, 1 4 5, 1 2 9 and 9 8 3. That is four, i.e. more than three."
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q072
+    difficulty: medium
+    stem: Amit starts from Point Y and drives 14 km towards South. He then turns left and drives 35 km, takes a left and drives 68 km. He then takes a left turn and drives 41 km. He takes a left turn, drives 54 km, turns right and drives 53 km to stop at Point Z. How far (shortest distance) and towards which direction should he drive in order to reach Point Y again? (All turns are 90° turns only unless specified.)
+    options:
+      A: 57 km towards east
+      B: 56 km towards west
+      C: 61 km towards west
+      D: 59 km towards east
+    answer: D
+    explanation: South 14, east 35, north 68, west 41, south 54, west 53 ends 59 km west of Y on the same line. He must drive 59 km east.
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q073
+    difficulty: medium
+    stem: |-
+      What should come in place of ? in the given series based on the English alphabetical order?  
+      SQU TRV USW VTX ?
+    options:
+      A: WVX
+      B: WUY
+      C: WXZ
+      D: WTX
+    answer: B
+    explanation: "Each letter moves +1 in every term: VTX → WUY."
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q074
+    difficulty: medium
+    stem: If 2 is added to each even digit and 2 is subtracted from each odd digit in the number 5973642, then what will be the sum of all the even digits in the new number thus formed?
+    options:
+      A: "24"
+      B: "20"
+      C: "16"
+      D: "18"
+    answer: D
+    explanation: The new number is 3751864. Its even digits are 8, 6, 4, summing to 18.
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q075
+    difficulty: medium
+    stem: John ranked 16th from the bottom and 29th from the top in his class. How many students are there in his class?
+    options:
+      A: "43"
+      B: "41"
+      C: "44"
+      D: "42"
+    answer: C
+    explanation: Total = 16 + 29 − 1 = 44.
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q076
+    difficulty: medium
+    stem: |-
+      What will come in place of the question mark (?) in the following equation if ‘+’ and ‘÷’ are interchanged and ‘−’ and ‘×’ are interchanged?
+
+      603 + 9 × 18 − 6 ÷ 56 = ?
+    options:
+      A: "11"
+      B: "20"
+      C: "16"
+      D: "15"
+    answer: D
+    explanation: 603 ÷ 9 − 18 × 6 + 56 = 67 − 108 + 56 = 15.
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q077
+    difficulty: medium
+    stem: In a certain code language, ‘NORM’ is coded as ‘7341’ and ‘ROME’ is coded as ‘3748’. What is the code for ‘E’ in the given code language?
+    options:
+      A: "4"
+      B: "7"
+      C: "3"
+      D: "8"
+    answer: D
+    explanation: O, R, M are common and share 7, 3, 4. N = 1, so E = 8.
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q078
+    difficulty: medium
+    stem: |-
+      Study the given diagram carefully and answer the question. The numbers in different sections indicate the number of persons working in an organization. (NOTE: You have to take the given data to be true even if it seems to be at variance from commonly known facts.)
+
+      How many such employees are there who also speak German?
+
+      *(Figure: Three overlapping circles: Employees, Male, German Speakers. Regions: Employees only 54; Employees and Male only 25; Male only 43; all three 17; Employees and German only 28; Male and German only 26; German only 15.)*
+    options:
+      A: "43"
+      B: "45"
+      C: "41"
+      D: "28"
+    answer: B
+    explanation: Employees who speak German = Employees ∩ German only (28) + all three (17) = 45.
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q079
+    difficulty: medium
+    stem: Each letter in the word LANGUID is arranged in the English alphabetical order. How many letters are there in the English alphabetical order between the letter which is second from the left and the one which is fourth from the right in the new letter cluster thus formed?
+    options:
+      A: "7"
+      B: "5"
+      C: "4"
+      D: "3"
+    answer: C
+    explanation: "Sorted: A D G I L N U. Second from left is D, fourth from right is I. Between D and I are E, F, G, H, i.e. 4 letters."
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q080
+    difficulty: medium
+    stem: Seven people, Mayank, Nidhi, Palak, Rakesh, Surya, Tina and Vivek, are sitting in a row, facing north. Only two people sit to the right of Rakesh. Nidhi sits to the immediate left of Vivek and Vivek sits third to the left of Rakesh. Palak sits third to the right of Tina, but Palak does not sit at any extreme ends. Rakesh is not an immediate neighbour of Mayank. How many people sit between Tina and Vivek?
+    options:
+      A: Three
+      B: One
+      C: None
+      D: Two
+    answer: C
+    explanation: "Left to right: Nidhi, Vivek, Tina, Surya, Rakesh, Palak, Mayank. Tina sits next to Vivek, so none between them."
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q081
+    difficulty: medium
+    stem: AEHB is related to FJMG in a certain way based on the English alphabetical order. In the same way, DHKE is related to IMPJ. To which of the following is GKNH related, following the same logic?
+    options:
+      A: LPSM
+      B: PLMS
+      C: PLSM
+      D: LPMS
+    answer: A
+    explanation: "Each letter moves +5: GKNH → LPSM."
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q082
+    difficulty: medium
+    stem: "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter cluster.)"
+    options:
+      A: RO-VT
+      B: LI-PN
+      C: PM-TR
+      D: NK-RO
+    answer: D
+    explanation: In RO-VT, LI-PN and PM-TR the first letter moves +4 and the second +5. In NK-RO both move +4.
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q083
+    difficulty: medium
+    stem: Seven boxes A, B, C, D, E, F and G are kept one over the other but not necessarily in the same order. A is kept second from the bottom. Only three boxes are kept between A and G. E is kept at one of the positions below A. Only D is kept between G and F. C is kept at one of the positions above G. How many boxes are kept between B and E?
+    options:
+      A: "1"
+      B: "2"
+      C: "4"
+      D: "3"
+    answer: A
+    explanation: "From the top: C, G, D, F, B, A, E. Only A lies between B and E."
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q084
+    difficulty: medium
+    stem: |-
+      Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusions logically follow/s from the given statements.
+
+      Statements: All cakes are biscuits. All pizzas are biscuits.  
+      Conclusion (I) : Some cakes are pizzas  
+      Conclusion (II) : Some biscuits are pizzas
+    options:
+      A: Both conclusions (I) and (II) follow
+      B: Only conclusion (I) follows
+      C: Only conclusion (II) follows
+      D: Neither conclusion (I) nor (II) follows
+    answer: C
+    explanation: Cakes and pizzas both sit inside biscuits but need not overlap, so I does not follow. All pizzas are biscuits gives some biscuits are pizzas, so II follows.
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q085
+    difficulty: medium
+    stem: Uvx ranked 14th from the top and 79th from the bottom in his class. How many students are there in his class?
+    options:
+      A: "93"
+      B: "92"
+      C: "90"
+      D: "91"
+    answer: B
+    explanation: Total = 14 + 79 − 1 = 92.
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q086
+    difficulty: medium
+    stem: In a certain code language, ‘chest shirt coal’ is coded as 'ym aw xu' and ‘coal lake pig’ is coded as ‘aw yh ky’. How is ‘coal’ coded in the given language?
+    options:
+      A: ym
+      B: aw
+      C: yh
+      D: xu
+    answer: B
+    explanation: ‘coal’ is the only common word and ‘aw’ the only common code.
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q087
+    difficulty: medium
+    stem: |-
+      In a certain code language,
+
+      A + B means ‘A is the son of B’,  
+      A – B means ‘A is the brother of B’,  
+      A x B means ‘A is the wife of B’ and  
+      A ÷ B means ‘A is the father of B’.
+
+      Based on the above, how is S related to K if ‘S + D ÷ F x H – K’?
+    options:
+      A: Brother's wife's father
+      B: Wife's brother
+      C: Wife's father
+      D: Brother's wife's brother
+    answer: D
+    explanation: S is the son of D, who is the father of F, so S is F's brother. F is the wife of H, and H is K's brother. So S is K's brother's wife's brother.
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q088
+    difficulty: medium
+    stem: KH 13 is related to ID 2 in a certain way. In the same way, LO 9 is related to JK −2. To which of the following is LJ 7 related, following the same logic?
+    options:
+      A: JG −6
+      B: KF −4
+      C: KG −6
+      D: JF −4
+    answer: D
+    explanation: "First letter −2, second letter −4, number −11: LJ 7 → JF −4."
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q089
+    difficulty: medium
+    stem: "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter cluster.)"
+    options:
+      A: RP−NL
+      B: LJ−HF
+      C: OM−KI
+      D: EC−ZA
+    answer: D
+    explanation: In RP−NL, LJ−HF and OM−KI each letter moves −4. In EC−ZA, E→Z is −5 and C→A is −2.
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q090
+    difficulty: medium
+    stem: Each vowel in the word TRAJECTORIES is changed to the second letter immediately following it in the English alphabetical order, and each consonant is changed to the second letter immediately preceding it in the English alphabetical order. How many letters will appear exactly twice in the new group of letters thus formed?
+    options:
+      A: Two
+      B: One
+      C: Three
+      D: Four
+    answer: D
+    explanation: TRAJECTORIES becomes R P C H G A R Q P K G Q. R, P, G and Q each appear twice, so four.
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q091
+    difficulty: medium
+    stem: |-
+      R, E, A, D, I, N and G are sitting around a circular table, facing the centre of the table. Only two people sit between N and R when counted from the left of R. G sits third to the left of A. D sits to the immediate right of A. D sits second to the left of N. I is not an immediate neighbor of G.  
+      Who sits third to the right of E?
+    options:
+      A: D
+      B: A
+      C: R
+      D: G
+    answer: A
+    explanation: "Going to the left from A: R, E, G, N, I, D. Third to the right of E is D."
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q092
+    difficulty: medium
+    stem: P is the daughter of Q. Q is the wife of S. T is the mother of X. T is the sister of S. How is T related to P?
+    options:
+      A: Sister
+      B: Father's sister
+      C: Husband's sister
+      D: Mother
+    answer: B
+    explanation: S is P's father and T is S's sister, so T is P's father's sister.
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q093
+    difficulty: medium
+    stem: "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which is the one that DOES NOT belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)"
+    options:
+      A: MJP
+      B: JGM
+      C: URY
+      D: QNT
+    answer: C
+    explanation: MJP, JGM and QNT go −3, +6. URY goes −3, +7.
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q094
+    difficulty: medium
+    stem: |-
+      Which of the following options should come in place of the ‘?’ in the given series based on the English alphabetical order?
+
+      G 5, M 12, S 19, Y 26, ?
+    options:
+      A: D 33
+      B: J 33
+      C: A 33
+      D: E 33
+    answer: D
+    explanation: Letters move +6 (Y → E, wrapping round) and numbers rise by 7, giving E 33.
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q095
+    difficulty: medium
+    stem: |-
+      Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete?
+
+      MCK 10, PFN 13, SIQ 16, VLT 19, ?
+    options:
+      A: YOW 22
+      B: XPW 24
+      C: XOV 22
+      D: YPV 22
+    answer: A
+    explanation: "Each letter moves +3 and the number rises by 3: VLT 19 → YOW 22."
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q096
+    difficulty: medium
+    stem: |-
+      If + means -, - means ×, × means ÷, and ÷ means +, then what will come in place of the question mark (?) in the following equation?
+
+      92 - 8 ÷ 311 + 715 × 11 = ?
+    options:
+      A: "965"
+      B: "975"
+      C: "982"
+      D: "998"
+    answer: C
+    explanation: 92 × 8 + 311 − 715 ÷ 11 = 736 + 311 − 65 = 982.
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q097
+    difficulty: medium
+    stem: |-
+      Select the set in which the numbers are related in the same way as are the numbers of the following sets.
+
+      (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)
+
+      8 - 3 - 24  
+      5 - 8 - 40
+    options:
+      A: 4 - 8 - 43
+      B: 14 - 6 - 34
+      C: 2 - 9 - 15
+      D: 4 - 9 - 36
+    answer: D
+    explanation: "Third = first × second: 8 × 3 = 24, 5 × 8 = 40, 4 × 9 = 36."
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q098
+    difficulty: medium
+    stem: GECD is related to CAYZ in a certain way based on the English alphabetical order. In the same way, AYWX is related to WUST. To which of the following is USQR related, following the same logic?
+    options:
+      A: QNLN
+      B: QOLN
+      C: QPLR
+      D: QOMN
+    answer: D
+    explanation: "Each letter moves −4: USQR → QOMN."
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q099
+    difficulty: medium
+    stem: |-
+      What should come in place of the ‘?’ in the given series?
+
+      5 14 41 122 ? 1094
+    options:
+      A: "365"
+      B: "361"
+      C: "381"
+      D: "368"
+    answer: A
+    explanation: "Each term is ×3 − 1: 122 × 3 − 1 = 365, and 365 × 3 − 1 = 1094."
+    tags:
+      - reasoning
+  - slug: ntpcu-2026-05-07-s1-q100
+    difficulty: medium
+    stem: |-
+      What should come in place of the ‘?’ in the given series?
+
+      13 19 31 55 103 ?
+    options:
+      A: "199"
+      B: "203"
+      C: "190"
+      D: "195"
+    answer: A
+    explanation: "The differences double: 6, 12, 24, 48, 96. 103 + 96 = 199."
+    tags:
+      - reasoning
