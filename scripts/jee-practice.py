@@ -209,6 +209,9 @@ def finish(s: str) -> str:
     return s
 
 
+# Dataset question ids that a paper file already holds (resources/jee-main/paper-matches.json).
+EXCLUDED_IDS: set[str] = set()
+
 # Source image URL → ImageKit URL, from resources/jee-main/imagekit-map.json (loaded in main).
 IMAGES: dict[str, str] = {}
 
@@ -305,6 +308,9 @@ def main(src: str, dst: str, exclude_file: str | None = None, oos_subjects: froz
     slugs: set[str] = set()
     # Newest first inside each chapter; ties keep a stable order by id.
     for q in sorted(qs, key=lambda q: (-(q["year"] or 0), str(q["examDate"] or ""), q["question_id"])):
+        if q["question_id"] in EXCLUDED_IDS:
+            skipped["in a previous-year paper"] += 1
+            continue
         try:
             item = convert(q, oos_subjects)
         except Skip as e:
@@ -362,6 +368,8 @@ if __name__ == "__main__":
     ap.add_argument("exclude", nargs="?", help="JSON list of slugs to leave out (from scripts/jee-katex-check.mjs)")
     ap.add_argument("--oos", default="", help="comma-separated subjects whose out-of-syllabus questions to keep, tagged")
     ap.add_argument("--images", help="imagekit-map.json from scripts/jee-images-upload.py; without it, image questions are left out")
+    ap.add_argument("--exclude-matches", help="paper-matches.json from scripts/jee-classify-papers.py: dataset questions "
+                    "that are also in a paper (tagged to the same chapter) are left out, so practice has one copy")
     ap.add_argument("--image-endpoint", help="ImageKit URL endpoint (e.g. https://ik.imagekit.io/<id>): link every image "
                     "where the upload script puts it, even if it isn't uploaded yet")
     a = ap.parse_args()
@@ -374,4 +382,6 @@ if __name__ == "__main__":
         IMAGES.update({u: f"{a.image_endpoint.rstrip('/')}{folder}/{up.file_name(u)}" for u, folder in folders.items()})
     if a.images:
         IMAGES.update(json.load(open(a.images, encoding="utf-8")))
+    if a.exclude_matches:
+        EXCLUDED_IDS.update(json.load(open(a.exclude_matches, encoding="utf-8")))
     main(a.src, a.dst, a.exclude, frozenset(s for s in a.oos.split(",") if s))

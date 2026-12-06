@@ -97,7 +97,18 @@ npm run content:push
 Papers live in `content/exams/jee-main/<year>/<paper>.yaml` (in git, like the other exams) and appear under Tests.
 `scripts/paper-from-pdf2quiz.py` converts a pdf2quiz folder (`pages/page_NNN.json` + `images/`): it checks the
 answer-key page against the questions, uploads the figures to ImageKit under `/exams/<exam>/<paper>/`, and writes
-the paper file. JEE Main marking is +4 / −1 for every question (`content/exams/jee-main/exam.yaml`).
+the paper file. It repairs two common slips (an escaped line break, LaTeX without `$…$`) and leaves out, with the
+reason in the paper's `source`, questions it can't show faithfully; `scripts/paper-render-check.tsx` lists questions
+that still won't render, for `--skip`. JEE Main marking is +4 / −1 for every question
+(`content/exams/jee-main/exam.yaml`).
+
+`scripts/jee-classify-papers.py` tags each paper question with a JEE chapter (`topic: jee/<subject>/<group>/<chapter>`),
+so it also joins that chapter's practice. A question that is also in the dataset (best same-year match) takes its
+chapter, and the dataset copy is listed in `resources/jee-main/paper-matches.json`; `jee-practice.py
+--exclude-matches` leaves those copies out and `content:push --prune` retires them, so practice holds one copy.
+Other questions get a similarity vote of the 7 nearest dataset questions, which was right 68% of the time on 600
+dataset questions with known chapters. The tags point into `content/jee`, which is not in git: pushing content needs
+that folder built first.
 
 ## Question images
 

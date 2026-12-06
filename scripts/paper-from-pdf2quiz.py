@@ -18,6 +18,7 @@ import base64
 import glob
 import importlib.util
 import json
+import re
 import sys
 import urllib.error
 import urllib.request
@@ -78,12 +79,61 @@ def read_questions(folder: Path) -> list[dict]:
             else:
                 first[q["num"]] = dict(q, page=page, idx=i)
     nums = sorted(first)
-    if nums != list(range(1, len(nums) + 1)):
-        sys.exit(f"Questions are not numbered 1..{len(nums)}: {nums}")
     wrong = [(n, first[n]["answer"], key[n]) for n in key if str(first[n]["answer"]).strip() != key[n]]
     if wrong:
         sys.exit(f"Answer key disagrees with the questions: {wrong}")
     return [first[n] for n in nums]
+
+
+MATH_SEGMENT = re.compile(r"(\$\$.+?\$\$|\$[^$]+\$)", re.DOTALL)
+# A word with LaTeX in it: a command, or a sub/superscript (\rho_{oil}, v^2, 10^{-3}, \frac{1}{2}mv^2).
+MATHY_WORD = re.compile(r"\S*(?:\\[A-Za-z]+|[_^]\{?[\w\-+]+\}?)\S*")
+MATH_JOINER = re.compile(r"^[=<>+\-*/×]$|^\d+(?:\.\d+)?$")
+
+
+def repair_latex(text: str, whole: bool = False) -> str:
+    """Fix two pdf2quiz slips: a literal "\\n" before a capital letter or digit (a line break that was escaped), and
+    LaTeX written without $…$. An option made only of LaTeX is wrapped whole; in a sentence, each run of mathy words
+    (with the operators and numbers between them) is wrapped on its own. Text already inside $…$ is left alone."""
+    text = re.sub(r"\\n(?=[A-Z0-9(\s]|$)", "\n", text)
+    parts = MATH_SEGMENT.split(text)
+    out = []
+    for i, part in enumerate(parts):
+        if i % 2 or "\\" not in part and "^" not in part and "_" not in part:
+            out.append(part)
+            continue
+        if whole and len(parts) == 1 and MATHY_WORD.search(part):
+            out.append(f"${part.strip()}$")
+            continue
+        tokens = re.split(r"(\s+)", part)
+        run: list[str] = []
+        pieces: list[str] = []
+
+        def flush():
+            # A run ends on a mathy word: trailing spaces, operators and numbers go back outside the maths.
+            trailer: list[str] = []
+            while run and not MATHY_WORD.fullmatch(run[-1]):
+                trailer.insert(0, run.pop())
+            if run:
+                pieces.append(f"${''.join(run)}$")
+            pieces.extend(trailer)
+            run.clear()
+
+        for tok in tokens:
+            if MATHY_WORD.fullmatch(tok) or (run and (not tok.strip() or MATH_JOINER.match(tok))):
+                run.append(tok)
+            else:
+                flush()
+                pieces.append(tok)
+        flush()
+        out.append("".join(pieces))
+    return "".join(out)
+
+
+def figure_owner(label: str) -> str:
+    """pdf2quiz labels a figure "question", an option key ("A"), or "option A"."""
+    label = label.strip()
+    return label.split()[-1] if label.lower().startswith("option ") else label
 
 
 def main():
@@ -98,10 +148,15 @@ def main():
     ap.add_argument("--source", required=True)
     ap.add_argument("--exam", default="jee-main")
     ap.add_argument("--no-upload", action="store_true", help="link figures where they would be, without uploading")
+    ap.add_argument("--skip", default="", help="question numbers to leave out, e.g. 42,55 (checked by eye or by the render check)")
+    ap.add_argument("--skip-reason", default="its text did not convert cleanly", help="why --skip questions are left out")
     a = ap.parse_args()
 
     folder = Path(a.folder)
     questions = read_questions(folder)
+    skip = {int(n) for n in a.skip.split(",") if n.strip()}
+    left_out: list[tuple[int, str]] = [(n, "missing from the source") for n in
+                                       sorted(set(range(1, max(q["num"] for q in questions) + 1)) - {q["num"] for q in questions})]
     endpoint = (up.load_env("IMAGEKIT_URL_ENDPOINT") or "").rstrip("/")
     key = up.load_env("IMAGEKIT_PRIVATE_KEY")
     if not endpoint or (not key and not a.no_upload):
@@ -112,18 +167,32 @@ def main():
     out_questions = []
     uploaded = 0
     for q in questions:
+        if q["num"] in skip:
+            left_out.append((q["num"], a.skip_reason))
+            continue
+        files = [folder / "images" / f"p{q['page']}_q{q['idx']}_{k}.png" for k in range(1, len(q.get("figures") or []) + 1)]
+        missing = [f.name for f in files if not f.exists()]
+        if missing:
+            left_out.append((q["num"], "its figures are missing from the source"))
+            continue
+        owners = [figure_owner(f["for"]) for f in q.get("figures") or []]
+        keys = [o["key"] for o in q["options"]]
+        # Picture options sometimes come labelled "question": all options blank, one "question" figure per option.
+        if keys and all(not o["text"].strip() for o in q["options"]) and not any(w in keys for w in owners) \
+                and owners.count("question") == len(keys):
+            owners = keys[:]
+        if any(not o["text"].strip() and o["key"] not in owners for o in q["options"]):
+            left_out.append((q["num"], "its picture options could not be separated"))
+            continue
         figs: dict[str, list[str]] = {}
-        for k, fig in enumerate(q.get("figures") or [], 1):
-            img = folder / "images" / f"p{q['page']}_q{q['idx']}_{k}.png"
-            if not img.exists():
-                sys.exit(f"Q{q['num']}: missing figure {img.name}")
+        for img, owner in zip(files, owners):
             url = f"{endpoint}{ik_folder}/{img.name}" if a.no_upload else upload_file(img, ik_folder, auth)
             uploaded += 0 if a.no_upload else 1
-            figs.setdefault(fig["for"], []).append(f"![figure]({url})")
-        stem = "\n\n".join([q["text"].strip(), *figs.get("question", [])]).strip()
+            figs.setdefault(owner, []).append(f"![figure]({url})")
+        stem = "\n\n".join([repair_latex(q["text"].strip()), *figs.get("question", [])]).strip()
         options = {}
         for o in q["options"]:
-            options[o["key"]] = " ".join([o["text"].strip(), *figs.get(o["key"], [])]).strip()
+            options[o["key"]] = " ".join([repair_latex(o["text"].strip(), whole=True), *figs.get(o["key"], [])]).strip()
         if options:
             answer = str(q["answer"]).strip()
             if answer not in options:
@@ -143,7 +212,11 @@ def main():
         item["explanation"] = f"Answer: {'(' + answer + ')' if options else answer}. From {a.title}."
         out_questions.append(item)
 
-    header = {"slug": a.slug, "title": a.title, "date": a.date, "label": a.label, "source": a.source}
+    source = a.source
+    if left_out:
+        source += " Left out: " + ", ".join(f"Q{n} ({why})" for n, why in sorted(left_out)) + "."
+        print("Left out:", ", ".join(f"Q{n} ({why})" for n, why in sorted(left_out)))
+    header = {"slug": a.slug, "title": a.title, "date": a.date, "label": a.label, "source": source}
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(practice.to_yaml(header) + "\nquestions:\n" + practice.to_yaml(out_questions, 2) + "\n",
