@@ -59,6 +59,18 @@ describe('loadContent: exams and previous-year papers', () => {
     expect(b.questions.find((q) => q.slug === 'fx-pyq-bpsc69-001')?.stem_md_hi).toBe('प्रश्न 1857 में?')
   })
 
+  it('takes numerical questions: no options and a number as the answer, written one way', async () => {
+    const numeric = (answer: string) =>
+      'slug: num\ntitle: T\ndate: 2023-01-01\nlabel: L\nquestions:\n' +
+      `  - { slug: fx-num-1, difficulty: easy, stem: "How many?", answer: ${answer}, explanation: "x" }\n`
+    expect(await problemsWith((dir) => writeFileSync(path.join(dir, 'exams/bpsc/2023/num.yaml'), numeric('"500"')))).toEqual([])
+    expect(await problemsWith((dir) => writeFileSync(path.join(dir, 'exams/bpsc/2023/num.yaml'), numeric('0.25')))).toEqual([])
+    const p = await problemsWith((dir) => writeFileSync(path.join(dir, 'exams/bpsc/2023/num.yaml'), numeric('"0500"')))
+    expect(p).toEqual(['exams/bpsc/2023/num.yaml: fx-num-1: a question with no options needs a number as its answer, written as 500'])
+    const q = await problemsWith((dir) => writeFileSync(path.join(dir, 'exams/bpsc/2023/num.yaml'), numeric('B')))
+    expect(q[0]).toContain('needs a number as its answer')
+  })
+
   it('reports a paper outside a year folder, an unknown topic, a paper without its exam, and a duplicate paper slug', async () => {
     const p = await problemsWith((dir) => {
       writeFileSync(path.join(dir, 'exams/bpsc/stray.yaml'), 'x: 1\n')

@@ -24,6 +24,11 @@ content/ (YAML + Markdown, in git)          content/jee/ (generated, gitignored)
   `allowed_emails` (`npm run invite`).
 - **Answers stay on the server:** signed-in users can't read `questions.correct_key` or `explanation_md`. Starting,
   answering, scoring and review run as Postgres functions (`supabase/migrations/0002_attempts.sql` and later).
+- **Numerical questions:** a question with no options takes a number. Answers are compared as text everywhere
+  (`selected_key = correct_key`), so both sides use one canonical form (`canonicalNumber` in `lib/answers.ts`: no
+  leading zeros, no trailing fractional zeros). The content push refuses a non-canonical numeric answer, the test
+  screen canonicalises what is typed, and `save_answer` refuses anything else
+  (`supabase/migrations/0020_numeric_answers.sql`).
 - **Test builder (New → Build a test):** `create_built_test` takes sections of `chapter_ids` (book chapter quizzes)
   and `topic_ids` (a syllabus node's own practice questions, `questions.topic_id`). The builder lists books and, per
   section of a subject, every node with questions of its own (`syllabusGroups` in `lib/builder.ts`), so courses whose
@@ -86,6 +91,13 @@ npm run content:push
   listed by `jee-katex-check.mjs` and left out.
 - **Python:** the `python` on this machine's PATH is Inkscape's bundled 3.10. It has no PyYAML, so `jee-practice.py`
   writes YAML itself, and no usable certificate store, so `jee-images-upload.py` verifies TLS with `certifi`.
+
+### Previous-year JEE Main papers
+
+Papers live in `content/exams/jee-main/<year>/<paper>.yaml` (in git, like the other exams) and appear under Tests.
+`scripts/paper-from-pdf2quiz.py` converts a pdf2quiz folder (`pages/page_NNN.json` + `images/`): it checks the
+answer-key page against the questions, uploads the figures to ImageKit under `/exams/<exam>/<paper>/`, and writes
+the paper file. JEE Main marking is +4 / −1 for every question (`content/exams/jee-main/exam.yaml`).
 
 ## Question images
 

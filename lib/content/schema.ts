@@ -41,7 +41,7 @@ export const questionShape = z
   .object({
     slug,
     stem: text.pipe(z.string().min(1)),
-    options: z.record(z.string(), text),
+    options: z.record(z.string(), text).default({}), // none = a numerical question (answer is a number)
     answer: text,
     explanation: text.pipe(z.string().min(1)),
     difficulty: z.enum(['easy', 'medium', 'hard']),

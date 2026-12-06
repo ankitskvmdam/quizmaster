@@ -5,6 +5,7 @@ import { Panel, Eyebrow, Mono, SoftPanel } from '@/components/surfaces'
 import { Badge } from '@/components/badge'
 import { cn } from '@/lib/utils'
 import { textLang } from '@/lib/lang'
+import { isNumerical } from '@/lib/answers'
 
 /** One reviewed question: your answer and the correct one, by icon and by word, then the explanation. */
 export function ReviewQuestion({ q, number }: { q: Q; number: number }) {
@@ -28,6 +29,16 @@ export function ReviewQuestion({ q, number }: { q: Q; number: number }) {
         </div>
       </div>
       <Markdown variant="question" source={q.stem_md} />
+      {isNumerical(q.options) ? (
+        <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 rounded-lg border border-hairline px-3 py-2.5 text-sm">
+          <dt className="text-muted-foreground">Your answer</dt>
+          <dd className={cn('font-mono', status === 'correct' ? 'text-correct-fg' : status === 'wrong' ? 'text-wrong-fg' : 'text-muted-foreground')}>
+            {q.selected_key ?? 'Not answered'}
+          </dd>
+          <dt className="text-muted-foreground">Correct answer</dt>
+          <dd className="font-mono text-correct-fg">{q.correct_key}</dd>
+        </dl>
+      ) : (
       <ul className="flex flex-col gap-2">
         {q.options.map((o) => {
           const isCorrect = o.key === q.correct_key
@@ -61,6 +72,7 @@ export function ReviewQuestion({ q, number }: { q: Q; number: number }) {
           )
         })}
       </ul>
+      )}
       <SoftPanel className="flex flex-col gap-1.5">
         <Eyebrow>Explanation</Eyebrow>
         <Markdown variant="explanation" source={q.explanation_md} />

@@ -1,4 +1,5 @@
 import { readdir, readFile } from 'node:fs/promises'
+import { canonicalNumber } from '@/lib/answers'
 import path from 'node:path'
 import matter from 'gray-matter'
 import { parse as parseYaml } from 'yaml'
@@ -196,13 +197,25 @@ export async function loadContent(root: string): Promise<ContentBundle> {
     const keys = Object.keys(q.options)
     const expected = OPTION_KEYS.slice(0, keys.length)
     let ok = true
-    if (keys.length < 2 || keys.length > 6 || keys.some((k, i) => k !== expected[i])) {
-      issues.push({ file, message: `${q.slug}: options must be A, B, … in order, between 2 and 6 of them` })
-      ok = false
-    }
-    if (!keys.includes(q.answer)) {
-      issues.push({ file, message: `${q.slug}: answer "${q.answer}" is not one of the options (${keys.join(', ')})` })
-      ok = false
+    if (keys.length === 0) {
+      // A numerical question: the answer is a number, stored the one way the app compares it (lib/answers.ts).
+      const canonical = canonicalNumber(q.answer)
+      if (canonical === null || canonical !== q.answer) {
+        issues.push({
+          file,
+          message: `${q.slug}: a question with no options needs a number as its answer, written as ${canonical ?? 'e.g. 500 or 0.25'}`,
+        })
+        ok = false
+      }
+    } else {
+      if (keys.length < 2 || keys.length > 6 || keys.some((k, i) => k !== expected[i])) {
+        issues.push({ file, message: `${q.slug}: options must be A, B, … in order, between 2 and 6 of them` })
+        ok = false
+      }
+      if (!keys.includes(q.answer)) {
+        issues.push({ file, message: `${q.slug}: answer "${q.answer}" is not one of the options (${keys.join(', ')})` })
+        ok = false
+      }
     }
     const folded = foldedIntoList(q.stem)
     if (folded) {
