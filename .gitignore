@@ -46,3 +46,6 @@ next-env.d.ts
 resource/
 # Source books (copyrighted; local only)
 /resources/
+
+# JEE questions come from a third-party dataset: kept local, loaded with content:push, never committed
+/content/jee/
