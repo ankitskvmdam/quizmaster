@@ -1,17 +1,19 @@
 """Build JEE chapter practice from the jee-data-base export.
 
     python -I scripts/jee-practice.py resources/jee-main/questions.json content/jee [resources/jee-main/katex-bad.json]
-        [--oos chemistry]   keep that subject's out-of-syllabus questions, tagged out-of-syllabus
+        [--oos chemistry] [--images resources/jee-main/imagekit-map.json] [--image-endpoint https://ik.imagekit.io/<id>]
+        --oos keeps that subject's out-of-syllabus questions, tagged out-of-syllabus
 
 Reads the JSON export (see scripts/jee-export.py) and writes a `jee` course:
 content/jee/<subject>/<chapter group>/<chapter>/questions.yaml. Only single-answer questions with a stored answer,
-no images, inside the current syllabus and not marked bonus are kept. The dataset's own explanations are NOT copied:
+inside the current syllabus and not marked bonus are kept; questions with figures only once every figure is on ImageKit. The dataset's own explanations are NOT copied:
 each explanation is the answer and the paper it came from. content/jee/ is gitignored: the questions come from a
 third-party dataset and must not be published.
 """
 import argparse
 import collections
 import html
+import importlib.util
 import json
 import re
 import shutil
@@ -62,7 +64,16 @@ class ToMarkdown(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
-        if tag in ("img", "picture", "source", "svg", "math", "iframe"):
+        if tag == "img":
+            # Figures are served from ImageKit (scripts/jee-images-upload.py); one not uploaded yet keeps the question out.
+            ik = IMAGES.get(html.unescape(a.get("src") or ""))
+            if not ik:
+                raise Skip("image not on ImageKit")
+            self.emit(f"\n\n![figure]({ik})\n\n" if self.cell is None else f"![figure]({ik})")
+            return
+        if tag in ("picture", "source"):
+            return
+        if tag in ("svg", "math", "iframe"):
             raise Skip(tag)
         if tag == "style":
             self.skip_depth += 1
@@ -198,6 +209,10 @@ def finish(s: str) -> str:
     return s
 
 
+# Source image URL → ImageKit URL, from resources/jee-main/imagekit-map.json (loaded in main).
+IMAGES: dict[str, str] = {}
+
+
 def to_md(raw: str) -> str:
     p = ToMarkdown()
     p.feed(raw or "")
@@ -230,8 +245,6 @@ def convert(q: dict, oos_subjects: frozenset[str] = frozenset()) -> dict:
         raise Skip("out of syllabus")
     if q["isBonus"]:
         raise Skip("bonus")
-    if q["isImgQuestion"] or any(q["isImgOption"]):
-        raise Skip("image")
     if len(q["correct_options"]) != 1:
         raise Skip("no answer")
     ids = [o["identifier"] for o in q["options"]]
@@ -348,5 +361,17 @@ if __name__ == "__main__":
     ap.add_argument("dst", help="output folder, normally content/jee")
     ap.add_argument("exclude", nargs="?", help="JSON list of slugs to leave out (from scripts/jee-katex-check.mjs)")
     ap.add_argument("--oos", default="", help="comma-separated subjects whose out-of-syllabus questions to keep, tagged")
+    ap.add_argument("--images", help="imagekit-map.json from scripts/jee-images-upload.py; without it, image questions are left out")
+    ap.add_argument("--image-endpoint", help="ImageKit URL endpoint (e.g. https://ik.imagekit.io/<id>): link every image "
+                    "where the upload script puts it, even if it isn't uploaded yet")
     a = ap.parse_args()
+    if a.image_endpoint:
+        # The upload script names each file deterministically, so its URL is known before it's uploaded.
+        spec = importlib.util.spec_from_file_location("jee_upload", Path(__file__).with_name("jee-images-upload.py"))
+        up = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(up)
+        folders = up.image_urls(json.load(open(a.src, encoding="utf-8")))
+        IMAGES.update({u: f"{a.image_endpoint.rstrip('/')}{folder}/{up.file_name(u)}" for u, folder in folders.items()})
+    if a.images:
+        IMAGES.update(json.load(open(a.images, encoding="utf-8")))
     main(a.src, a.dst, a.exclude, frozenset(s for s in a.oos.split(",") if s))
