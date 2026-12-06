@@ -8,6 +8,8 @@ export type RawLesson = { id: string; topicId: string; slug: string; title: stri
 /** Live (not retired) questions only. */
 export type RawQuestion = { topicId: string | null; chapterId: string | null }
 export type BookKind = 'book' | 'topic' | 'monthly'
+/** What the test builder lists under a subject: a shelf of books, or a syllabus section's practice questions. */
+export type BuilderGroupKind = BookKind | 'syllabus'
 export type RawBook = {
   id: string
   topicId: string
@@ -49,6 +51,8 @@ export type TreeNode = RawTopic & {
   lessonCount: number
   doneCount: number
   questionCount: number
+  /** Practice questions on this node itself (questions.topic_id), not rolled up: what the test builder can pick. */
+  ownQuestionCount: number
 }
 
 export type Tree = {
@@ -66,7 +70,7 @@ export function buildTree(input: TreeInput): Tree {
   const byId = new Map<string, TreeNode>()
   const byPath = new Map<string, TreeNode>()
   for (const t of input.topics) {
-    const node: TreeNode = { ...t, depth: t.path.split('/').length, children: [], lessons: [], books: [], taggedChapters: [], lessonCount: 0, doneCount: 0, questionCount: 0 }
+    const node: TreeNode = { ...t, depth: t.path.split('/').length, children: [], lessons: [], books: [], taggedChapters: [], lessonCount: 0, doneCount: 0, questionCount: 0, ownQuestionCount: 0 }
     byId.set(t.id, node)
     byPath.set(t.path, node)
   }
@@ -77,6 +81,10 @@ export function buildTree(input: TreeInput): Tree {
     else roots.push(n)
   }
   for (const l of input.lessons) byId.get(l.topicId)?.lessons.push(l)
+  for (const q of input.questions) {
+    const own = q.topicId ? byId.get(q.topicId) : undefined
+    if (own) own.ownQuestionCount += 1
+  }
 
   const perChapter = new Map<string, number>()
   for (const q of input.questions) if (q.chapterId) perChapter.set(q.chapterId, (perChapter.get(q.chapterId) ?? 0) + 1)

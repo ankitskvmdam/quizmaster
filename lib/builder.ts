@@ -58,3 +58,48 @@ export function splitCount(total: number, available: number[]): number[] {
     }
   }
 }
+
+// ---------------------------------------------------------------------------
+// Syllabus picks: practice questions that live in the course tree (questions.topic_id), not in a book chapter.
+// The builder lists them beside the books; their ids carry a "t:" prefix so a section can mix both kinds.
+// ---------------------------------------------------------------------------
+const TOPIC_PICK = 't:'
+
+type PickNode = { id: string; name: string; ownQuestionCount: number; children: PickNode[] }
+export type SyllabusGroup = {
+  id: string
+  title: string
+  kind: 'syllabus'
+  chapters: { id: string; number: number; title: string; questionCount: number }[]
+}
+
+/** A section's picks as create_built_test takes them. */
+export function sectionPicks(ids: string[]): { chapter_ids: string[]; topic_ids: string[] } {
+  return {
+    chapter_ids: ids.filter((id) => !id.startsWith(TOPIC_PICK)),
+    topic_ids: ids.filter((id) => id.startsWith(TOPIC_PICK)).map((id) => id.slice(TOPIC_PICK.length)),
+  }
+}
+
+/**
+ * One group per section of a subject (plus the subject itself when it has questions of its own), listing every node
+ * under it that has practice questions of its own. A node gives only its own questions (create_built_test), so
+ * nothing is counted twice. Deeper nodes are named by their path under the section ("Bihar › 1857").
+ */
+export function syllabusGroups(root: PickNode): SyllabusGroup[] {
+  const picks = (n: PickNode, label: string[]): { id: string; title: string; questionCount: number }[] => [
+    ...(n.ownQuestionCount > 0 ? [{ id: TOPIC_PICK + n.id, title: label.join(' › ') || n.name, questionCount: n.ownQuestionCount }] : []),
+    ...n.children.flatMap((c) => picks(c, [...label, c.name])),
+  ]
+  const group = (n: PickNode, list: { id: string; title: string; questionCount: number }[]): SyllabusGroup => ({
+    id: TOPIC_PICK + n.id,
+    title: n.name,
+    kind: 'syllabus',
+    chapters: list.map((p, i) => ({ id: p.id, number: i + 1, title: p.title, questionCount: p.questionCount })),
+  })
+  const groups = root.children.map((c) => group(c, picks(c, [])))
+  if (root.ownQuestionCount > 0) {
+    groups.unshift(group(root, [{ id: TOPIC_PICK + root.id, title: root.name, questionCount: root.ownQuestionCount }]))
+  }
+  return groups.filter((g) => g.chapters.length > 0)
+}

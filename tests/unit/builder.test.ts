@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { defaultMinutes, parseBuiltTest, splitCount } from '@/lib/builder'
+import { defaultMinutes, parseBuiltTest, sectionPicks, splitCount, syllabusGroups } from '@/lib/builder'
+import type { TreeNode } from '@/lib/courses/tree'
 
 const form = (entries: [string, string][]) => {
   const f = new FormData()
@@ -42,5 +43,38 @@ describe('splitCount', () => {
   })
   it('stops at what the sections have', () => {
     expect(splitCount(50, [4, 6])).toEqual([4, 6])
+  })
+})
+
+describe('sectionPicks', () => {
+  it('sends book chapters as chapter_ids and syllabus picks as topic_ids', () => {
+    expect(sectionPicks(['c1', 't:n1', 'c2', 't:n2'])).toEqual({ chapter_ids: ['c1', 'c2'], topic_ids: ['n1', 'n2'] })
+    expect(sectionPicks(['c1'])).toEqual({ chapter_ids: ['c1'], topic_ids: [] })
+  })
+})
+
+describe('syllabusGroups', () => {
+  const node = (id: string, name: string, own: number, children: TreeNode[] = []) =>
+    ({ id, name, ownQuestionCount: own, children }) as unknown as TreeNode
+  it('makes one group per section, listing every node with questions of its own', () => {
+    const root = node('phy', 'Physics', 0, [
+      node('mech', 'Mechanics', 0, [node('kin', 'Kinematics', 12), node('empty', 'Empty', 0), node('wpe', 'Work and energy', 7)]),
+      node('opt', 'Optics', 4),
+      node('none', 'Nothing here', 0),
+    ])
+    expect(syllabusGroups(root)).toEqual([
+      { id: 't:mech', title: 'Mechanics', kind: 'syllabus', chapters: [
+        { id: 't:kin', number: 1, title: 'Kinematics', questionCount: 12 },
+        { id: 't:wpe', number: 2, title: 'Work and energy', questionCount: 7 },
+      ] },
+      { id: 't:opt', title: 'Optics', kind: 'syllabus', chapters: [{ id: 't:opt', number: 1, title: 'Optics', questionCount: 4 }] },
+    ])
+  })
+  it('names deeper nodes by their path under the section, and keeps questions on the subject itself', () => {
+    const root = node('gs', 'History', 3, [node('mod', 'Modern', 2, [node('bihar', 'Bihar', 0, [node('1857', '1857', 5)])])])
+    expect(syllabusGroups(root).map((g) => [g.title, g.chapters.map((c) => c.title)])).toEqual([
+      ['History', ['History']],
+      ['Modern', ['Modern', 'Bihar › 1857']],
+    ])
   })
 })

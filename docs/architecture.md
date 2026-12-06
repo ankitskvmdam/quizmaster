@@ -24,6 +24,10 @@ content/ (YAML + Markdown, in git)          content/jee/ (generated, gitignored)
   `allowed_emails` (`npm run invite`).
 - **Answers stay on the server:** signed-in users can't read `questions.correct_key` or `explanation_md`. Starting,
   answering, scoring and review run as Postgres functions (`supabase/migrations/0002_attempts.sql` and later).
+- **Test builder (New → Build a test):** `create_built_test` takes sections of `chapter_ids` (book chapter quizzes)
+  and `topic_ids` (a syllabus node's own practice questions, `questions.topic_id`). The builder lists books and, per
+  section of a subject, every node with questions of its own (`syllabusGroups` in `lib/builder.ts`), so courses whose
+  questions live only in the tree, like JEE, can be picked.
 - **Rendering:** `components/markdown.tsx` renders all content with react-markdown, remark-gfm, remark-math and
   rehype-katex. Images are plain `<img>` tags at natural size, capped to the column, lazy-loaded.
 

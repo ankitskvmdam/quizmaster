@@ -1,5 +1,6 @@
 import 'server-only'
-import type { BookKind } from '@/lib/courses/tree'
+import type { BuilderGroupKind } from '@/lib/courses/tree'
+import { syllabusGroups } from '@/lib/builder'
 import { createClient } from '@/lib/supabase/server'
 import { isNewItem, nextCaCategory, nextLesson } from '@/lib/home'
 import { formatMonth } from '@/lib/periods'
@@ -273,13 +274,13 @@ export async function getFeed(limit = 20): Promise<FeedItem[]> {
 }
 
 export type BuilderChapter = { id: string; number: number; title: string; questionCount: number }
-export type BuilderBook = { id: string; title: string; kind: BookKind; chapters: BuilderChapter[] }
+export type BuilderBook = { id: string; title: string; kind: BuilderGroupKind; chapters: BuilderChapter[] }
 /** A node of the syllabus tree that can be practised whole (its subtree and every chapter that covers it). */
 export type BuilderNode = { id: string; name: string; questionCount: number }
 export type BuilderSubject = BuilderNode & { sections: BuilderNode[]; books: BuilderBook[] }
 export type BuilderCourse = { slug: string; name: string; subjects: BuilderSubject[] }
 
-/** Courses → subjects → (whole sections, and books with their chapters), only what has questions. */
+/** Courses → subjects → (whole sections, books with their chapters, and syllabus sections), only what has questions. */
 export async function getBuilderCourses(): Promise<BuilderCourse[]> {
   const courses = await allCourses()
   return courses
@@ -294,7 +295,7 @@ export async function getBuilderCourses(): Promise<BuilderCourse[]> {
           questionCount: root.questionCount,
           sections: root.children.filter((n) => n.questionCount > 0).map((n) => ({ id: n.id, name: n.name, questionCount: n.questionCount })),
           books: root.books
-            .map((b) => ({
+            .map((b): BuilderBook => ({
               id: b.id,
               title: b.title,
               kind: b.kind,
@@ -302,7 +303,9 @@ export async function getBuilderCourses(): Promise<BuilderCourse[]> {
                 .filter((ch) => (ch.questionCount ?? 0) > 0)
                 .map((ch) => ({ id: ch.id, number: ch.number, title: ch.title, questionCount: ch.questionCount ?? 0 })),
             }))
-            .filter((b) => b.chapters.length > 0),
+            .filter((b) => b.chapters.length > 0)
+            // Practice questions that live in the tree (e.g. every JEE chapter), grouped by section.
+            .concat(syllabusGroups(root)),
         })),
     }))
     .filter((c) => c.subjects.length > 0)

@@ -20,7 +20,7 @@ type Section = { key: number; subjectId: string; chapters: string[] }
 type Subject = BuilderSubject & { label: string }
 
 const PRESETS = [10, 20, 50, 100]
-const KIND_WORD = { book: 'Book summary', topic: 'Topic-wise notes', monthly: 'Month' } as const
+const KIND_WORD = { book: 'Book summary', topic: 'Topic-wise notes', monthly: 'Month', syllabus: 'Chapter practice' } as const
 
 /** Questions in a section: the sum over its chapters (a chapter belongs to one book, so nothing is counted twice). */
 function available(subject: Subject | undefined, chapters: string[]) {

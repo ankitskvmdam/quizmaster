@@ -3,7 +3,7 @@
 import { revalidatePath } from 'next/cache'
 import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
-import { parseBuiltTest } from '@/lib/builder'
+import { parseBuiltTest, sectionPicks } from '@/lib/builder'
 import { isMonthKey, monthToDate } from '@/lib/periods'
 import { parseContentLang } from '@/lib/lang'
 
@@ -63,7 +63,7 @@ export async function createBuiltTest(_prev: ActionResult, formData: FormData): 
   const { sections, count, durationSec, mode, title } = parsed.value
   const supabase = await createClient()
   const created = await supabase.rpc('create_built_test', {
-    p_sections: sections.map((ids) => ({ chapter_ids: ids })),
+    p_sections: sections.map(sectionPicks),
     p_count: count,
     ...(durationSec ? { p_duration_sec: durationSec } : {}),
     ...(title ? { p_title: title } : {}),
