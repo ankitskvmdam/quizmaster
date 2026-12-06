@@ -93,9 +93,19 @@ const shared: Components = {
     )
   },
   img({ src, alt }) {
-    // Content images come from the repo; plain <img> keeps markdown simple.
-    // eslint-disable-next-line @next/next/no-img-element
-    return <img src={typeof src === 'string' ? src : undefined} alt={alt ?? ''} className="my-5 w-full rounded-lg" />
+    // Question figures (structures, diagrams) are served from ImageKit's CDN with year-long caching; a plain <img>
+    // keeps that URL stable, so the browser reuses one copy wherever the same figure appears. Natural size, never
+    // wider than the column; a white backing keeps transparent line drawings readable in dark mode.
+    return (
+      // eslint-disable-next-line @next/next/no-img-element
+      <img
+        src={typeof src === 'string' ? src : undefined}
+        alt={alt ?? ''}
+        loading="lazy"
+        decoding="async"
+        className="my-3 inline-block h-auto max-w-full rounded-lg bg-white align-middle"
+      />
+    )
   },
 }
 

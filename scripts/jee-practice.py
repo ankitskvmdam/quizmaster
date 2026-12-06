@@ -1,15 +1,19 @@
 """Build JEE chapter practice from the jee-data-base export.
 
     python -I scripts/jee-practice.py resources/jee-main/questions.json content/jee [resources/jee-main/katex-bad.json]
+        [--oos chemistry] [--images resources/jee-main/imagekit-map.json] [--image-endpoint https://ik.imagekit.io/<id>]
+        --oos keeps that subject's out-of-syllabus questions, tagged out-of-syllabus
 
 Reads the JSON export (see scripts/jee-export.py) and writes a `jee` course:
 content/jee/<subject>/<chapter group>/<chapter>/questions.yaml. Only single-answer questions with a stored answer,
-no images, inside the current syllabus and not marked bonus are kept. The dataset's own explanations are NOT copied:
+inside the current syllabus and not marked bonus are kept; questions with figures only once every figure is on ImageKit. The dataset's own explanations are NOT copied:
 each explanation is the answer and the paper it came from. content/jee/ is gitignored: the questions come from a
 third-party dataset and must not be published.
 """
+import argparse
 import collections
 import html
+import importlib.util
 import json
 import re
 import shutil
@@ -52,6 +56,7 @@ class ToMarkdown(HTMLParser):
         self.stack: list[str] = []
         self.table: list[list[str]] | None = None
         self.cell: list[str] | None = None
+        self.colspan = 1
         self.skip_depth = 0
 
     def emit(self, s: str):
@@ -59,7 +64,16 @@ class ToMarkdown(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
-        if tag in ("img", "picture", "source", "svg", "math", "iframe"):
+        if tag == "img":
+            # Figures are served from ImageKit (scripts/jee-images-upload.py); one not uploaded yet keeps the question out.
+            ik = IMAGES.get(html.unescape(a.get("src") or ""))
+            if not ik:
+                raise Skip("image not on ImageKit")
+            self.emit(f"\n\n![figure]({ik})\n\n" if self.cell is None else f"![figure]({ik})")
+            return
+        if tag in ("picture", "source"):
+            return
+        if tag in ("svg", "math", "iframe"):
             raise Skip(tag)
         if tag == "style":
             self.skip_depth += 1
@@ -81,13 +95,19 @@ class ToMarkdown(HTMLParser):
                 raise Skip("tr outside table")
             self.table.append([])
         elif tag in ("td", "th"):
-            if a.get("colspan", "1") != "1" or a.get("rowspan", "1") != "1":
-                raise Skip("merged cells")
+            if a.get("rowspan", "1") != "1":
+                raise Skip("merged rows")
             if self.table is None or not self.table:
                 raise Skip("cell outside row")
+            # A cell merged across columns is followed by empty cells, so every row keeps the same width.
+            self.colspan = int(a.get("colspan") or 1)
             self.cell = []
-        elif tag in ("ol", "ul", "li"):
-            raise Skip("html list")
+        elif tag in ("ol", "ul"):
+            if self.cell is not None or self.table is not None:
+                raise Skip("list in table")
+            self.emit("\n\n")
+        elif tag == "li":
+            self.emit("\n\n- ")
         elif tag not in self.IGNORED:
             raise Skip(f"tag {tag}")
 
@@ -104,7 +124,10 @@ class ToMarkdown(HTMLParser):
             md = finish("".join(self.cell)).replace("\n", " ").strip()
             # A pipe inside maths would split the cell.
             self.table[-1].append(md.replace("|", "\\vert "))
+            self.table[-1].extend([""] * (self.colspan - 1))
             self.cell = None
+        elif tag in ("ol", "ul", "li"):
+            self.emit("\n\n")
         elif tag == "table" and self.table is not None:
             rows = [r for r in self.table if r]
             self.table = None
@@ -121,23 +144,73 @@ class ToMarkdown(HTMLParser):
         self.emit(data.replace("\xa0", " "))
 
 
+def braced(s: str, start: int) -> int:
+    """Index just past the {…} group that opens at s[start]; -1 if the braces don't close."""
+    depth = 0
+    for i in range(start, len(s)):
+        if s[i] == "{" and (i == 0 or s[i - 1] != "\\"):
+            depth += 1
+        elif s[i] == "}" and s[i - 1] != "\\":
+            depth -= 1
+            if depth == 0:
+                return i + 1
+    return -1
+
+
+def plain_tex_to_katex(m: str) -> str:
+    """Rewrite plain-TeX constructs KaTeX doesn't know (\\matrix, \\eqalign, \\root, \\buildrel) into ones it does."""
+    for macro, env in (("\\pmatrix", "pmatrix"), ("\\matrix", "matrix"), ("\\eqalign", "aligned")):
+        while True:
+            i = m.find(macro + "{")
+            if i < 0:
+                i = m.find(macro + " {")
+            if i < 0:
+                break
+            j = m.index("{", i)
+            end = braced(m, j)
+            if end < 0:
+                raise Skip("unclosed " + macro)
+            body = m[j + 1:end - 1].replace("\\cr", "\\\\")
+            m = m[:i] + "\\begin{" + env + "}" + body + "\\end{" + env + "}" + m[end:]
+    m = re.sub(r"\\root\s*(\{[^{}]*\}|\S+)\s*\\of", lambda r: "\\sqrt[" + r.group(1).strip("{}") + "]", m)
+    m = re.sub(r"\\buildrel\s*(\{[^{}]*\}|\S+)\s*\\over\s*(\{[^{}]*\}|\S+)",
+               lambda r: "\\overset{" + r.group(1).strip("{}") + "}{" + r.group(2).strip("{}") + "}", m)
+    return m
+
+
+# The plain-TeX "½" idiom some questions use for small fractions: \raise…\hbox{$\scriptstyle 1$}…\lower…\hbox{…}
+NICEFRAC = re.compile(r"\\raise[\d.]+ex\\hbox\{\$\\scriptstyle\s*([^$]*)\$\}\s*\\kern-?[\d.]+em/"
+                      r"\\kern-?[\d.]+em\s*\\lower[\d.]+ex\\hbox\{\$\\scriptstyle\s*([^$]*)\$\}")
+
+
 def finish(s: str) -> str:
     """Turn the sub/sup markers into KaTeX and dollar-dollar maths into single-dollar inline maths."""
-    s = re.sub(r"\$\$(.+?)\$\$", lambda m: "$" + m.group(1).strip().replace("\n", " ") + "$", s, flags=re.S)
+    s = NICEFRAC.sub(lambda r: "\\tfrac{" + r.group(1).strip() + "}{" + r.group(2).strip() + "}", s)
+    s = re.sub(r"\$\$(.+?)\$\$",
+               lambda m: "$" + plain_tex_to_katex(m.group(1).strip().replace("\n", " ")) + "$", s, flags=re.S)
     if "$$" in s:
         raise Skip("unbalanced $$")
 
     def script(m):
         tag, inner = m.group(1), m.group(2)
-        if "$" in inner or "\x00" in inner:
-            raise Skip("maths inside sub/sup")
+        if "\x00" in inner:
+            raise Skip("nested sub/sup")
         mark = "_" if tag == "sub" else "^"
-        return "$" + mark + "{" + text_math(inner.strip()) + "}$" if inner.strip() else ""
+        # Text and maths mixed inside one sub/sup: text goes in \text{}, maths goes in as it is.
+        parts = re.split(r"\$([^$]*)\$", inner)
+        tex = "".join(
+            (p if i % 2 else (text_math(p) if p.strip() else "")) for i, p in enumerate(parts)
+        ).strip()
+        return "$" + mark + "{" + tex + "}$" if tex else ""
 
     s = re.sub(r"\x00(sub|sup)\x01(.*?)\x00/\1\x01", script, s, flags=re.S)
     if "\x00" in s:
         raise Skip("unclosed sub/sup")
     return s
+
+
+# Source image URL → ImageKit URL, from resources/jee-main/imagekit-map.json (loaded in main).
+IMAGES: dict[str, str] = {}
 
 
 def to_md(raw: str) -> str:
@@ -164,15 +237,14 @@ def to_md(raw: str) -> str:
     return md
 
 
-def convert(q: dict) -> dict:
+def convert(q: dict, oos_subjects: frozenset[str] = frozenset()) -> dict:
     if q["type"] != "mcq":
         raise Skip(f"type {q['type']}")
-    if q["isOutOfSyllabus"]:
+    oos = bool(q["isOutOfSyllabus"])
+    if oos and q["subject"] not in oos_subjects:
         raise Skip("out of syllabus")
     if q["isBonus"]:
         raise Skip("bonus")
-    if q["isImgQuestion"] or any(q["isImgOption"]):
-        raise Skip("image")
     if len(q["correct_options"]) != 1:
         raise Skip("no answer")
     ids = [o["identifier"] for o in q["options"]]
@@ -187,14 +259,18 @@ def convert(q: dict) -> dict:
     if len(set(options.values())) != 4:
         raise Skip("duplicate options")
     paper = re.sub(r"\s*\(Online\)", "", q["paperTitle"] or "").strip() or f"JEE Main {q['year']}"
-    return {
+    item = {
         "difficulty": q["difficulty"] or "medium",
         "stem": to_md(q["question"]),
         "options": options,
         "answer": answer,
-        "explanation": f"Answer: ({answer}). From {paper}.",
+        "explanation": f"Answer: ({answer}). From {paper}."
+        + (" This question is outside the current JEE Main syllabus." if oos else ""),
         "source": paper,
     }
+    if oos:
+        item["tags"] = ["out-of-syllabus"]
+    return item
 
 
 def to_yaml(data, indent: int = 0) -> str:
@@ -217,7 +293,7 @@ def to_yaml(data, indent: int = 0) -> str:
     return pad + json.dumps(data, ensure_ascii=False)
 
 
-def main(src: str, dst: str, exclude_file: str | None = None):
+def main(src: str, dst: str, exclude_file: str | None = None, oos_subjects: frozenset[str] = frozenset()):
     qs = json.load(open(src, encoding="utf-8"))
     # Slugs whose maths KaTeX can't render (from scripts/jee-katex-check.mjs).
     exclude = set(json.load(open(exclude_file, encoding="utf-8"))) if exclude_file else set()
@@ -230,7 +306,7 @@ def main(src: str, dst: str, exclude_file: str | None = None):
     # Newest first inside each chapter; ties keep a stable order by id.
     for q in sorted(qs, key=lambda q: (-(q["year"] or 0), str(q["examDate"] or ""), q["question_id"])):
         try:
-            item = convert(q)
+            item = convert(q, oos_subjects)
         except Skip as e:
             skipped[str(e).split(" ")[0] if str(e).startswith("tag") else str(e)] += 1
             continue
@@ -280,4 +356,22 @@ def main(src: str, dst: str, exclude_file: str | None = None):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
+    ap = argparse.ArgumentParser(description="Build JEE chapter practice from the jee-data-base export.")
+    ap.add_argument("src", help="questions.json from scripts/jee-export.py")
+    ap.add_argument("dst", help="output folder, normally content/jee")
+    ap.add_argument("exclude", nargs="?", help="JSON list of slugs to leave out (from scripts/jee-katex-check.mjs)")
+    ap.add_argument("--oos", default="", help="comma-separated subjects whose out-of-syllabus questions to keep, tagged")
+    ap.add_argument("--images", help="imagekit-map.json from scripts/jee-images-upload.py; without it, image questions are left out")
+    ap.add_argument("--image-endpoint", help="ImageKit URL endpoint (e.g. https://ik.imagekit.io/<id>): link every image "
+                    "where the upload script puts it, even if it isn't uploaded yet")
+    a = ap.parse_args()
+    if a.image_endpoint:
+        # The upload script names each file deterministically, so its URL is known before it's uploaded.
+        spec = importlib.util.spec_from_file_location("jee_upload", Path(__file__).with_name("jee-images-upload.py"))
+        up = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(up)
+        folders = up.image_urls(json.load(open(a.src, encoding="utf-8")))
+        IMAGES.update({u: f"{a.image_endpoint.rstrip('/')}{folder}/{up.file_name(u)}" for u, folder in folders.items()})
+    if a.images:
+        IMAGES.update(json.load(open(a.images, encoding="utf-8")))
+    main(a.src, a.dst, a.exclude, frozenset(s for s in a.oos.split(",") if s))

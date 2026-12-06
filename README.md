@@ -4,7 +4,7 @@ An invite-only web app for learning and practising BPSC-level General Studies: a
 practice MCQs per subject (History, Civics, Geography, Economics), plus book gists with an end-of-chapter quiz.
 
 - **Stack:** Next.js 16 (App Router) · Supabase (Postgres, Auth) · Tailwind CSS v4 · shadcn/ui · KaTeX
-- **Design:** [`DESIGN_DIRECTION.md`](DESIGN_DIRECTION.md) · **Spec:** [`docs/superpowers/specs/`](docs/superpowers/specs/)
+- **Design:** [`DESIGN_DIRECTION.md`](DESIGN_DIRECTION.md) · **Architecture:** [`docs/architecture.md`](docs/architecture.md) · **Spec:** [`docs/superpowers/specs/`](docs/superpowers/specs/)
 
 ## What's in the app
 
