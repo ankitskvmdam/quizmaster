@@ -601,10 +601,11 @@ export async function pushContent(
   // Questions: a topic question or a current-affairs question; every question in the files is live.
   const questionRows = [...questionPlan.create, ...questionPlan.update]
   const writeQuestions = async (rows: QuestionRow[], paperTestId: (q: QuestionRow) => string | null) => {
-    if (!rows.length) return
+    // In batches: one statement for thousands of rows outlives the cloud database's statement timeout.
+    for (const batch of chunk(rows, 500)) {
     must(
       await db.from('questions').upsert(
-        rows.map((q) => ({
+        batch.map((q) => ({
           slug: q.slug,
           topic_id: q.topicRef ? topicId.get(q.topicRef)! : null,
           ca_month_id: q.caMonthRef ? monthId.get(q.caMonthRef)! : null,
@@ -628,6 +629,7 @@ export async function pushContent(
       ),
       'write questions',
     )
+    }
   }
   // A paper's own questions need the paper's id, so they are written after the tests below.
   await writeQuestions(questionRows.filter((q) => !q.paperRef), () => null)
