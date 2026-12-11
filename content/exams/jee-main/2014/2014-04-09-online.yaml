@@ -2,7 +2,7 @@ slug: "2014-04-09-online"
 title: "JEE Main 2014 (9 Apr, Online)"
 date: "2014-04-09"
 label: "9 Apr, Online"
-source: "AcadXL PDF of the JEE Main 2014 paper, 9 Apr (online), with its answer key. Left out: Q14 (its picture options could not be separated), Q58 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2014 paper, 9 Apr (online), with its answer key. Left out: Q11 (its formula did not convert cleanly), Q14 (its picture options could not be separated), Q58 (its picture options could not be separated), Q84 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2014-04-09-online-001"
     difficulty: "medium"
@@ -113,17 +113,6 @@ questions:
       D: "$P_0T_0R$"
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
-
-  - slug: "jee-main-2014-04-09-online-011"
-    difficulty: "medium"
-    stem: "Modern vacuum pumps can evacuate a vessel down to a pressure of $4.0 \\times 10^{-15}$ atm. at room temperature (300 K). Taking R = 8.3 JK$^{-1}$ mole$^{-1}$, 1 atm = 105 Pa and N$_{\\text{Avogadro}} = 6 \\times 10^{23}$$mol^{-1}$, the mean distance between molecules of gas in an evacuated vessel will be of the order of :"
-    options:
-      A: "$0.2\\mu m$"
-      B: "$0.2mm$"
-      C: "$0.2cm$"
-      D: "$0.2nm$"
-    answer: "B"
-    explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-012"
     difficulty: "medium"
@@ -894,17 +883,6 @@ questions:
       D: "$\\frac{1}{2} \\sin 2x + c$"
     answer: "A"
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
-
-  - slug: "jee-main-2014-04-09-online-084"
-    difficulty: "medium"
-    stem: "The integral $\\int_0^{1/2} \\frac{\\ln(1$ + 2x)}{1 + $4x^2}$ dx equals"
-    options:
-      A: "$\\frac{\\pi}{4} \\ln 2$"
-      B: "$\\frac{\\pi}{16} \\ln 2$"
-      C: "$\\frac{\\pi}{8} \\ln 2$"
-      D: "$\\frac{\\pi}{32} \\ln 2$"
-    answer: "B"
-    explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-085"
     difficulty: "medium"

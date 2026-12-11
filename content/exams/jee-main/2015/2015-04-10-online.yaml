@@ -2,7 +2,7 @@ slug: "2015-04-10-online"
 title: "JEE Main 2015 (10 Apr, Online)"
 date: "2015-04-10"
 label: "10 Apr, Online"
-source: "AcadXL PDF of the JEE Main 2015 paper, 10 Apr (online), with its answer key. Left out: Q10 (its picture options could not be separated), Q17 (its picture options could not be separated), Q56 (its figures are missing from the source)."
+source: "AcadXL PDF of the JEE Main 2015 paper, 10 Apr (online), with its answer key. Left out: Q10 (its picture options could not be separated), Q17 (its picture options could not be separated), Q56 (its figures are missing from the source), Q57 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2015-04-10-online-001"
     difficulty: "medium"
@@ -586,17 +586,6 @@ questions:
       D: "Hell-volhard-zelinsky reaction"
     answer: "D"
     explanation: "Answer: (D). From JEE Main 2015 (10 Apr, Online)."
-
-  - slug: "jee-main-2015-04-10-online-057"
-    difficulty: "medium"
-    stem: "The correct order of basicity is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2015-04-10-online/p22_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2015-04-10-online/p22_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2015-04-10-online/p22_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2015-04-10-online/p22_q1_4.png)"
-    options:
-      A: "$\\begin{array}{c} \\mathrm{NH_2} \\\\ \\chemfig{*6(=-(-NH_2)=-)} \\end{array} < \\begin{array}{c} \\mathrm{NH_2} \\\\ \\chemfig{*6(=-(-NH_2)=-)(-OCH_3)} \\end{array} < \\begin{array}{c} \\mathrm{NH_2} \\\\ \\chemfig{*6(=-(-NH_2)=-)(-NO_2)} \\end{array} < \\mathrm{CH_3NH_2}$"
-      B: "$\\begin{array}{c} \\mathrm{NH_2} \\\\ \\chemfig{*6(=-(-NH_2)=-)(-OCH_3)} \\end{array} < \\begin{array}{c} \\mathrm{NH_2} \\\\ \\chemfig{*6(=-(-NH_2)=-)(-NO_2)} \\end{array} < \\begin{array}{c} \\mathrm{NH_2} \\\\ \\chemfig{*6(=-(-NH_2)=-)} \\end{array} < \\mathrm{CH_3NH_2}$"
-      C: "$\\begin{array}{c} \\mathrm{NH_2} \\\\ \\chemfig{*6(=-(-NH_2)=-)(-NO_2)} \\end{array} < \\begin{array}{c} \\mathrm{NH_2} \\\\ \\chemfig{*6(=-(-NH_2)=-)} \\end{array} < \\begin{array}{c} \\mathrm{NH_2} \\\\ \\chemfig{*6(=-(-NH_2)=-)(-OCH_3)} \\end{array} < \\mathrm{CH_3NH_2}$"
-      D: "$\\mathrm{CH_3NH_2} < \\begin{array}{c} \\mathrm{NH_2} \\\\ \\chemfig{*6(=-(-NH_2)=-)} \\end{array} < \\begin{array}{c} \\mathrm{NH_2} \\\\ \\chemfig{*6(=-(-NH_2)=-)(-OCH_3)} \\end{array} < \\begin{array}{c} \\mathrm{NH_2} \\\\ \\chemfig{*6(=-(-NH_2)=-)(-NO_2)} \\end{array}$"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2015 (10 Apr, Online)."
 
   - slug: "jee-main-2015-04-10-online-058"
     difficulty: "medium"

@@ -2,7 +2,7 @@ slug: "2013-04-23-online"
 title: "JEE Main 2013 (23 Apr, Online)"
 date: "2013-04-23"
 label: "23 Apr, Online"
-source: "AcadXL PDF of the JEE Main 2013 paper, 23 Apr (online), with its answer key. Left out: Q54 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2013 paper, 23 Apr (online), with its answer key. Left out: Q54 (its picture options could not be separated), Q76 (its formula did not convert cleanly), Q86 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2013-04-23-online-001"
     difficulty: "medium"
@@ -818,17 +818,6 @@ questions:
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2013 (23 Apr, Online)."
 
-  - slug: "jee-main-2013-04-23-online-076"
-    difficulty: "medium"
-    stem: "Let R = \\{ (x,y) : x,y $\\in$ N $\\text{$ and } $x^2$ - 4xy + $3y^2$ = 0 \\}, where N is the set of all natural numbers. Then the relation R is:"
-    options:
-      A: "reflexive but neither symmetric nor transitive."
-      B: "symmetric and transitive."
-      C: "reflexive and symmetric,"
-      D: "reflexive and transitive."
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2013 (23 Apr, Online)."
-
   - slug: "jee-main-2013-04-23-online-077"
     difficulty: "medium"
     stem: "Let A, other than I or -I, be a 2 × 2 real matrix such that $A^2$ = I, I being the unit matrix. Let Tr(A) be the sum of diagonal elements of A. Statement-1: Tr(A) = 0 Statement-2: det(A) = -1"
@@ -927,17 +916,6 @@ questions:
       D: "$x \\log \\big|1 - \\sqrt{2 + x^2}\\big| + c$"
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2013 (23 Apr, Online)."
-
-  - slug: "jee-main-2013-04-23-online-086"
-    difficulty: "medium"
-    stem: "The value of $\\int_{-\\pi/2}^{\\pi/2} \\frac{\\sin^2$ x}{1 + $2^x}\\,dx$ is :"
-    options:
-      A: "$\\pi$"
-      B: "$\\frac{\\pi}{2}$"
-      C: "$4\\pi$"
-      D: "$\\frac{\\pi}{4}$"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2013 (23 Apr, Online)."
 
   - slug: "jee-main-2013-04-23-online-087"
     difficulty: "medium"

@@ -2,7 +2,7 @@ slug: "2019-04-09-s1"
 title: "JEE Main 2019 (9 Apr, Shift 1)"
 date: "2019-04-09"
 label: "9 Apr, Shift 1"
-source: "AcadXL PDF of the JEE Main 2019 paper, 9 Apr Shift 1, with its answer key."
+source: "AcadXL PDF of the JEE Main 2019 paper, 9 Apr Shift 1, with its answer key. Left out: Q42 (its formula did not convert cleanly), Q56 (its formula did not convert cleanly), Q83 (its formula did not convert cleanly), Q84 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2019-04-09-s1-001"
     difficulty: "medium"
@@ -455,17 +455,6 @@ questions:
     answer: "D"
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 1)."
 
-  - slug: "jee-main-2019-04-09-s1-042"
-    difficulty: "medium"
-    stem: "The major product of the following reaction is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s1/p16_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s1/p16_q1_2.png)"
-    options:
-      A: "$$\\begin{array}{c} \\mathrm{CH_3} \\\\ | \\\\ \\left[\\right. \\end{array} \\begin{array}{c} \\mathrm{C} \\end{array} \\begin{array}{c} \\mathrm{H} \\end{array} \\begin{array}{c} \\mathrm{Cl} \\end{array} \\mathrm{CH_3} \\right]_n$"
-      B: "$$\\begin{array}{c} \\mathrm{OH} \\\\ | \\\\ \\left[\\right. \\end{array} \\begin{array}{c} \\mathrm{C} \\end{array} \\begin{array}{c} \\mathrm{H} \\end{array} \\begin{array}{c} \\mathrm{Cl} \\end{array} \\mathrm{CH_3} \\right]_n$"
-      C: "$$\\begin{array}{c} \\mathrm{CH_3} \\\\ | \\\\ \\left[\\right. \\end{array} \\begin{array}{c} \\mathrm{C} \\end{array} \\begin{array}{c} \\mathrm{H} \\end{array} \\begin{array}{c} \\mathrm{Cl} \\end{array} \\mathrm{CH_3} \\right]_n$"
-      D: "$$\\begin{array}{c} \\mathrm{CH_3} \\\\ | \\\\ \\left[\\right. \\end{array} \\begin{array}{c} \\mathrm{C} \\end{array} \\begin{array}{c} \\mathrm{H} \\end{array} \\begin{array}{c} \\mathrm{Cl} \\end{array} \\mathrm{CH_3} \\right]_n$"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 1)."
-
   - slug: "jee-main-2019-04-09-s1-043"
     difficulty: "medium"
     stem: "Excessive release of $CO_2$ into the atmosphere results in"
@@ -608,17 +597,6 @@ questions:
       D: "$\\begin{array}{c} \\text{ } \\\\ \\text{OH} \\\\\n\\end{array}$"
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 1)."
-
-  - slug: "jee-main-2019-04-09-s1-056"
-    difficulty: "medium"
-    stem: "The major product of the following reaction is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s1/p22_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s1/p22_q1_2.png)"
-    options:
-      A: "$\\begin{array}{c} \\text{(A)} \\\\ \\chemfig{*6(-=-=OH) } \\end{array}$"
-      B: "$\\begin{array}{c} \\text{(B)} \\\\ \\chemfig{*6(= - = - = - )} \\end{array}$"
-      C: "$\\begin{array}{c} \\text{(C)} \\\\ \\chemfig{*6(-=-=OH) } \\end{array}$"
-      D: "$\\begin{array}{c} \\text{(D)} \\\\ \\chemfig{*6(= - = - = - )} \\end{array}$"
-    answer: "B"
-    explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 1)."
 
   - slug: "jee-main-2019-04-09-s1-057"
     difficulty: "medium"
@@ -903,28 +881,6 @@ questions:
       B: "Four rational numbers"
       C: "Two irrational and one rational number"
       D: "Four irrational numbers"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 1)."
-
-  - slug: "jee-main-2019-04-09-s1-083"
-    difficulty: "medium"
-    stem: "$\\int \\sec^{2}x \\cdot \\cot^{\\frac{4}{3}}x$ \\, dx $\\text{$ is equal to}"
-    options:
-      A: "$3\\tan^{-\\frac{1}{3}}x + C$"
-      B: "$-\\frac{3}{4}\\tan^{-\\frac{1}{3}}x + C$"
-      C: "$-3\\tan^{-\\frac{1}{3}}x + C$"
-      D: "$-3\\cot^{-\\frac{1}{3}}x + C$"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 1)."
-
-  - slug: "jee-main-2019-04-09-s1-084"
-    difficulty: "medium"
-    stem: "The value of $\\int_{0}^{\\pi/2} \\frac{\\sin^{3}x}{\\sin$ x + $\\cos$ x} dx $\\text{$ is:}"
-    options:
-      A: "$\\frac{\\pi - 1}{2}$"
-      B: "$\\frac{\\pi - 2}{8}$"
-      C: "$\\frac{\\pi - 1}{4}$"
-      D: "$\\frac{\\pi - 2}{4}$"
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 1)."
 

@@ -2,7 +2,7 @@ slug: "2021-08-27-s1"
 title: "JEE Main 2021 (27 Aug, Shift 1)"
 date: "2021-08-27"
 label: "27 Aug, Shift 1"
-source: "AcadXL PDF of the JEE Main 2021 paper, 27 Aug Shift 1, with its answer key. Left out: Q14 (its picture options could not be separated), Q37 (its picture options could not be separated), Q43 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2021 paper, 27 Aug Shift 1, with its answer key. Left out: Q14 (its picture options could not be separated), Q28 (its formula did not convert cleanly), Q31 (its formula did not convert cleanly), Q37 (its picture options could not be separated), Q43 (its picture options could not be separated), Q47 (its formula did not convert cleanly), Q65 (its formula did not convert cleanly), Q74 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2021-08-27-s1-001"
     difficulty: "medium"
@@ -255,12 +255,6 @@ questions:
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2021 (27 Aug, Shift 1)."
 
-  - slug: "jee-main-2021-08-27-s1-028"
-    difficulty: "medium"
-    stem: "The alternating current is given by, i = $\\left\\{ \\sqrt{42} \\sin\\left( \\frac{2\\pi}{T}$ t $\\right) + 10 \\right\\}$ A. The R.M.S. value of this current is \\_\\_\\_\\_ A."
-    answer: "11"
-    explanation: "Answer: 11. From JEE Main 2021 (27 Aug, Shift 1)."
-
   - slug: "jee-main-2021-08-27-s1-029"
     difficulty: "medium"
     stem: "A circuit is arranged as shown in figure. The output voltage $V_o$ is equal to \\_\\_\\_\\_ V.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-08-27-s1/p11_q3_1.png)"
@@ -272,17 +266,6 @@ questions:
     stem: "A transmitting antenna has a height of 320m and that of receiving antenna is 2000m. The maximum distance between them for satisfactory communication in line of sight mode is d. The value of d is \\_\\_\\_\\_ km."
     answer: "224"
     explanation: "Answer: 224. From JEE Main 2021 (27 Aug, Shift 1)."
-
-  - slug: "jee-main-2021-08-27-s1-031"
-    difficulty: "medium"
-    stem: "The unit of the van der Waals gas equation parameter 'a' in $\\left($ P + $\\frac{an^2}{V^2} \\right)$ (V - nb) = nRT is:"
-    options:
-      A: "$dm^{3}mol^{-1}$"
-      B: "$kgms^{-1}$"
-      C: "$atmdm^{6}mol^{-2}$"
-      D: "$kgms^{-2}$"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2021 (27 Aug, Shift 1)."
 
   - slug: "jee-main-2021-08-27-s1-032"
     difficulty: "medium"
@@ -427,17 +410,6 @@ questions:
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2021 (27 Aug, Shift 1)."
 
-  - slug: "jee-main-2021-08-27-s1-047"
-    difficulty: "medium"
-    stem: "The structure of the starting compound P used in the reaction given below is: $\\begin{array}{c} \\text{P} \\\\ \\xrightarrow[2. H_3O^+]{1. NaOCl} \\\\ \\ce{CH=CH-COOH} \\end{array}$\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-08-27-s1/p18_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-08-27-s1/p18_q1_2.png)"
-    options:
-      A: "$\\begin{array}{c} \\text{ } \\\\ \\ce{\\chemfig{*6(-=-=-=)}-O} \\end{array}$"
-      B: "$\\begin{array}{c} \\text{ } \\\\ \\ce{CH=CH-C(=O)CH3} \\end{array}$"
-      C: "$\\begin{array}{c} \\text{ } \\\\ \\ce{CH=CH-COOH} \\end{array}$"
-      D: "$\\begin{array}{c} \\text{ } \\\\ \\ce{\\chemfig{*5(-=-=)}-C(=O)-} \\end{array}$"
-    answer: "B"
-    explanation: "Answer: (B). From JEE Main 2021 (27 Aug, Shift 1)."
-
   - slug: "jee-main-2021-08-27-s1-048"
     difficulty: "medium"
     stem: "Which of the following is not a correct statement for primary aliphatic amines?"
@@ -575,17 +547,6 @@ questions:
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2021 (27 Aug, Shift 1)."
 
-  - slug: "jee-main-2021-08-27-s1-065"
-    difficulty: "medium"
-    stem: "$\\sum_{k=0}^{20} \\left(\\begin{matrix}20$ \\\\ $k\\end{matrix}\\right)^2$"
-    options:
-      A: "$40C_{21}$"
-      B: "$41C_{20}$"
-      C: "$40C_{20}$"
-      D: "$40C_{19}$"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2021 (27 Aug, Shift 1)."
-
   - slug: "jee-main-2021-08-27-s1-066"
     difficulty: "medium"
     stem: "Let $A$ be a fixed point $(0, 6)$ and $B$ be a moving point $(2t, 0)$. Let $M$ be the mid-point of $AB$ and the perpendicular bisector of $AB$ meets the $y$-axis at $C$. The locus of the mid-point $P$ of $MC$ is"
@@ -673,17 +634,6 @@ questions:
       D: "$\\frac{5}{2 + \\sqrt{3}}$"
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2021 (27 Aug, Shift 1)."
-
-  - slug: "jee-main-2021-08-27-s1-074"
-    difficulty: "medium"
-    stem: "$\\int_{6}^{16} \\frac{\\log_{e} x^{2}}{\\log_{e} x^{2} + \\log_{e} (x^{2}$ - 44x + 484)} dx is equal to"
-    options:
-      A: "5"
-      B: "10"
-      C: "8"
-      D: "6"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2021 (27 Aug, Shift 1)."
 
   - slug: "jee-main-2021-08-27-s1-075"
     difficulty: "medium"

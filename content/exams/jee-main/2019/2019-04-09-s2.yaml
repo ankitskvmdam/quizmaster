@@ -2,7 +2,7 @@ slug: "2019-04-09-s2"
 title: "JEE Main 2019 (9 Apr, Shift 2)"
 date: "2019-04-09"
 label: "9 Apr, Shift 2"
-source: "AcadXL PDF of the JEE Main 2019 paper, 9 Apr Shift 2, with its answer key. Left out: Q51 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2019 paper, 9 Apr Shift 2, with its answer key. Left out: Q21 (its formula did not convert cleanly), Q51 (its picture options could not be separated), Q55 (its formula did not convert cleanly), Q82 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2019-04-09-s2-001"
     difficulty: "medium"
@@ -221,17 +221,6 @@ questions:
       B: "$6.67 \\times 10^{-4}Wb$"
       C: "$3.67 \\times 10^{-4}Wb$"
       D: "$6.67 \\times 10^{-3}Wb$"
-    answer: "B"
-    explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
-
-  - slug: "jee-main-2019-04-09-s2-021"
-    difficulty: "medium"
-    stem: "A very long solenoid of radius R is carrying current I(t) = $kte^{-\\alpha$ t} (k > 0), as a function of time (t $\\geq$ 0). Counterclockwise current is taken to be positive. A circular conducting coil of radius 2R is placed in the equatorial plane of the solenoid and concentric with the solenoid. The current induced in the outer coil is correctly depicted, as a function of time, by:"
-    options:
-      A: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s2/p8_q1_1.png)"
-      B: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s2/p8_q1_2.png)"
-      C: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s2/p8_q1_3.png)"
-      D: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s2/p8_q1_4.png)"
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
@@ -587,17 +576,6 @@ questions:
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
-  - slug: "jee-main-2019-04-09-s2-055"
-    difficulty: "medium"
-    stem: "The major product of the following reaction is: $\\begin{array}{c} \\mathrm{OH} \\\\ | \\\\ \\chemfig{*6(-=-=-=)}-CH_2OH \\\\ | \\\\ CO_2Et \\end{array} \\xrightarrow[\\mathrm{CHCl_3}]{H_2SO_4(\\mathrm{cat.})}$\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s2/p19_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s2/p19_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s2/p19_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s2/p19_q1_4.png)"
-    options:
-      A: "$\\begin{array}{c} \\mathrm{OH} \\\\ | \\\\ \\chemfig{*6(-=-=-=)}-CH_2O \\end{array}$"
-      B: "$\\begin{array}{c} \\mathrm{OH} \\\\ | \\\\ \\chemfig{*6(-=-=-=)}-COOH \\end{array}$"
-      C: "$\\begin{array}{c} \\mathrm{OH} \\\\ | \\\\ \\chemfig{*6(-=-=-=)}-CH_2OEt \\end{array}$"
-      D: "$\\begin{array}{c} \\mathrm{OH} \\\\ | \\\\ \\chemfig{*6(-=-=-=)}-CO_2Et \\end{array}$"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
-
   - slug: "jee-main-2019-04-09-s2-056"
     difficulty: "medium"
     stem: "Hinsberg's reagent is:"
@@ -883,17 +861,6 @@ questions:
       D: "$\\frac{2}{\\pi}$"
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
-
-  - slug: "jee-main-2019-04-09-s2-082"
-    difficulty: "medium"
-    stem: "If $\\int e^{\\sec x} \\left(\\sec x \\tan x f(x) + (\\sec x \\tan x + \\sec^2 x)\\right) dx = e^{\\sec x} f(x) + C$, then a possible choice of $f(x)$ is:"
-    options:
-      A: "$\\sec x - \\tan x - \\frac{1}{2}$"
-      B: "$\\sec x + \\tan x + \\frac{1}{2}$"
-      C: "$\\x\\sec x + \\tan x + \\frac{1}{2}$"
-      D: "$\\sec x + \\x\\tan x - \\frac{1}{2}$"
-    answer: "B"
-    explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-083"
     difficulty: "medium"

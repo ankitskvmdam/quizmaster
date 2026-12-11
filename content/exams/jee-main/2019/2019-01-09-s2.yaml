@@ -2,7 +2,7 @@ slug: "2019-01-09-s2"
 title: "JEE Main 2019 (9 Jan, Shift 2)"
 date: "2019-01-09"
 label: "9 Jan, Shift 2"
-source: "AcadXL PDF of the JEE Main 2019 paper, 9 Jan Shift 2, with its answer key. Left out: Q54 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2019 paper, 9 Jan Shift 2, with its answer key. Left out: Q38 (its formula did not convert cleanly), Q52 (its formula did not convert cleanly), Q54 (its picture options could not be separated), Q59 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2019-01-09-s2-001"
     difficulty: "medium"
@@ -411,17 +411,6 @@ questions:
     answer: "A"
     explanation: "Answer: (A). From JEE Main 2019 (9 Jan, Shift 2)."
 
-  - slug: "jee-main-2019-01-09-s2-038"
-    difficulty: "medium"
-    stem: "Which of the following compounds is not aromatic?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-01-09-s2/p15_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-01-09-s2/p15_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-01-09-s2/p15_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-01-09-s2/p15_q1_4.png)"
-    options:
-      A: "$\\begin{tikzpicture}[baseline=(current bounding box.center)] \\draw (0,0) .. controls (1,0.5) and (2,0) .. (3,0); \\draw (0,0) -- (3,0); \\draw (1.5,0.75) arc (90:270:0.5cm); \\end{tikzpicture}$"
-      B: "$\\begin{tikzpicture}[baseline=(current bounding box.center)] \\draw (0,0) .. controls (1,0.5) and (2,0) .. (3,0); \\draw (0,0) -- (3,0); \\draw (1.5,0.75) arc (90:270:0.5cm); \\end{tikzpicture}$"
-      C: "$\\begin{tikzpicture}[baseline=(current bounding box.center)] \\draw (0,0) .. controls (1,0.5) and (2,0) .. (3,0); \\draw (0,0) -- (3,0); \\draw (1.5,0.75) arc (90:270:0.5cm); \\end{tikzpicture}$"
-      D: "$\\begin{tikzpicture}[baseline=(current bounding box.center)] \\draw (0,0) .. controls (1,0.5) and (2,0) .. (3,0); \\draw (0,0) -- (3,0); \\draw (1.5,0.75) arc (90:270:0.5cm); \\end{tikzpicture}$"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2019 (9 Jan, Shift 2)."
-
   - slug: "jee-main-2019-01-09-s2-039"
     difficulty: "medium"
     stem: "Which of the following conditions in drinking water causes methemoglobinemia?"
@@ -565,17 +554,6 @@ questions:
     answer: "A"
     explanation: "Answer: (A). From JEE Main 2019 (9 Jan, Shift 2)."
 
-  - slug: "jee-main-2019-01-09-s2-052"
-    difficulty: "medium"
-    stem: "Homoleptic octahedral complexes of a metal ion $\\textsuperscript{M^{3+}}$ with three monodentate ligands $L_1, L_2$ and $L_3$ absorb wavelengths in the region of green, blue and red respectively. The increasing order of the ligand strength is:"
-    options:
-      A: "$L_3 > L_1 > L_2.$"
-      B: "$L_1 > L_2 > L_3.$"
-      C: "$L_2 > L_1 > L_3.$"
-      D: "$L_3 > L_2 > L_1.$"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2019 (9 Jan, Shift 2)."
-
   - slug: "jee-main-2019-01-09-s2-053"
     difficulty: "medium"
     stem: "The products formed in the reaction of cumene with $O_2$ followed by treatment with dil HCl are:"
@@ -628,17 +606,6 @@ questions:
       B: "$(D) < (C) < (A) < (B)$"
       C: "$(A) < (B) < (C) < (D)$"
       D: "$(A) < (B) < (D) < (C)$"
-    answer: "B"
-    explanation: "Answer: (B). From JEE Main 2019 (9 Jan, Shift 2)."
-
-  - slug: "jee-main-2019-01-09-s2-059"
-    difficulty: "medium"
-    stem: "The major product obtained in the following reaction is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-01-09-s2/p25_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-01-09-s2/p25_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-01-09-s2/p25_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-01-09-s2/p25_q1_4.png)"
-    options:
-      A: "$\\begin{array}{c} \\text{(A)} \\\\ \\chemfig{*6(-=-=-=)} \\text{-} \\chemfig{C(-[::+60]H)(-[::+60]CH_3)C(=[::+60]NHCOCH_3)} \\end{array}$"
-      B: "$\\begin{array}{c} \\text{(B)} \\\\ \\chemfig{*6(-=-=-=)} \\text{-} \\chemfig{C(=[::+60]OH)(-[::+60]CH_3)C(=[::+60]NHCOCH_3)} \\end{array}$"
-      C: "$\\begin{array}{c} \\text{(C)} \\\\ \\chemfig{*6(-=-=-=)} \\text{-} \\chemfig{C(=[::+60]OH)(-[::+60]CH_3)C(=[::+60]NH_2)} \\end{array}$"
-      D: "$\\begin{array}{c} \\text{(D)} \\\\ \\chemfig{*6(-=-=-=)} \\text{-} \\chemfig{C(=[::+60]OCH_3)(-[::+60]CH_3)C(=[::+60]NH_2)} \\end{array}$"
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2019 (9 Jan, Shift 2)."
 

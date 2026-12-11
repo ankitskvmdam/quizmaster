@@ -2,7 +2,7 @@ slug: "2019-01-11-s1"
 title: "JEE Main 2019 (11 Jan, Shift 1)"
 date: "2019-01-11"
 label: "11 Jan, Shift 1"
-source: "AcadXL PDF of the JEE Main 2019 paper, 11 Jan Shift 1, with its answer key."
+source: "AcadXL PDF of the JEE Main 2019 paper, 11 Jan Shift 1, with its answer key. Left out: Q47 (its formula did not convert cleanly), Q53 (its formula did not convert cleanly), Q54 (its formula did not convert cleanly), Q55 (its formula did not convert cleanly), Q56 (its formula did not convert cleanly), Q74 (its formula did not convert cleanly), Q77 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2019-01-11-s1-001"
     difficulty: "medium"
@@ -510,17 +510,6 @@ questions:
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2019 (11 Jan, Shift 1)."
 
-  - slug: "jee-main-2019-01-11-s1-047"
-    difficulty: "medium"
-    stem: "For the cell Zn(s) | $Zn^{2+}(aq)$ || $M^{+}(aq)$ | M(s), different half cells and their standard electrode potentials are given below: $\\begin{array}{c|c|c|c|c} M^{+}(aq)/M(s)$ & $Au^{3+}(aq)/Au(s)$ & $Ag^{+}(aq)/Ag(s)$ & $Fe^{3+}(aq)/Fe^{2+}(aq)$ & $Fe^{2+}(aq)/Fe(s)$ \\\\ $\\hline E^\\circ_{M^{+}/M}$ (V) & 1.40 & 0.80 & 0.77 & -0.44 $\\end{array}$ If $E^\\circ_{Zn^{2+}/Zn}$ = -0.76 V, which cathode will give a maximum value of $E^0_{cell}$ per electron transferred?"
-    options:
-      A: "$Ag^+/Ag$"
-      B: "$Fe^{3+}/Fe^{2+}$"
-      C: "$Au^{3+}/Au$"
-      D: "$Fe^{2+}/Fe$"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2019 (11 Jan, Shift 1)."
-
   - slug: "jee-main-2019-01-11-s1-048"
     difficulty: "medium"
     stem: "If a reaction follows the Arrhenius equation, the plot ln k vs. 1/(RT) gives straight line with a gradient (−y) unit. The energy required to activate the reactant is:"
@@ -575,50 +564,6 @@ questions:
       D: "$\\mathrm{V}$"
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2019 (11 Jan, Shift 1)."
-
-  - slug: "jee-main-2019-01-11-s1-053"
-    difficulty: "medium"
-    stem: "The major product of the following reaction is: $\\ce{\\chemfig{*6(-=-=-=)}(OH)(SO3H) ->[Br2(excess)]} $\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-01-11-s1/p22_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-01-11-s1/p22_q1_2.png)"
-    options:
-      A: "$\\chemfig{*6(-=-=-=)}(OH)(SO3H)(Br)(Br)(Br) $"
-      B: "$\\chemfig{*6(-=-=-=)}(OH)(SO3H)(Br) $"
-      C: "$\\chemfig{*6(-=-=-=)}(OH)(SO3H)(Br)(Br)(Br) $"
-      D: "$\\chemfig{*6(-=-=-=)}(OH)(SO3H)(Br)(Br) $"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2019 (11 Jan, Shift 1)."
-
-  - slug: "jee-main-2019-01-11-s1-054"
-    difficulty: "medium"
-    stem: "The major product of the following reaction is: $\\chemfig{*6(-=-=)}(Cl)(C(=O)-) ->[(i) HBr] [(ii) alc.KOH] $\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-01-11-s1/p22_q2_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-01-11-s1/p22_q2_2.png)"
-    options:
-      A: "$\\chemfig{*6(-=-=)}(Cl)(C(=O)-) $"
-      B: "$\\chemfig{*6(-=-=)}(OH) $"
-      C: "$\\chemfig{*6(-=-=)}(Cl)(C(=O)-) $"
-      D: "$\\chemfig{*6(-=-=)}(OH)(C(=O)-) $"
-    answer: "B"
-    explanation: "Answer: (B). From JEE Main 2019 (11 Jan, Shift 1)."
-
-  - slug: "jee-main-2019-01-11-s1-055"
-    difficulty: "medium"
-    stem: "The major product of the following reaction is :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-01-11-s1/p23_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-01-11-s1/p23_q1_2.png)"
-    options:
-      A: "$\\chemfig{**6(-=-(-COCH_3)-)}$"
-      B: "$\\chemfig{**6(-=O)(-COOH)}$"
-      C: "$\\chemfig{**6(-=COOH)(-COOH)}$"
-      D: "$\\chemfig{**6(-=-(-COCH_3)-)}$"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2019 (11 Jan, Shift 1)."
-
-  - slug: "jee-main-2019-01-11-s1-056"
-    difficulty: "medium"
-    stem: "The major product of the following reaction is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-01-11-s1/p23_q2_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-01-11-s1/p23_q2_2.png)"
-    options:
-      A: "$\\chemfig{**6(-=O)(-CHO)}$"
-      B: "$\\chemfig{**6(-NH)(-N)}$"
-      C: "$\\chemfig{**6(-OH)(-NH_2)}$"
-      D: "$\\chemfig{**6(-=N)(-N)}$"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2019 (11 Jan, Shift 1)."
 
   - slug: "jee-main-2019-01-11-s1-057"
     difficulty: "medium"
@@ -807,17 +752,6 @@ questions:
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2019 (11 Jan, Shift 1)."
 
-  - slug: "jee-main-2019-01-11-s1-074"
-    difficulty: "medium"
-    stem: "Let $[x]$ denote the greatest integer less than or equal to $X$. Then $:\\lim_{x \\to$ 0} $\\frac{\\tan(\\pi \\sin^2$ x) + ([x] - $\\sin(x[x]))^2}{x^2}$"
-    options:
-      A: "does not exist"
-      B: "equals $\\pi$"
-      C: "equals $\\pi + 1$"
-      D: "equals 0"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2019 (11 Jan, Shift 1)."
-
   - slug: "jee-main-2019-01-11-s1-075"
     difficulty: "medium"
     stem: "If $q$ is false and $p \\land q \\leftrightarrow r$ is true, then which one of the following statements is a tautology?"
@@ -839,17 +773,6 @@ questions:
       D: "$\\sqrt{2}$"
     answer: "D"
     explanation: "Answer: (D). From JEE Main 2019 (11 Jan, Shift 1)."
-
-  - slug: "jee-main-2019-01-11-s1-077"
-    difficulty: "medium"
-    stem: "Let A = $\\begin{pmatrix}$ 0 & 2q & r \\\\ p & q & -r \\\\ p & -q & r $\\end{pmatrix}.$ If $AA^T = I_3,$ then |p| is:"
-    options:
-      A: "$\\frac{1}{\\sqrt{5}}$"
-      B: "$\\frac{1}{\\sqrt{3}}$"
-      C: "$\\frac{1}{\\sqrt{2}}$"
-      D: "$\\frac{1}{\\sqrt{6}}$"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2019 (11 Jan, Shift 1)."
 
   - slug: "jee-main-2019-01-11-s1-078"
     difficulty: "medium"

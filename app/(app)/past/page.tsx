@@ -7,6 +7,7 @@ import { Panel, Mono } from '@/components/surfaces'
 import { EmptyState } from '@/components/empty-state'
 import { AttemptList } from '@/components/tests/attempt-list'
 import { Button } from '@/components/ui/button'
+import { PastTabs } from '@/components/tests/past-tabs'
 
 export const metadata: Metadata = { title: 'My Attempts' }
 
@@ -17,7 +18,10 @@ export default async function PastPage({ searchParams }: PageProps<'/past'>) {
 
   return (
     <>
-      <PageHeader title="My Attempts" description="Every test you have taken, with a full review." />
+      <PageHeader title="My Attempts" description="Every test you have taken, and how you are doing in each section." />
+      <div className="mb-6">
+        <PastTabs current="attempts" />
+      </div>
 
       <section aria-labelledby="mine">
         <h2 id="mine" className="mb-3 text-lg font-semibold">

@@ -2,7 +2,7 @@ slug: "2021-02-24-s1"
 title: "JEE Main 2021 (24 Feb, Shift 1)"
 date: "2021-02-24"
 label: "24 Feb, Shift 1"
-source: "AcadXL PDF of the JEE Main 2021 paper, 24 Feb Shift 1, with its answer key. Left out: Q57 (its answer key entry (2) is not one option)."
+source: "AcadXL PDF of the JEE Main 2021 paper, 24 Feb Shift 1, with its answer key. Left out: Q57 (its answer key entry (2) is not one option), Q86 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2021-02-24-s1-001"
     difficulty: "medium"
@@ -807,12 +807,6 @@ questions:
     stem: "Let $P = \\begin{bmatrix} 3 & -1 & -2 \\\\ 2 & 0 & \\alpha \\\\ 3 & -5 & 0 \\end{bmatrix}$, where $\\alpha \\in R$. Suppose $Q = [q_{ij}]$ is a matrix satisfying $PQ = kI_3$ for some non-zero $k \\in R$. If $q_{23} = -\\frac{k}{8}$ and $|Q| = \\frac{k^2}{2}$, then $\\alpha^2 + k^2$ is equal to \\_\\_\\_\\_."
     answer: "17"
     explanation: "Answer: 17. From JEE Main 2021 (24 Feb, Shift 1)."
-
-  - slug: "jee-main-2021-02-24-s1-086"
-    difficulty: "medium"
-    stem: "$\\lim_{n \\to \\infty} \\tan \\left\\{ \\sum_{r=1}^{n} \\tan^{-1} \\left( \\frac{1}{1$ + r + $r^2} \\right) \\right\\}$ is equal to \\_\\_\\_\\_."
-    answer: "1"
-    explanation: "Answer: 1. From JEE Main 2021 (24 Feb, Shift 1)."
 
   - slug: "jee-main-2021-02-24-s1-087"
     difficulty: "medium"

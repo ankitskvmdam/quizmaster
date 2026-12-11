@@ -2,7 +2,7 @@ slug: "2014-04-11-online"
 title: "JEE Main 2014 (11 Apr, Online)"
 date: "2014-04-11"
 label: "11 Apr, Online"
-source: "AcadXL PDF of the JEE Main 2014 paper, 11 Apr (online), with its answer key."
+source: "AcadXL PDF of the JEE Main 2014 paper, 11 Apr (online), with its answer key. Left out: Q17 (its formula did not convert cleanly), Q54 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2014-04-11-online-001"
     difficulty: "medium"
@@ -179,17 +179,6 @@ questions:
       D: "4EhR"
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2014 (11 Apr, Online)."
-
-  - slug: "jee-main-2014-04-11-online-017"
-    difficulty: "medium"
-    stem: "A parallel plate capacitor is made of two plates of length l, width w and separated by distance d. A dielectric slab (dielectric constant K) that fits exactly between the plates is held near the edge of the plates. It is pulled into the capacitor by a force F = $-\\frac{\\partial U}{\\partial$ x} where U is the energy of the capacitor when dielectric is inside the capacitor up to distance x (See figure). If the charge on the capacitor is Q then the force on the dielectric when it is near the edge is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-11-online/p7_q2_1.png)"
-    options:
-      A: "$\\frac{Q^2 d}{2w l^2 \\varepsilon_0} K$"
-      B: "$\\frac{Q^2 w}{2d l^2 \\varepsilon_0} (K - 1)$"
-      C: "$\\frac{Q^2 d}{2w l^2 \\varepsilon_0} (K - 1)$"
-      D: "$\\frac{Q^2 w}{2d l^2 \\varepsilon_0} K$"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2014 (11 Apr, Online)."
 
   - slug: "jee-main-2014-04-11-online-018"
     difficulty: "medium"
@@ -586,17 +575,6 @@ questions:
       D: "$[Co(NH_3)_4(H_2O)]SO_4 - Magnetron value.$"
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2014 (11 Apr, Online)."
-
-  - slug: "jee-main-2014-04-11-online-054"
-    difficulty: "medium"
-    stem: "Chlorobenzene reacts with trichloro acetaldehyde in the presence of H2SO4."
-    options:
-      A: "$\\mathrm{Cl} \\underset{\\displaystyle\\circ}{\\overset{}{\\chemfig{*6(=-=-=-=)}}}-C\\underset{\\displaystyle\\circ}{\\overset{}{\\chemfig{*6(=-=-=-=)}}}$ with Cl on both sides and C bonded to three Cl atoms"
-      B: "$\\mathrm{Cl} \\underset{\\displaystyle\\circ}{\\overset{}{\\chemfig{*6(=-=-=-=)}}}-C\\underset{\\displaystyle\\circ}{\\overset{}{\\chemfig{*6(=-=-=-=)}}}$ with Cl on both sides and C bonded to CH2Cl"
-      C: "$\\mathrm{Cl} \\underset{\\displaystyle\\circ}{\\overset{}{\\chemfig{*6(=-=-=-=)}}}-CH\\underset{\\displaystyle\\circ}{\\overset{}{\\chemfig{*6(=-=-=-=)}}}$ with Cl on both sides and C bonded to CCl3"
-      D: "$\\mathrm{Cl} \\underset{\\displaystyle\\circ}{\\overset{}{\\chemfig{*6(=-=-=-=)}}}-CH\\underset{\\displaystyle\\circ}{\\overset{}{\\chemfig{*6(=-=-=-=)}}}$ with Cl on both sides and C bonded to Cl"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2014 (11 Apr, Online)."
 
   - slug: "jee-main-2014-04-11-online-055"
     difficulty: "medium"

@@ -151,6 +151,23 @@ Images live only on ImageKit. A question in Supabase holds a Markdown link to it
 
 ImageKit keys live only in `.env.local` (`IMAGEKIT_PRIVATE_KEY`, `IMAGEKIT_PUBLIC_KEY`, `IMAGEKIT_URL_ENDPOINT`).
 
+## Analytics
+
+Attempts → Analytics (`/past/analytics?type=jee|bpsc|ssc|rrb`) shows a person's strongest and weakest sections
+for one test type, from every answer they gave in a submitted attempt or checked in practice
+(`supabase/migrations/0021_analytics.sql`). A test type is a set of courses and exams (`_analytics_type`):
+
+| Type | Sections |
+| --- | --- |
+| JEE | JEE chapters (course node at depth 3: subject / group / chapter) |
+| BPSC | GS and current-affairs nodes at depth 2 ("History · Modern"), incl. book-chapter questions via `chapter_topics` |
+| SSC, RRB NTPC | GS and aptitude nodes at depth 2, plus the paper section of their exams' untagged paper questions (`tags[1]`: quant, reasoning, english, general-awareness) |
+
+Paper questions with no course tag and no paper section (BPSC papers, unclassified JEE paper questions) don't
+count. A section is ranked from 5 answers (`lib/analytics.ts`); the top half, at most 3, is strongest and the rest,
+worst first, weakest. Each section's button calls `create_section_practice`: one step, 20 untimed questions (+1 / 0)
+named "Practice: <section>", never-answered questions first, then ones answered wrong; the attempt starts at once.
+
 ## Open items
 
 - **Numerical questions (3,263):** the dataset has no answers and the app supports only option answers. Needs a

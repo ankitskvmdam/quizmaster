@@ -2,7 +2,7 @@ slug: "2021-03-16-s1"
 title: "JEE Main 2021 (16 Mar, Shift 1)"
 date: "2021-03-16"
 label: "16 Mar, Shift 1"
-source: "AcadXL PDF of the JEE Main 2021 paper, 16 Mar Shift 1, with its answer key. Left out: Q1 (its figures are missing from the source), Q15 (its picture options could not be separated), Q18 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2021 paper, 16 Mar Shift 1, with its answer key. Left out: Q1 (its figures are missing from the source), Q15 (its picture options could not be separated), Q18 (its picture options could not be separated), Q38 (its formula did not convert cleanly), Q46 (its formula did not convert cleanly), Q47 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2021-03-16-s1-002"
     difficulty: "medium"
@@ -328,17 +328,6 @@ questions:
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2021 (16 Mar, Shift 1)."
 
-  - slug: "jee-main-2021-03-16-s1-038"
-    difficulty: "medium"
-    stem: "$H_3C$\nOH\n$\\xrightarrow[358$ K]{20\\% $H_3PO_4}$ \"A\"\n(Major product)\n$H_3C$\nCl\n$\\xrightarrow{(CH_3)_3CO^- K^+}$ \"B\"\n(Major product)"
-    options:
-      A: "$A- \\begin{array}{c} CH_2 \\\\ \\end{array} \\quad B- \\begin{array}{c} CH_2 \\\\ \\end{array}$"
-      B: "$A- \\begin{array}{c} CH_3 \\\\ \\end{array} \\quad B- \\begin{array}{c} CH_3 \\\\ \\end{array}$"
-      C: "$A- \\begin{array}{c} CH_3 \\\\ \\end{array} \\quad B- \\begin{array}{c} CH_2 \\\\ \\end{array}$"
-      D: "$A- \\begin{array}{c} CH_2 \\\\ \\end{array} \\quad B- \\begin{array}{c} CH_3 \\\\ \\end{array}$"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2021 (16 Mar, Shift 1)."
-
   - slug: "jee-main-2021-03-16-s1-039"
     difficulty: "medium"
     stem: "The type of pollution that gets increased during the daytime and in the presence of $O_3$ is :"
@@ -413,28 +402,6 @@ questions:
       B: "Both A and R are true but R is not the correct explanation of A"
       C: "A is true but R is false"
       D: "Both A and R are true and R is the correct explanation of A"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2021 (16 Mar, Shift 1)."
-
-  - slug: "jee-main-2021-03-16-s1-046"
-    difficulty: "medium"
-    stem: "The product \"P\" in the above reaction is :"
-    options:
-      A: "$\\begin{array}{c} \\text{(A)} \\\\ \\chemfig{*6(=-(-=)=-)} \\chemfig{-C(=O)-[::+90]OH} \\end{array}$"
-      B: "$\\begin{array}{c} \\text{(B)} \\\\ \\chemfig{*6(=-(-=)=-)} \\chemfig{-C(=O)-[::+90]OH} \\end{array}$"
-      C: "$\\begin{array}{c} \\text{(C)} \\\\ \\chemfig{*6(=-(-=)=-)} \\chemfig{-C(=O)-[::+90]OH} \\end{array}$"
-      D: "$\\begin{array}{c} \\text{(D)} \\\\ \\chemfig{*6(=-(-=)=-)} \\chemfig{-C(=O)-[::+90]OH} \\end{array}$"
-    answer: "B"
-    explanation: "Answer: (B). From JEE Main 2021 (16 Mar, Shift 1)."
-
-  - slug: "jee-main-2021-03-16-s1-047"
-    difficulty: "medium"
-    stem: "Which of the following reaction DOES NOT involve Hoffmann Bromamide degradation ?"
-    options:
-      A: "$\\begin{array}{c} \\text{(A)} \\\\ \\chemfig{*6(=-(-=)=-)} \\chemfig{-C(=O)-[::+90]NH_2} \\xrightarrow{Br_2, NaOH} \\chemfig{*6(=-(-=)=-)} \\chemfig{-CH_2-NH_2} \\end{array}$"
-      B: "$\\begin{array}{c} \\text{(B)} \\\\ \\chemfig{*6(=-(-=)=-)} \\chemfig{-C(=O)-[::+90]CN} \\xrightarrow[(i) KOH, H_2O]{(ii) Br_2, NaOH} \\chemfig{*6(=-(-=)=-)} \\chemfig{-NH_2} \\end{array}$"
-      C: "$\\begin{array}{c} \\text{(C)} \\\\ \\chemfig{*6(=-(-=)=-)} \\chemfig{-C(=O)-[::+90]CH_3} \\xrightarrow[(i) Br_2, NaOH/H^+]{(ii) NH_3/\\Delta} \\chemfig{*6(=-(-=)=-)} \\chemfig{-CH_2-NH_2} \\end{array}$"
-      D: "$\\begin{array}{c} \\text{(D)} \\\\ \\chemfig{*6(=-(-=)=-)} \\chemfig{-C(=O)-[::+90]Cl} \\xrightarrow[(i) NH_3, NaOH]{(ii) Br_2, NaOH} \\chemfig{*6(=-(-=)=-)} \\chemfig{-NH_2} \\end{array}$"
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2021 (16 Mar, Shift 1)."
 

@@ -2,7 +2,7 @@ slug: "2019-01-12-s2"
 title: "JEE Main 2019 (12 Jan, Shift 2)"
 date: "2019-01-12"
 label: "12 Jan, Shift 2"
-source: "AcadXL PDF of the JEE Main 2019 paper, 12 Jan Shift 2, with its answer key. Left out: Q57 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2019 paper, 12 Jan Shift 2, with its answer key. Left out: Q57 (its picture options could not be separated), Q72 (its formula did not convert cleanly), Q77 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2019-01-12-s2-001"
     difficulty: "medium"
@@ -774,17 +774,6 @@ questions:
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2019 (12 Jan, Shift 2)."
 
-  - slug: "jee-main-2019-01-12-s2-072"
-    difficulty: "medium"
-    stem: "$\\lim_{x \\to 1^-} \\frac{\\sqrt{\\pi - \\sqrt{2\\sin^{-1} x}}}{\\sqrt{1$ - x}} is equal to"
-    options:
-      A: "$\\sqrt{\\pi}$"
-      B: "$\\sqrt{\\frac{2}{\\pi}}$"
-      C: "$\\frac{1}{\\sqrt{2\\pi}}$"
-      D: "$\\sqrt{\\frac{\\pi}{2}}$"
-    answer: "B"
-    explanation: "Answer: (B). From JEE Main 2019 (12 Jan, Shift 2)."
-
   - slug: "jee-main-2019-01-12-s2-073"
     difficulty: "medium"
     stem: "The expression $\\left( p \\to q \\right)$ is logically equivalent to"
@@ -828,17 +817,6 @@ questions:
       D: "$2^15$"
     answer: "D"
     explanation: "Answer: (D). From JEE Main 2019 (12 Jan, Shift 2)."
-
-  - slug: "jee-main-2019-01-12-s2-077"
-    difficulty: "medium"
-    stem: "The set of all values of $\\lambda$ for which the system of linear equations\n$\\begin{align*}$ x - 2y - 2z &= $\\lambda$ x \\\\ x + 2y + z &= $\\lambda$ y \\\\ -x - y &= $\\lambda$ z $\\end{align*}$\nhas a non-trivial solution :"
-    options:
-      A: "is an empty set"
-      B: "contains more than two elements"
-      C: "is a singleton"
-      D: "contains exactly two elements"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2019 (12 Jan, Shift 2)."
 
   - slug: "jee-main-2019-01-12-s2-078"
     difficulty: "medium"

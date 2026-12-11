@@ -2,7 +2,7 @@ slug: "2021-07-25-s2"
 title: "JEE Main 2021 (25 Jul, Shift 2)"
 date: "2021-07-25"
 label: "25 Jul, Shift 2"
-source: "AcadXL PDF of the JEE Main 2021 paper, 25 Jul Shift 2, with its answer key."
+source: "AcadXL PDF of the JEE Main 2021 paper, 25 Jul Shift 2, with its answer key. Left out: Q20 (its formula did not convert cleanly), Q21 (its formula did not convert cleanly), Q22 (its formula did not convert cleanly), Q38 (its formula did not convert cleanly), Q76 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2021-07-25-s2-001"
     difficulty: "medium"
@@ -213,29 +213,6 @@ questions:
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2021 (25 Jul, Shift 2)."
 
-  - slug: "jee-main-2021-07-25-s2-020"
-    difficulty: "medium"
-    stem: "An electron moving with speed $\\nu$ and a photon moving with speed $\\c,$ have the same D-Broglie wavelength. The ratio of the kinetic energy of the electron to that of a photon is:"
-    options:
-      A: "$\\frac{3\\c}{\\nu}$"
-      B: "$\\frac{\\nu}{3\\c}$"
-      C: "$\\frac{\\nu}{2\\c}$"
-      D: "$\\frac{2\\c}{\\nu}$"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2021 (25 Jul, Shift 2)."
-
-  - slug: "jee-main-2021-07-25-s2-021"
-    difficulty: "medium"
-    stem: "A force of $\\vec{F}$ = (5y + $20)\\hat{j}\\$ N acts on a particle. The work done by this force when the particle is moved from $\\y$ = 0\\ m to $\\y$ = 10\\ m is \\_\\_\\_\\_ J."
-    answer: "450"
-    explanation: "Answer: 450. From JEE Main 2021 (25 Jul, Shift 2)."
-
-  - slug: "jee-main-2021-07-25-s2-022"
-    difficulty: "medium"
-    stem: "A solid disc of radius 20cm and mass 10kg is rotating with an angular velocity of 600rpm, about an axis normal to its circular plane and passing through its centre of mass. The retarding torque required to bring the disc at rest in 10s is \\_\\_\\_\\_ $\\pi \\times 10^{-1}\\$ Nm"
-    answer: "4"
-    explanation: "Answer: 4. From JEE Main 2021 (25 Jul, Shift 2)."
-
   - slug: "jee-main-2021-07-25-s2-023"
     difficulty: "medium"
     stem: "A system consists of two types of gas molecules A and B having the same number density $2 \\times 10^{25} m^{-3}$. The diameter of A and B are $10\\,\\mathrm{A}$ and $5\\,\\mathrm{A}$ respectively. They suffer collisions at room temperature. The ratio of average distance covered by the molecule A to that of B between two successive collisions is \\_\\_\\_\\_ $ \\times 10^{-2} $"
@@ -360,17 +337,6 @@ questions:
       D: "(a) - (i), (b) - (ii), (c) - (iii), (d) - (iv)"
     answer: "A"
     explanation: "Answer: (A). From JEE Main 2021 (25 Jul, Shift 2)."
-
-  - slug: "jee-main-2021-07-25-s2-038"
-    difficulty: "medium"
-    stem: "Which among the following is the strongest acid?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-07-25-s2/p13_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-07-25-s2/p13_q1_2.png)"
-    options:
-      A: "$CH_3CH_2CH_2CH_3$"
-      B: "$\\begin{tikzpicture}[baseline=(current bounding box.center)]\\draw (0,0) rectangle (1,1); \\end{tikzpicture}$"
-      C: "$\\begin{tikzpicture}[baseline=(current bounding box.center)]\\draw (0,0) -- (1,0.5) -- (0,1) -- cycle; \\draw (0.5,0.25) -- (0.5,0.75); \\end{tikzpicture}$"
-      D: "$\\begin{tikzpicture}[baseline=(current bounding box.center)]\\draw (0,0) .. controls (0.5,-0.25) and (1,0.25) .. (1,0); \\draw (0,0) -- (1,0); \\end{tikzpicture}$"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2021 (25 Jul, Shift 2)."
 
   - slug: "jee-main-2021-07-25-s2-039"
     difficulty: "medium"
@@ -728,17 +694,6 @@ questions:
       D: "$f(x)$ is not differentiable at $x = 1$"
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2021 (25 Jul, Shift 2)."
-
-  - slug: "jee-main-2021-07-25-s2-076"
-    difficulty: "medium"
-    stem: "The value of the integral $\\int_{-1}^{1} \\log \\left($ x + $\\sqrt{x^2$ + 1} $\\right)$ dx is:"
-    options:
-      A: "2"
-      B: "0"
-      C: "-1"
-      D: "1"
-    answer: "B"
-    explanation: "Answer: (B). From JEE Main 2021 (25 Jul, Shift 2)."
 
   - slug: "jee-main-2021-07-25-s2-077"
     difficulty: "medium"

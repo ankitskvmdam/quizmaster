@@ -2,7 +2,7 @@ slug: "2013-04-25-online"
 title: "JEE Main 2013 (25 Apr, Online)"
 date: "2013-04-25"
 label: "25 Apr, Online"
-source: "AcadXL PDF of the JEE Main 2013 paper, 25 Apr (online), with its answer key."
+source: "AcadXL PDF of the JEE Main 2013 paper, 25 Apr (online), with its answer key. Left out: Q29 (its formula did not convert cleanly), Q55 (its formula did not convert cleanly), Q56 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2013-04-25-online-001"
     difficulty: "medium"
@@ -312,17 +312,6 @@ questions:
     answer: "A"
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
-  - slug: "jee-main-2013-04-25-online-029"
-    difficulty: "medium"
-    stem: "Which of the following circuits correctly represents the following truth table?\n\n$\\begin{array}{c|c|c}$ A & B & C \\\\ $\\hline$ 0 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 $\\\\\\end{array}$"
-    options:
-      A: "$(A)\n\\begin{tikzpicture}[baseline=(current bounding box.center)]\node[draw, circle] (a) {};\node[draw, circle] (b) [right=of a] {};\node[draw, circle] (c) [right=of b] {};\\end{tikzpicture}$"
-      B: "$(B)\n\\begin{tikzpicture}[baseline=(current bounding box.center)]\node[draw, circle] (a) {};\node[draw, circle] (b) [right=of a] {};\\end{tikzpicture}$"
-      C: "$(C)\n\\begin{tikzpicture}[baseline=(current bounding box.center)]\node[draw, circle] (a) {};\node[draw, circle] (b) [right=of a] {};\\end{tikzpicture}$"
-      D: "$(D)\n\\begin{tikzpicture}[baseline=(current bounding box.center)]\node[draw, circle] (a) {};\node[draw, circle] (b) [right=of a] {};\\end{tikzpicture}$"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
-
   - slug: "jee-main-2013-04-25-online-030"
     difficulty: "medium"
     stem: "Which of the following modulated signal has the best noise-tolerance?"
@@ -597,28 +586,6 @@ questions:
       D: "Hell - Volhard - Zelinsky reaction"
     answer: "A"
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
-
-  - slug: "jee-main-2013-04-25-online-055"
-    difficulty: "medium"
-    stem: "Cannizzaro's reaction is not given by:"
-    options:
-      A: "$\\chemfig{=12-CHO} $"
-      B: "$\\chemfig{*6(-CH_3-CHO)} $"
-      C: "$\\mathrm{CH_3CHO}$"
-      D: "$\\mathrm{HCHO}$"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2013 (25 Apr, Online)."
-
-  - slug: "jee-main-2013-04-25-online-056"
-    difficulty: "medium"
-    stem: "The major product in the following reaction\n$ \\chemfig{*6(-CH_2OH) } + HCl \\xrightarrow{Heat} $"
-    options:
-      A: "$\\chemfig{*6(-CH_2OH) } $"
-      B: "$\\chemfig{*6(-Cl) } $"
-      C: "$\\chemfig{*6(-CH_2Cl) } $"
-      D: "$\\chemfig{*6(-OH) } $"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-057"
     difficulty: "medium"

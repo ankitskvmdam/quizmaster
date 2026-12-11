@@ -2,7 +2,7 @@ slug: "2020-09-06-s1"
 title: "JEE Main 2020 (6 Sep, Shift 1)"
 date: "2020-09-06"
 label: "6 Sep, Shift 1"
-source: "AcadXL PDF of the JEE Main 2020 paper, 6 Sep Shift 1, with its answer key. Left out: Q11 (its picture options could not be separated), Q19 (its picture options could not be separated), Q32 (its picture options could not be separated), Q35 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2020 paper, 6 Sep Shift 1, with its answer key. Left out: Q11 (its picture options could not be separated), Q19 (its picture options could not be separated), Q32 (its picture options could not be separated), Q35 (its picture options could not be separated), Q66 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2020-09-06-s1-001"
     difficulty: "medium"
@@ -624,17 +624,6 @@ questions:
       D: "$\\frac{5051}{5050}$"
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 1)."
-
-  - slug: "jee-main-2020-09-06-s1-066"
-    difficulty: "medium"
-    stem: "$\\lim_{x\\to1} \\left( \\frac{\\int_0^{(x-1)^2}$ t $\\cos t^2$ dt}{(x-1) $\\sin(x-1)} \\right)$"
-    options:
-      A: "is equal to $\\frac{1}{2}$."
-      B: "is equal to 1."
-      C: "is equal to $-\\frac{1}{2}$."
-      D: "is equal to 0."
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2020 (6 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-06-s1-067"
     difficulty: "medium"

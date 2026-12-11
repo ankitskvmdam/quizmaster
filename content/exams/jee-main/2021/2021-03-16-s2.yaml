@@ -2,7 +2,7 @@ slug: "2021-03-16-s2"
 title: "JEE Main 2021 (16 Mar, Shift 2)"
 date: "2021-03-16"
 label: "16 Mar, Shift 2"
-source: "AcadXL PDF of the JEE Main 2021 paper, 16 Mar Shift 2, with its answer key. Left out: Q43 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2021 paper, 16 Mar Shift 2, with its answer key. Left out: Q43 (its picture options could not be separated), Q61 (its formula did not convert cleanly), Q68 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2021-03-16-s2-001"
     difficulty: "medium"
@@ -553,17 +553,6 @@ questions:
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2021 (16 Mar, Shift 2)."
 
-  - slug: "jee-main-2021-03-16-s2-061"
-    difficulty: "medium"
-    stem: "The least value of |z| where z is complex number which satisfies the inequality e^{( $\\frac{|z|$ + 3}{|z| + 1} $)\\log_e$ 2 } $\\geq \\log_{\\sqrt{2}} |5\\sqrt{7}$ + 9i|, i = $\\sqrt{-1},$ is equal to:"
-    options:
-      A: "3"
-      B: "$\\sqrt{5}$"
-      C: "2"
-      D: "8"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2021 (16 Mar, Shift 2)."
-
   - slug: "jee-main-2021-03-16-s2-062"
     difficulty: "medium"
     stem: "Consider a rectangle ABCD having 5, 6, 7, 9 points in the interior of the line segments AB, BC, CD, DA respectively. Let $\\alpha$ be the number of triangles having these points from different sides as vertices and $\\beta$ be the number of quadrilaterals having these points from different sides as vertices. Then $(\\beta - \\alpha)$ is equal to"
@@ -629,17 +618,6 @@ questions:
       D: "7"
     answer: "D"
     explanation: "Answer: (D). From JEE Main 2021 (16 Mar, Shift 2)."
-
-  - slug: "jee-main-2021-03-16-s2-068"
-    difficulty: "medium"
-    stem: "The maximum value of f(x) = $\\begin{vmatrix} \\sin^2x$ & 1 + $\\cos^2x$ & $\\cos$ 2x \\\\ 1 + $\\sin^2x$ & $\\cos^2x$ & $\\cos$ 2x \\\\ $\\sin^2x$ & $\\cos^2x$ & $\\sin$ 2x $\\end{vmatrix},$ x $\\in$ R is"
-    options:
-      A: "$\\sqrt{7}$"
-      B: "$\\frac{3}{4}$"
-      C: "$\\sqrt{5}$"
-      D: "5"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2021 (16 Mar, Shift 2)."
 
   - slug: "jee-main-2021-03-16-s2-069"
     difficulty: "medium"

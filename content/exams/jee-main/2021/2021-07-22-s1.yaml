@@ -2,7 +2,7 @@ slug: "2021-07-22-s1"
 title: "JEE Main 2021 (22 Jul, Shift 1)"
 date: "2021-07-22"
 label: "22 Jul, Shift 1"
-source: "AcadXL PDF of the JEE Main 2021 paper, 22 Jul Shift 1, with its answer key. Left out: Q43 (its answer key entry (A) is not one option), Q46 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2021 paper, 22 Jul Shift 1, with its answer key. Left out: Q43 (its answer key entry (A) is not one option), Q46 (its picture options could not be separated), Q86 (its formula did not convert cleanly), Q88 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2021-07-22-s1-001"
     difficulty: "medium"
@@ -792,23 +792,11 @@ questions:
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2021 (22 Jul, Shift 1)."
 
-  - slug: "jee-main-2021-07-22-s1-086"
-    difficulty: "medium"
-    stem: "Let A = $\\begin{bmatrix}$ 0 & 1 & 0 \\\\ 1 & 0 & 0 \\\\ 0 & 0 & 1 $\\end{bmatrix}.$ Then the number of 3 $\\times$ 3 matrices B with entries from the set 1,2,3,4,5 and satisfying AB = BA is \\_\\_\\_\\_."
-    answer: "3125"
-    explanation: "Answer: 3125. From JEE Main 2021 (22 Jul, Shift 1)."
-
   - slug: "jee-main-2021-07-22-s1-087"
     difficulty: "medium"
     stem: "Let A = 0,1,2,3,4,5,6,7. Then the number of bijective functions f : A $\\rightarrow$ A such that f(1) + f(2) = 3 - f(3) is equal to"
     answer: "720"
     explanation: "Answer: 720. From JEE Main 2021 (22 Jul, Shift 1)."
-
-  - slug: "jee-main-2021-07-22-s1-088"
-    difficulty: "medium"
-    stem: "Let f : $\\mathbb{R} \\rightarrow \\mathbb{R}$ be a function defined as f(x) = $\\begin{cases} 3\\left(1 - \\frac{|x|}{2}\\right)$ & $\\text{if$ } |x| $\\leq$ 2 \\\\ 0 & $\\text{if$ } |x| > 2 $\\end{cases}.$ Let g : $\\mathbb{R} \\rightarrow \\mathbb{R}$ be given by g(x) = f(x + 2) - f(x - 2). If n and m denote the number of points in $\\mathbb{R}$ where g is not continuous and not differentiable, respectively, then n + m is equal to \\_\\_\\_\\_."
-    answer: "4"
-    explanation: "Answer: 4. From JEE Main 2021 (22 Jul, Shift 1)."
 
   - slug: "jee-main-2021-07-22-s1-089"
     difficulty: "medium"

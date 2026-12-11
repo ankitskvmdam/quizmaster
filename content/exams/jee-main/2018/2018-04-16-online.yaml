@@ -2,7 +2,7 @@ slug: "2018-04-16-online"
 title: "JEE Main 2018 (16 Apr, Online)"
 date: "2018-04-16"
 label: "16 Apr, Online"
-source: "AcadXL PDF of the JEE Main 2018 paper, 16 Apr (online), with its answer key."
+source: "AcadXL PDF of the JEE Main 2018 paper, 16 Apr (online), with its answer key. Left out: Q55 (its formula did not convert cleanly), Q72 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2018-04-16-online-001"
     difficulty: "medium"
@@ -598,17 +598,6 @@ questions:
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2018 (16 Apr, Online)."
 
-  - slug: "jee-main-2018-04-16-online-055"
-    difficulty: "medium"
-    stem: "The major product of the following reaction is: $\\begin{array}{c} \\mathrm{CH=CHCH_3} \\\\ \\chemfig{*6(=-(-CH_2-CH_2-)---)} \\end{array} \\xrightarrow{HBr}$\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-16-online/p21_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-16-online/p21_q1_2.png)"
-    options:
-      A: "$\\begin{array}{c} \\mathrm{CH_2CH_2CH_2Br} \\\\ \\chemfig{*6(=-(-CH_2-CH_2-)---)} \\end{array}$"
-      B: "$\\begin{array}{c} \\mathrm{BrCHCH_2CH_3} \\\\ \\chemfig{*6(=-(-CH_2-CH_2-)---)} \\end{array}$"
-      C: "$\\begin{array}{c} \\mathrm{CH_2CHCH_3} \\\\ \\chemfig{*6(=-(-CH_2-CH_2-)---)} \\end{array} \\mathrm{Br}$"
-      D: "$\\begin{array}{c} \\mathrm{CH=CHCH_3} \\\\ \\chemfig{*6(=-(-CH_2-CH_2-)---)} \\end{array} \\mathrm{Br}$"
-    answer: "B"
-    explanation: "Answer: (B). From JEE Main 2018 (16 Apr, Online)."
-
   - slug: "jee-main-2018-04-16-online-056"
     difficulty: "medium"
     stem: "Which of the following compounds will most readily be dehydrated to give alkene under acidic condition?"
@@ -784,17 +773,6 @@ questions:
       D: "$\\frac{1}{3}$"
     answer: "D"
     explanation: "Answer: (D). From JEE Main 2018 (16 Apr, Online)."
-
-  - slug: "jee-main-2018-04-16-online-072"
-    difficulty: "medium"
-    stem: "$\\lim_{x\\to$ 0} $\\frac{(27+x)^{\\frac{1}{3}}$ - 3}{9 - $(27+x)^{\\frac{2}{3}}}$ equals"
-    options:
-      A: "$-\\frac{1}{6}$"
-      B: "$\\frac{1}{6}$"
-      C: "$\\frac{1}{3}$"
-      D: "$-\\frac{1}{3}$"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2018 (16 Apr, Online)."
 
   - slug: "jee-main-2018-04-16-online-073"
     difficulty: "medium"

@@ -2,7 +2,7 @@ slug: "2017-04-08-online"
 title: "JEE Main 2017 (8 Apr, Online)"
 date: "2017-04-08"
 label: "8 Apr, Online"
-source: "AcadXL PDF of the JEE Main 2017 paper, 8 Apr (online), with its answer key. Left out: Q56 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2017 paper, 8 Apr (online), with its answer key. Left out: Q45 (its formula did not convert cleanly), Q56 (its picture options could not be separated), Q57 (its formula did not convert cleanly), Q65 (its formula did not convert cleanly), Q82 (its formula did not convert cleanly), Q83 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2017-04-08-online-001"
     difficulty: "medium"
@@ -488,17 +488,6 @@ questions:
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2017 (8 Apr, Online)."
 
-  - slug: "jee-main-2017-04-08-online-045"
-    difficulty: "medium"
-    stem: "Which of the following compounds will not undergo Friedel Crafts reaction with benzene?"
-    options:
-      A: "$\\chemfig{=Cl}$"
-      B: "$\\chemfig{=-Cl}$"
-      C: "$\\chemfig{=C(=O)Cl}$"
-      D: "$\\chemfig{=C(Cl)(COCl)}$"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
-
   - slug: "jee-main-2017-04-08-online-046"
     difficulty: "medium"
     stem: "Identify the pollutant gases largely responsible for the discoloured and lustreless nature of marble of the Taj Mahal."
@@ -609,17 +598,6 @@ questions:
     answer: "A"
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
-  - slug: "jee-main-2017-04-08-online-057"
-    difficulty: "medium"
-    stem: "The major product of the following reaction is: $\\begin{array}{c} \\text{ } \\\\ \\text{OH} \\\\ \\hline \\\\ \\text{ } \\end{array} \\xrightarrow[1.\\ K_2CO_3]{2.\\ CH_3I\\ (1.\\eq)} $\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p23_q1_1.png)"
-    options:
-      A: "$\\begin{array}{c} \\text{ } \\\\ \\text{OCH}_3 \\\\ \\hline \\\\ \\text{ } \\end{array} $"
-      B: "$\\begin{array}{c} \\text{ } \\\\ \\text{OH} \\\\ \\hline \\\\ \\text{OCH}_3 \\end{array} $"
-      C: "$\\begin{array}{c} \\text{ } \\\\ \\text{O} \\\\ \\hline \\\\ \\text{ } \\end{array} $"
-      D: "$\\begin{array}{c} \\text{ } \\\\ \\text{OCH}_3 \\\\ \\hline \\\\ \\text{ } \\end{array} $"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
-
   - slug: "jee-main-2017-04-08-online-058"
     difficulty: "medium"
     stem: "A mixture containing the following four compounds is extracted with 1MHCl. The compound that goes to aqueous layer is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p24_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p24_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p24_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p24_q1_4.png)"
@@ -696,17 +674,6 @@ questions:
       D: "$18$"
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
-
-  - slug: "jee-main-2017-04-08-online-065"
-    difficulty: "medium"
-    stem: "If the arithmetic mean of two numbers $a$ and $b$, $a > b > 0$, is five times their geometric mean, then $\\frac{a$ + b}{a - b} is equal to:"
-    options:
-      A: "$\\frac{7\\sqrt{3}}{12}$"
-      B: "$\\frac{3\\sqrt{2}}{4}$"
-      C: "$\\frac{\\sqrt{6}}{2}$"
-      D: "$\\frac{5\\sqrt{6}}{12}$"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-066"
     difficulty: "medium"
@@ -883,28 +850,6 @@ questions:
       D: "$\\left(4, \\frac{1}{3}\\right)$"
     answer: "A"
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
-
-  - slug: "jee-main-2017-04-08-online-082"
-    difficulty: "medium"
-    stem: "The integral $\\int \\sqrt{1 + 2\\cot x (\\cosecx + \\cot x)}dx$, $(0 < x < \\frac{\\pi}{2})$ is equal to"
-    options:
-      A: "$2\\log \\left|\\sin \\frac{x}{2}\\right| + c$"
-      B: "$4\\log \\left|\\sin \\frac{x}{2}\\right| + c$"
-      C: "$4\\log \\left|\\cos \\frac{x}{2}\\right| + c$"
-      D: "$2\\log \\left|\\cos \\frac{x}{2}\\right| + c$"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
-
-  - slug: "jee-main-2017-04-08-online-083"
-    difficulty: "medium"
-    stem: "The integral $\\int_{\\frac{\\pi}{12}}^{\\frac{\\pi}{4}} \\frac{8 \\cos 2x}{(\\tan$ x + $\\cot x)^6}$ dx equals"
-    options:
-      A: "$\\frac{13}{256}$"
-      B: "$\\frac{15}{64}$"
-      C: "$\\frac{13}{32}$"
-      D: "$\\frac{15}{128}$"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-084"
     difficulty: "medium"

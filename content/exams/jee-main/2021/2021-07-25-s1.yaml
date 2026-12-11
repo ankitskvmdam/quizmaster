@@ -2,7 +2,7 @@ slug: "2021-07-25-s1"
 title: "JEE Main 2021 (25 Jul, Shift 1)"
 date: "2021-07-25"
 label: "25 Jul, Shift 1"
-source: "AcadXL PDF of the JEE Main 2021 paper, 25 Jul Shift 1, with its answer key. Left out: Q43 (its picture options could not be separated), Q44 (its picture options could not be separated), Q49 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2021 paper, 25 Jul Shift 1, with its answer key. Left out: Q35 (its formula did not convert cleanly), Q43 (its picture options could not be separated), Q44 (its picture options could not be separated), Q49 (its picture options could not be separated), Q51 (its formula did not convert cleanly), Q75 (its formula did not convert cleanly), Q77 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2021-07-25-s1-001"
     difficulty: "medium"
@@ -328,17 +328,6 @@ questions:
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2021 (25 Jul, Shift 1)."
 
-  - slug: "jee-main-2021-07-25-s1-035"
-    difficulty: "medium"
-    stem: "Which one among the following resonating structures is not correct?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-07-25-s1/p13_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-07-25-s1/p13_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-07-25-s1/p13_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-07-25-s1/p13_q1_4.png)"
-    options:
-      A: "$\\begin{array}{c} \\mathrm{\\chemfig{=C(-[::60]O^{-})(-[::-60]N(=[::60]O)(-[::-60]O^{-})-)} } \\\\ \\end{array}$"
-      B: "$\\begin{array}{c} \\mathrm{\\chemfig{=C(-[::60]N(=[::60]O)(-[::-60]O^{-})-)} } \\\\ \\end{array}$"
-      C: "$\\begin{array}{c} \\mathrm{\\chemfig{=C(-[::60]N(=[::60]O)(-[::-60]O^{-})-)} } \\\\ \\end{array}$"
-      D: "$\\begin{array}{c} \\mathrm{\\chemfig{=C(-[::60]N(=[::60]O)(-[::-60]O^{-})-)} } \\\\ \\end{array}$"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2021 (25 Jul, Shift 1)."
-
   - slug: "jee-main-2021-07-25-s1-036"
     difficulty: "medium"
     stem: "An organic compound 'A' $C_4H_8$ on treatment with $KMnO_4/H^+$ yields compound 'B' $C_3H_6O$. Compound 'A' also yields compound 'B' an ozonolysis. Compound 'A' is:"
@@ -470,12 +459,6 @@ questions:
       D: "(D) It forms non-spherical micelles with $CH_3(CH_2)_{16}$ -group pointing towards the centre."
     answer: "A"
     explanation: "Answer: (A). From JEE Main 2021 (25 Jul, Shift 1)."
-
-  - slug: "jee-main-2021-07-25-s1-051"
-    difficulty: "medium"
-    stem: "Consider the complete combustion of butane, the amount of butane utilized to produce $72.0\\ g$ of water is \\_\\_\\_\\_ $\\times 10^{-1}\\$ g. (in nearest integer)"
-    answer: "464"
-    explanation: "Answer: 464. From JEE Main 2021 (25 Jul, Shift 1)."
 
   - slug: "jee-main-2021-07-25-s1-052"
     difficulty: "medium"
@@ -685,17 +668,6 @@ questions:
     answer: "D"
     explanation: "Answer: (D). From JEE Main 2021 (25 Jul, Shift 1)."
 
-  - slug: "jee-main-2021-07-25-s1-075"
-    difficulty: "medium"
-    stem: "The value of the definite integral $\\int_{\\pi/24}^{5\\pi/24} \\frac{dx}{1+\\sqrt[3]{\\tan$ 2x}} is"
-    options:
-      A: "$\\frac{\\pi}{3}$"
-      B: "$\\frac{\\pi}{6}$"
-      C: "$\\frac{\\pi}{12}$"
-      D: "$\\frac{\\pi}{18}$"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2021 (25 Jul, Shift 1)."
-
   - slug: "jee-main-2021-07-25-s1-076"
     difficulty: "medium"
     stem: "The area (in sq. units) of the region, given by the set \\{(x,y) $\\in$ R $\\times$ R $\\mid$ x $\\geq$ 0, $2x^2 \\leq$ y $\\leq$ 4 - 2x\\} is"
@@ -704,17 +676,6 @@ questions:
       B: "$\\frac{17}{3}$"
       C: "$\\frac{13}{3}$"
       D: "$\\frac{7}{3}$"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2021 (25 Jul, Shift 1)."
-
-  - slug: "jee-main-2021-07-25-s1-077"
-    difficulty: "medium"
-    stem: "Let $y = y(x)$ be the solution of the differential equation $\\frac{dy}{dx}$ = 1 + x $e^{y$ - x}, $-\\sqrt{2}$ < x < $\\sqrt{2},$ y(0) = 0, then the minimum value of $y(x), x \\in (-\\sqrt{2}, \\sqrt{2})$ is equal to:"
-    options:
-      A: "$(2 - \\sqrt{3}) - \\log_e 2$"
-      B: "$(2 + \\sqrt{3}) + \\log_e 2$"
-      C: "$(1 + \\sqrt{3}) - \\log_e (\\sqrt{3} - 1)$"
-      D: "$(1 - \\sqrt{3}) - \\log_e (\\sqrt{3} - 1)$"
     answer: "D"
     explanation: "Answer: (D). From JEE Main 2021 (25 Jul, Shift 1)."
 

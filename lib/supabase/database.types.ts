@@ -509,7 +509,10 @@ isOneToOne: false
             [_ in never]: never
           }
           Functions: {
-            "_grace":
+            "_analytics_type":
+{ Args: { "p_type": string }; Returns: Record<string, unknown>
+                           },
+"_grace":
 { Args: Record<PropertyKey, never>; Returns: string
                            },
 "_is_expired":
@@ -535,6 +538,11 @@ isOneToOne: false
         isOneToOne: true
         isSetofReturn: false
       } },
+"_question_sections":
+{ Args: { "p_type": string }; Returns: {
+              "group_name": string,"question_id": string,"section_key": string,"section_name": string,"subject_id": string
+            }[]
+                           },
 "create_built_test":
 { Args: { "p_count": number,"p_duration_sec"?: number,"p_sections": Json,"p_title"?: string }; Returns: string
                            },
@@ -543,6 +551,9 @@ isOneToOne: false
                            },
 "create_period_test":
 { Args: { "p_categories"?: (string)[],"p_count"?: number,"p_from": string,"p_seconds_per_question"?: number,"p_to": string }; Returns: string
+                           },
+"create_section_practice":
+{ Args: { "p_count"?: number,"p_section": string,"p_type": string }; Returns: string
                            },
 "delete_my_test":
 { Args: { "p_test_id": string }; Returns: undefined
@@ -555,6 +566,11 @@ isOneToOne: false
                            },
 "hook_check_allowlist":
 { Args: { "event": Json }; Returns: Json
+                           },
+"my_section_stats":
+{ Args: { "p_type": string }; Returns: {
+              "answered": number,"available": number,"correct": number,"group_name": string,"section_key": string,"section_name": string
+            }[]
                            },
 "replace_test_questions":
 { Args: { "p_question_ids": (string)[],"p_test_id": string }; Returns: undefined

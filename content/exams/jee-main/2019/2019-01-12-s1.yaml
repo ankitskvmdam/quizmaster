@@ -2,7 +2,7 @@ slug: "2019-01-12-s1"
 title: "JEE Main 2019 (12 Jan, Shift 1)"
 date: "2019-01-12"
 label: "12 Jan, Shift 1"
-source: "AcadXL PDF of the JEE Main 2019 paper, 12 Jan Shift 1, with its answer key. Left out: Q56 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2019 paper, 12 Jan Shift 1, with its answer key. Left out: Q56 (its picture options could not be separated), Q74 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2019-01-12-s1-001"
     difficulty: "medium"
@@ -795,17 +795,6 @@ questions:
       D: "$(4,\\sqrt{15})$"
     answer: "A"
     explanation: "Answer: (A). From JEE Main 2019 (12 Jan, Shift 1)."
-
-  - slug: "jee-main-2019-01-12-s1-074"
-    difficulty: "medium"
-    stem: "$\\lim_{x \\to \\frac{\\pi}{4}} \\frac{\\cot^3$ x - $\\tan x}{\\cos(x + \\frac{\\pi}{4})}$"
-    options:
-      A: "$4\\sqrt{2}$"
-      B: "$8\\sqrt{2}$"
-      C: "4"
-      D: "8"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2019 (12 Jan, Shift 1)."
 
   - slug: "jee-main-2019-01-12-s1-075"
     difficulty: "medium"

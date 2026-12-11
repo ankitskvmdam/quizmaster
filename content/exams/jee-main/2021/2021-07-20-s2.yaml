@@ -2,7 +2,7 @@ slug: "2021-07-20-s2"
 title: "JEE Main 2021 (20 Jul, Shift 2)"
 date: "2021-07-20"
 label: "20 Jul, Shift 2"
-source: "AcadXL PDF of the JEE Main 2021 paper, 20 Jul Shift 2, with its answer key. Left out: Q40 (its picture options could not be separated), Q45 (its picture options could not be separated), Q47 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2021 paper, 20 Jul Shift 2, with its answer key. Left out: Q40 (its picture options could not be separated), Q45 (its picture options could not be separated), Q47 (its picture options could not be separated), Q87 (its formula did not convert cleanly), Q88 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2021-07-20-s2-001"
     difficulty: "medium"
@@ -786,18 +786,6 @@ questions:
     stem: "If $lim_{x→0} [αxe^x - βlog_e(1+x) + γx^2e^{-x}]$ / x $sin^2$ x = 10, α, β, γ ∈ R, then the value of α + β + γ is \\_\\_\\_\\_."
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2021 (20 Jul, Shift 2)."
-
-  - slug: "jee-main-2021-07-20-s2-087"
-    difficulty: "medium"
-    stem: "Let A = ${a_{ij}}$ be a 3 × 3 matrix, where $a_{ij} = {(-1)^{j-i}i$ f i < j, 2i f i = j, $(-1)^{i+j}i$ f i > j}, then $det(3Adj(2A^{-1}))$ is equal to \\_\\_\\_\\_."
-    answer: "108"
-    explanation: "Answer: 108. From JEE Main 2021 (20 Jul, Shift 2)."
-
-  - slug: "jee-main-2021-07-20-s2-088"
-    difficulty: "medium"
-    stem: "Let a function g : [0,4] → R be defined as g(x) = ${max{t^3 - 6t^2$ + 9t - 3} for 0 ≤ t ≤ x, 4 - x, for 3 < x ≤ 4}, then the number of points in the interval (0,4) where g(x) is NOT differentiable, is \\_\\_\\_\\_."
-    answer: "1"
-    explanation: "Answer: 1. From JEE Main 2021 (20 Jul, Shift 2)."
 
   - slug: "jee-main-2021-07-20-s2-089"
     difficulty: "medium"

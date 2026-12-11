@@ -2,7 +2,7 @@ slug: "2015-04-04"
 title: "JEE Main 2015 (4 Apr)"
 date: "2015-04-04"
 label: "4 Apr"
-source: "AcadXL PDF of the JEE Main 2015 paper, 4 Apr, with its answer key. Left out: Q14 (its picture options could not be separated), Q23 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2015 paper, 4 Apr, with its answer key. Left out: Q14 (its picture options could not be separated), Q23 (its picture options could not be separated), Q73 (its formula did not convert cleanly), Q77 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2015-04-04-001"
     difficulty: "medium"
@@ -774,17 +774,6 @@ questions:
     answer: "A"
     explanation: "Answer: (A). From JEE Main 2015 (4 Apr)."
 
-  - slug: "jee-main-2015-04-04-073"
-    difficulty: "medium"
-    stem: "$\\lim_{x \\to$ 0} $\\frac{(1 - \\cos$ 2x)(3 + $\\cos$ x)}{x $\\tan$ 4x}"
-    options:
-      A: "$\\frac{1}{2}$"
-      B: "4"
-      C: "3"
-      D: "2"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2015 (4 Apr)."
-
   - slug: "jee-main-2015-04-04-074"
     difficulty: "medium"
     stem: "The negation of $\\sim$ s $\\vee (\\sim$ r $\\wedge$ s) is equivalent to"
@@ -817,17 +806,6 @@ questions:
       D: "$1 : \\sqrt{3}$"
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2015 (4 Apr)."
-
-  - slug: "jee-main-2015-04-04-077"
-    difficulty: "medium"
-    stem: "If A = $\\begin{bmatrix}$ 1 & 2 & 2 \\\\ 2 & 1 & -2 \\\\ a & 2 & b $\\end{bmatrix}$ is a matrix satisfying the equation $AA^T$ = 9I, where I is 3 × 3 identity matrix, then the ordered pair (a, b) is equal to"
-    options:
-      A: "(-2, -1)"
-      B: "(2, -1)"
-      C: "(-2, 1)"
-      D: "(2, 1)"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2015 (4 Apr)."
 
   - slug: "jee-main-2015-04-04-078"
     difficulty: "medium"

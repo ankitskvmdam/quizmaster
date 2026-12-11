@@ -2,7 +2,7 @@ slug: "2018-04-15-s2"
 title: "JEE Main 2018 (15 Apr, Shift 2, Online)"
 date: "2018-04-15"
 label: "15 Apr, Shift 2, Online"
-source: "AcadXL PDF of the JEE Main 2018 paper, 15 Apr Shift 2 (online), with its answer key."
+source: "AcadXL PDF of the JEE Main 2018 paper, 15 Apr Shift 2 (online), with its answer key. Left out: Q29 (its formula did not convert cleanly), Q85 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2018-04-15-s2-001"
     difficulty: "medium"
@@ -309,17 +309,6 @@ questions:
       B: "2 : 3"
       C: "3 : 2"
       D: "4 : 9"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2018 (15 Apr, Shift 2, Online)."
-
-  - slug: "jee-main-2018-04-15-s2-029"
-    difficulty: "medium"
-    stem: "Truth table for the given circuit will be\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-15-s2/p12_q1_1.png)"
-    options:
-      A: "$\\begin{array}{c|c|c} x & y & z \\\\ \\hline 0 & 0 & 1 \\\\ 0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\\\end{array}$"
-      B: "$\\begin{array}{c|c|c} x & y & z \\\\ \\hline 0 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 1 & 0 & 0 \\\\ 1 & 1 & 1 \\\\end{array}$"
-      C: "$\\begin{array}{c|c|c} x & y & z \\\\ \\hline 0 & 0 & 1 \\\\ 0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 1 \\\\end{array}$"
-      D: "$\\begin{array}{c|c|c} x & y & z \\\\ \\hline 0 & 0 & 0 \\\\ 0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 1 \\\\end{array}$"
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2018 (15 Apr, Shift 2, Online)."
 
@@ -927,17 +916,6 @@ questions:
       D: "$I_3 > I_2 > I_1$"
     answer: "D"
     explanation: "Answer: (D). From JEE Main 2018 (15 Apr, Shift 2, Online)."
-
-  - slug: "jee-main-2018-04-15-s2-085"
-    difficulty: "medium"
-    stem: "The value of integral $\\int_{\\pi/4}^{3\\pi/4} \\frac{x}{1+\\sin$ x} dx is"
-    options:
-      A: "$\\frac{\\pi}{2}(\\sqrt{2} + 1)$"
-      B: "$\\pi(\\sqrt{2} - 1)$"
-      C: "$2\\pi(\\sqrt{2} - 1)$"
-      D: "$\\pi\\sqrt{2}$"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2018 (15 Apr, Shift 2, Online)."
 
   - slug: "jee-main-2018-04-15-s2-086"
     difficulty: "medium"

@@ -2,7 +2,7 @@ slug: "2021-07-20-s1"
 title: "JEE Main 2021 (20 Jul, Shift 1)"
 date: "2021-07-20"
 label: "20 Jul, Shift 1"
-source: "AcadXL PDF of the JEE Main 2021 paper, 20 Jul Shift 1, with its answer key. Left out: Q14 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2021 paper, 20 Jul Shift 1, with its answer key. Left out: Q14 (its picture options could not be separated), Q49 (its formula did not convert cleanly), Q69 (its formula did not convert cleanly), Q70 (its formula did not convert cleanly), Q84 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2021-07-20-s1-001"
     difficulty: "medium"
@@ -471,17 +471,6 @@ questions:
     answer: "A"
     explanation: "Answer: (A). From JEE Main 2021 (20 Jul, Shift 1)."
 
-  - slug: "jee-main-2021-07-20-s1-049"
-    difficulty: "medium"
-    stem: "The correct structure of Ruhe mann's Purple, the compound formed in the reaction of Ninhydrin with proteins is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-07-20-s1/p18_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-07-20-s1/p18_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-07-20-s1/p18_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-07-20-s1/p18_q1_4.png)"
-    options:
-      A: "$\\begin{array}{c} \\text{(A)} \\\\ \\chemfig{**6(=O)-[::+60](-[::+60]O^-)(-[::+60]N=)C(=[::+60]O)C(=[::+60]O) } \\end{array}$"
-      B: "$\\begin{array}{c} \\text{(B)} \\\\ \\chemfig{**6(=O)-[::+60](-[::+60]O^-)(-[::+60]N=)C(=[::+60]O)C(=[::+60]O) } \\end{array}$"
-      C: "$\\begin{array}{c} \\text{(C)} \\\\ \\chemfig{**6(=O)-[::+60](-[::+60]N=N^+)C(=[::+60]O)C(=[::+60]O) } \\end{array}$"
-      D: "$\\begin{array}{c} \\text{(D)} \\\\ \\chemfig{**6(=O)-[::+60](-[::+60]N=)C(=[::+60]O)C(=[::+60]O) } \\end{array}$"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2021 (20 Jul, Shift 1)."
-
   - slug: "jee-main-2021-07-20-s1-050"
     difficulty: "medium"
     stem: "Orlon fibres are made up of:"
@@ -641,28 +630,6 @@ questions:
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2021 (20 Jul, Shift 1)."
 
-  - slug: "jee-main-2021-07-20-s1-069"
-    difficulty: "medium"
-    stem: "Let A = $\\begin{bmatrix}$ 2 & 3 \\\\ a & 0 $\\end{bmatrix},$ a $\\in \\mathbb{R}$ be written as P + Q where P is a symmetric matrix and Q is skew symmetric matrix. If det(Q) = 9, then the modulus of the sum of all possible values of determinant of P is equal to:"
-    options:
-      A: "36"
-      B: "24"
-      C: "45"
-      D: "18"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2021 (20 Jul, Shift 1)."
-
-  - slug: "jee-main-2021-07-20-s1-070"
-    difficulty: "medium"
-    stem: "The number of real roots of the equation $\\tan^{-1} \\sqrt{x(x+1)} + \\sin^{-1} \\sqrt{x^2$ + x + 1} = $\\frac{\\pi}{4}$ is:"
-    options:
-      A: "1"
-      B: "2"
-      C: "4"
-      D: "0"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2021 (20 Jul, Shift 1)."
-
   - slug: "jee-main-2021-07-20-s1-071"
     difficulty: "medium"
     stem: "Let $[x]$ denote the greatest integer $\\le x$, where $x \\in R$. If the domain of the real valued function $f(x) = \\sqrt{\\frac{[|x|] - 2}{[|x|] - 3}}$ is $(-\\infty, a) \\cup [b, c) \\cup [4, \\infty)$, $a < b < c$, then the value of $a + b + c$ is:"
@@ -790,12 +757,6 @@ questions:
     stem: "Let $y = mx + c, m > 0$ be the focal chord of $y^2 = -64x$, which is tangent to $(x + 10)^2 + y^2 = 4$. Then, the value of $4\\sqrt{2}(m + c)$ is equal to ."
     answer: "34"
     explanation: "Answer: 34. From JEE Main 2021 (20 Jul, Shift 1)."
-
-  - slug: "jee-main-2021-07-20-s1-084"
-    difficulty: "medium"
-    stem: "If the value of $\\lim_{x \\to$ 0} $\\left(2 - \\cos x\\sqrt{\\cos 2x}\\right)^{\\frac{x + 2}{x^2}}$ is equal to $e^a$, then $a$ is equal to ."
-    answer: "3"
-    explanation: "Answer: 3. From JEE Main 2021 (20 Jul, Shift 1)."
 
   - slug: "jee-main-2021-07-20-s1-085"
     difficulty: "medium"

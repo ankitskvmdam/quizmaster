@@ -2,7 +2,7 @@ slug: "2021-08-26-s2"
 title: "JEE Main 2021 (26 Aug, Shift 2)"
 date: "2021-08-26"
 label: "26 Aug, Shift 2"
-source: "AcadXL PDF of the JEE Main 2021 paper, 26 Aug Shift 2, with its answer key. Left out: Q37 (its picture options could not be separated), Q38 (its picture options could not be separated), Q49 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2021 paper, 26 Aug Shift 2, with its answer key. Left out: Q23 (its formula did not convert cleanly), Q37 (its picture options could not be separated), Q38 (its picture options could not be separated), Q46 (its formula did not convert cleanly), Q49 (its picture options could not be separated), Q67 (its formula did not convert cleanly), Q75 (its formula did not convert cleanly), Q76 (its formula did not convert cleanly), Q87 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2021-08-26-s2-001"
     difficulty: "medium"
@@ -236,12 +236,6 @@ questions:
     answer: "15"
     explanation: "Answer: 15. From JEE Main 2021 (26 Aug, Shift 2)."
 
-  - slug: "jee-main-2021-08-26-s2-023"
-    difficulty: "medium"
-    stem: "Two simple harmonic motions are represented by the equations $x_1 = 5\\sin\\left(2\\pi$ t + $\\frac{\\pi}{4}\\right)$ and $x_2 = 5\\sqrt{2}(\\sin 2\\pi$ t + $\\cos 2\\pi$ t). The amplitude of the second motion is \\_\\_\\_\\_ times the amplitude in the first motion."
-    answer: "2"
-    explanation: "Answer: 2. From JEE Main 2021 (26 Aug, Shift 2)."
-
   - slug: "jee-main-2021-08-26-s2-024"
     difficulty: "medium"
     stem: "Two waves are simultaneously passing through a string and their equations are: $y_1 = A_1 \\sin$ k(x - vt), $y_2 = A_2 \\sin$ k(x - vt + $x_0).$ Given amplitudes $A_1$ = 12mm and $A_2$ = 5mm, $x_0$ = 3.5cm and wave number k = $6.28cm^{-1}.$ The amplitude of resulting wave will be \\_\\_\\_\\_ mm."
@@ -427,17 +421,6 @@ questions:
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2021 (26 Aug, Shift 2)."
 
-  - slug: "jee-main-2021-08-26-s2-046"
-    difficulty: "medium"
-    stem: "Which one of the following phenols does not give colour when condensed with phthalic anhydride in presence of conc. $H_2SO_4$ ?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-08-26-s2/p18_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-08-26-s2/p18_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-08-26-s2/p18_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-08-26-s2/p18_q1_4.png)"
-    options:
-      A: "$\\begin{tikzpicture}[baseline=(current bounding box.center)] \\draw (0,0) rectangle (1,1); \\end{tikzpicture}$"
-      B: "$\\begin{tikzpicture}[baseline=(current bounding box.center)] \\draw (0,0) rectangle (1,1); \\end{tikzpicture}$"
-      C: "$\\begin{tikzpicture}[baseline=(current bounding box.center)] \\draw (0,0) rectangle (1,1); \\end{tikzpicture}$"
-      D: "$\\begin{tikzpicture}[baseline=(current bounding box.center)] \\draw (0,0) rectangle (1,1); \\end{tikzpicture}$"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2021 (26 Aug, Shift 2)."
-
   - slug: "jee-main-2021-08-26-s2-047"
     difficulty: "medium"
     stem: "The number of stereoisomers possible for 1,2 -dimethyl cyclopropane is:"
@@ -597,17 +580,6 @@ questions:
     answer: "D"
     explanation: "Answer: (D). From JEE Main 2021 (26 Aug, Shift 2)."
 
-  - slug: "jee-main-2021-08-26-s2-067"
-    difficulty: "medium"
-    stem: "$\\lim_{x \\to$ 2} $\\left(\\sum_{n=1}^{9} \\frac{x}{n(n+1)x^2$ + 2(2n+1)x + $4}\\right)$ is equal to:"
-    options:
-      A: "$\\frac{5}{24}$"
-      B: "$\\frac{7}{36}$"
-      C: "$\\frac{1}{5}$"
-      D: "$\\frac{9}{44}$"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2021 (26 Aug, Shift 2)."
-
   - slug: "jee-main-2021-08-26-s2-068"
     difficulty: "medium"
     stem: "Consider the two statements : $(S_1) : (p \\to q) \\vee (q \\to p)$ is a tautology. $(S_2) : (p \\wedge q) \\wedge (p \\vee q)$ is a fallacy. Then:"
@@ -684,28 +656,6 @@ questions:
       D: "$\\frac{1}{(2\\sqrt{e})^e}$"
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2021 (26 Aug, Shift 2)."
-
-  - slug: "jee-main-2021-08-26-s2-075"
-    difficulty: "medium"
-    stem: "If the value of the integral $\\int_0^5 \\frac{x + [x]}{e^{x$ - [x]}} dx = $\\alpha e^{-1} + \\beta,$ where $\\alpha, \\beta \\in$ R, $5\\alpha + 6\\beta$ = 0, and [x] denotes the greatest integer less than or equal to x; then the value of $(\\alpha + \\beta)^2$ is equal to:"
-    options:
-      A: "25"
-      B: "100"
-      C: "36"
-      D: "16"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2021 (26 Aug, Shift 2)."
-
-  - slug: "jee-main-2021-08-26-s2-076"
-    difficulty: "medium"
-    stem: "The value of $\\int_{-\\pi/2}^{\\pi/2} \\left( \\frac{1 + \\sin^2$ x}{1 + $\\pi \\sin$ x} $\\right)$ dx is:"
-    options:
-      A: "$\\frac{\\pi}{2}$"
-      B: "$\\frac{5\\pi}{2}$"
-      C: "$\\frac{3\\pi}{2}$"
-      D: "$\\frac{3\\pi}{4}$"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2021 (26 Aug, Shift 2)."
 
   - slug: "jee-main-2021-08-26-s2-077"
     difficulty: "medium"
@@ -786,12 +736,6 @@ questions:
     stem: "Let the mean and variance of four numbers $3, 7, x$ and $y(x > y)$ be $5$ and $10$ respectively. Then the mean of four numbers $3 + 2x, 7 + 2y, x + y$ and $x - y$ is \\_\\_\\_\\_."
     answer: "12"
     explanation: "Answer: 12. From JEE Main 2021 (26 Aug, Shift 2)."
-
-  - slug: "jee-main-2021-08-26-s2-087"
-    difficulty: "medium"
-    stem: "Let $A$ be a $3 \\times 3$ real matrix. If $\\det(2\\Adj(2\\Adj(\\Adj(2A)))) = 2^{41}$, then the value of $\\det(A^2)$ equals \\_\\_\\_\\_."
-    answer: "4"
-    explanation: "Answer: 4. From JEE Main 2021 (26 Aug, Shift 2)."
 
   - slug: "jee-main-2021-08-26-s2-088"
     difficulty: "medium"

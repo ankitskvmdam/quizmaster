@@ -6,6 +6,7 @@ import { createClient } from '@/lib/supabase/server'
 import { parseBuiltTest, sectionPicks } from '@/lib/builder'
 import { isMonthKey, monthToDate } from '@/lib/periods'
 import { parseContentLang } from '@/lib/lang'
+import { isTestType, PRACTICE_COUNT } from '@/lib/analytics'
 
 export type ActionResult = { error: string } | undefined
 
@@ -70,6 +71,17 @@ export async function createBuiltTest(_prev: ActionResult, formData: FormData): 
   })
   if (created.error) return { error: message(created.error) }
   const started = await supabase.rpc('start_attempt', { p_test_id: created.data, p_mode: mode })
+  if (started.error) return { error: message(started.error) }
+  redirect(`/attempt/${started.data}`)
+}
+
+/** Analytics' one-click practice: 20 untimed questions from one section, ones not yet answered first. */
+export async function startSectionPractice(type: string, sectionKey: string): Promise<ActionResult> {
+  if (!isTestType(type)) return { error: 'Choose a test type' }
+  const supabase = await createClient()
+  const created = await supabase.rpc('create_section_practice', { p_type: type, p_section: sectionKey, p_count: PRACTICE_COUNT })
+  if (created.error) return { error: message(created.error) }
+  const started = await supabase.rpc('start_attempt', { p_test_id: created.data, p_mode: 'practice' })
   if (started.error) return { error: message(started.error) }
   redirect(`/attempt/${started.data}`)
 }
