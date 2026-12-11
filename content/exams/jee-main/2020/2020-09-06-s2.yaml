@@ -5,6 +5,7 @@ label: "6 Sep, Shift 2"
 source: "AcadXL PDF of the JEE Main 2020 paper, 6 Sep Shift 2, with its answer key. Left out: Q43 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2020-09-06-s2-001"
+    topic: "jee/physics/mechanics/motion-in-a-plane"
     difficulty: "medium"
     stem: "When a car is at rest, its driver sees rain drops falling on it vertically. When driving the car with speed $v$, he sees that rain drops coming at an angle $60^\\circ$ from the horizontal. On further increasing the speed of the car to $(1 + \\beta)v$, this angle changes to $45^\\circ$. The value of $\\beta$ is close to:"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-002"
+    topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
     stem: "A particle moving in the $xy$-plane experiences a velocity dependent force $\\vec{F} = k \\left( v_y \\hat{i} + v_x \\hat{j} \\right)$, where $v_x$ and $v_y$ are the $x$ and $y$ components of its velocity $\\vec{v}$. If $\\vec{a}$ is the acceleration of the particle, then which of the following statements is true for the particle?"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-003"
+    topic: "jee/physics/mechanics/center-of-mass"
     difficulty: "medium"
     stem: "Particle A of mass $m_1$ moving with velocity $\\left(\\sqrt{3}\\hat{i} + \\hat{j}\\right) ms^{-1}$ collides with another particle B of mass $m_2$ which is at rest initially. Let $\\vec{v}_1$ and $\\vec{v}_2$ be the velocities of particles A and B after collision respectively. If $m_1 = 2m_2$ and after collision $\\vec{v}_1 - \\left(\\hat{i} + \\sqrt{3}\\hat{j}\\right) ms^{-1},$ the angle between $\\vec{v}_1$ and $\\vec{v}_2$ is:"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-004"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "The linear mass density of a thin rod AB of length L varies from A to B as $\\lambda(x) = \\lambda_0 \\left(1 + \\frac{x}{L}\\right),$ where x is the distance from A. If M is the mass of the rod then its moment of inertia about an axis passing through A and perpendicular to the rod:"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-005"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "Two planets have masses M and 16M and their radii are a and 2a, respectively. The separation between the centres of the planets is 10a. A body of mass m is fired from the surface of the larger planet towards the smaller planet along the line joining their centres. For the body to be able to reach at the surface of smaller planet, the minimum firing speed needed is:"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-006"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "A fluid is flowing through a horizontal pipe of varying cross-section, with $v\\,ms^{-1}$ at a point where the pressure is $P$ Pascal. At another point where pressure $\\frac{P}{2}$ Pascal its speed is $V\\,ms^{-1}$. If the density of the fluid is $\\rho\\,kg\\,m^{-3}$ and the flow is streamline, then $V$ is equal to"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-007"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "Three rods of identical cross-section and length are made of three different materials of thermal conductivity $K_1, K_2$ and $K_3$, respectively. They are joined together at their ends to make a long rod (see figure). One end of the long rod is maintained at $100^\\circ C$ and the other at $0^\\circ C$ (see figure). If the joints of the rod are at $70^\\circ C$ and $20^\\circ C$ in steady and there is no loss of energy from the surface of the rod, the correct relationship between $K_1, K_2$ and $K_3$ is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-06-s2/p3_q2_1.png)"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-008"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "Assuming the nitrogen molecule is moving with r.m.s. velocity at 400K, the de-Broglie wave length of nitrogen molecule is close to: (Given : nitrogen molecule weight : 4.64 $\\times 10^{-26}kg,$ Boltzmann constant : 1.38 $\\times 10^{-23}JK^{-1},$ Planck constant : 6.63 $\\times 10^{-34}Js)$"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-009"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "In a dilute gas at pressure P and temperature 't', the time between successive collision of a molecule varies with T as :"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-010"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "When a particle of mass m is attached to a vertical spring of spring constant k and released, its motion, is described by y(t) = $y_0\\sin^2\\omega$ t, where 'y' is measured from the lower end of upstretched spring. Then $\\omega$ is :"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-011"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "Consider the force $F$ on a charge 'q' due to a uniformly charged spherical shell of radius $R$ carrying charge $Q$ distributed uniformly over it. Which one of the following statements is true for $F$, if 'q' is placed at distance $r$ from the centre of the shell?"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-012"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "Two identical electric point dipoles have dipole moments $\\vec{p}_1 = p\\hat{i}$ and $\\vec{p}_2 = -p\\hat{i}$ and are held on the $x$-axis at distance 'a' from each other. When released, they move along the $x$-axis with the direction of their dipole moments remaining unchanged. If the mass of each dipole is 'm', their speed when they are infinitely far apart is :"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-013"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "A circuit to verify Ohm's law uses ammeter and voltmeter in series or parallel connected corrected correctly to the resistor. In the circuit :"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-014"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "In the figure shown, the current in the 10V battery is close to :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-06-s2/p6_q1_1.png)"
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-015"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "A square loop of side 2a and carrying current I is kept in xz plane with its centre at origin. A long wire carrying the same current I is placed parallel to z-axis and passing through point (0, b, 0), (b > a). The magnitude of torque on the loop about z-axis will be :"
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-016"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "A charged particle going around in a circle can be considered to be a current loop. A particle of a mass m carrying charge q is moving in a plane with speed v under the influence of magnetic field $\\vec{B}.$ The magnetic moment of this moving particle is :"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-017"
+    topic: "jee/physics/electricity/electromagnetic-waves"
     difficulty: "medium"
     stem: "For a plane electromagnetic wave, the magnetic field at a point x and time t is: $\\vec{B}(x,t)$ = [1.2 $\\times 10^{-7} \\sin(0.5 \\times 10^3$ x + 1.5 $\\times 10^{11}t)]\\hat{k}$ T. The instantaneous electric field $\\vec{E}$ corresponding to $\\vec{B}$ is:"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-018"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "A double convex lens has power P and same radii of curvature r of both the surfaces. The radius of curvature of a surface of a plano-convex lens made of the same material with power 1.5P is:"
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-019"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "Given the masses of various atomic particles $m_p = 1,0072u$, $m_n = 1,0087u$, $m_e = 0.000548u$, $m_{\\bar{v}} = 0$, $m_d = 2.0141u$, where $p$=proton, $n$=neutron, $e$=electron, $\\bar{v}$=antineutrino and $\\bar{d}$=deuteron. Which of the following process is allowed by momentum and energy conservation :"
     options:
@@ -214,6 +233,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-020"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "A student measuring the diameter of a pencil of circular cross-section with the help of a vernier scale records the following four readings 5.50mm, 5.55mm, 5.34mm, 5.65mm. The average of these four reading is 5.5375mm and the standard deviation of the data is 0.07395mm. The average diameter of the pencil should therefore be recorded as :"
     options:
@@ -225,36 +245,42 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-021"
+    topic: "jee/physics/mechanics/center-of-mass"
     difficulty: "medium"
     stem: "The centre of mass of a solid hemisphere of radius $8cm$ is $x cm$ from the centre of the flat surface. Then value of $x$ is"
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-022"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "An engine operates by taking a monatomic ideal gas through the cycle shown in the figure. The percentage efficiency of the engine is close to\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-06-s2/p9_q1_1.png)"
     answer: "19"
     explanation: "Answer: 19. From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-023"
+    topic: "jee/physics/electricity/alternating-current"
     difficulty: "medium"
     stem: "In a series $LR$ circuit, power of $400W$ is dissipated from a source of $250V, 50Hz$. The power factor of the circuit is $0.8$. In order to bring the power factor to unity, a capacitor of value $C$ is added in series to the $L$ and $R$. Taking the value of $C$ as $\\left(\\frac{n}{3\\pi}\\right)\\mu F$, then value of $n$ is"
     answer: "400"
     explanation: "Answer: 400. From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-024"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "A Young's double-slit experiment is performed using monochromatic light of wavelength $\\lambda$. The intensity of light at a point on the screen, where the path difference is $\\lambda$, is $K$ units. The intensity of light at a point where the path difference is $\\frac{\\lambda}{6}$ is given by $\\frac{nK}{12}$, where $n$ is an integer. The value of $n$ is"
     answer: "9"
     explanation: "Answer: 9. From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-025"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "The output characteristics of a transistor is shown in the figure. When $V_{CE}$ is $10V$ and $I_C = 4.0mA$, then value of $\\beta_{ac}$ is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-06-s2/p10_q1_1.png)"
     answer: "150"
     explanation: "Answer: 150. From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-026"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "The average molar mass of chlorine is $35.5\\,g mol^{-1}$. The ratio of $Cl_{35}$ to $Cl_{37}$ in naturally occurring chlorine is close to :"
     options:
@@ -266,6 +292,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-027"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "For a reaction $4M\\,(s) + nO_2\\,(g) \\rightarrow 2M_2O_n\\,(s)$ The free energy change is plotted as a function of temperature. The temperature below which the oxide is stable could be inferred from the plot as the point at which :"
     options:
@@ -277,6 +304,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-028"
+    topic: "jee/chemistry/physical-chemistry/chemical-equilibrium"
     difficulty: "medium"
     stem: "The value of $K_c$ at 800 K for the reaction $N_2(g) + 3H_2(g) \\rightarrow 2NH_3(g)$ The value of $K_c$ for the following reaction is: $NH_3(g) \\rightarrow \\frac{1}{2}N_2(g) + \\frac{3}{2}H_2(g)$"
     options:
@@ -288,6 +316,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-029"
+    topic: "jee/chemistry/inorganic-chemistry/hydrogen"
     difficulty: "medium"
     stem: "Dihydrogen of high purity (> 99.95%) is obtained through:"
     options:
@@ -299,6 +328,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-030"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "Match the following\nColumn-I (Compound)\n(i) $Ca(OH)_2$\n(ii) $NaCl$\n(iii) $CaSO_4 \\cdot \\frac{1}{2}H_2O$\n(iv) $CaCO_3$\nColumn-II (Use)\n(A) casts of statues\n(B) white wash\n(C) antacid\n(D) washing soda preparation"
     options:
@@ -310,6 +340,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-031"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "The IUPAC name of following compound is :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-06-s2/p12_q1_1.png)"
     options:
@@ -321,6 +352,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-032"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "Match the following :"
     options:
@@ -332,6 +364,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-033"
+    topic: "jee/chemistry/physical-chemistry/solid-state"
     difficulty: "medium"
     stem: "A crystal is made up of metal ions 'M' and 'M'' and oxide ions. Oxide ions form a ccp lattice structure. The cation 'M' occupies 50 of octahedral voids and the cation 'M'' occupies 12.5 of tetrahedral voids of oxide lattice. The oxidation numbers of 'M' and 'M'' are respectively:"
     options:
@@ -343,6 +376,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-034"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "A set of solutions is prepared using 180g of water as a solvent and 10g of different non-volatile solutes A, B and C. The relative lowering of vapour pressure in the presence of these solutes are in the order [Given, molar mass of A = $100gmol^{-1};$ B = $200gmol^{-1};$ C = $10,000gmol^{-1}]$"
     options:
@@ -354,6 +388,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-035"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "For the given cell; Cu(s) | $Cu^{2+}(C_1M)$ || $Cu^{2+}(C_2M)$ | Cu(s) change in Gibbs energy $(\\Delta$ G') is negative, it:"
     options:
@@ -365,6 +400,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-036"
+    topic: "jee/chemistry/inorganic-chemistry/isolation-of-elements"
     difficulty: "medium"
     stem: "The element that can be refined by distillation is:"
     options:
@@ -376,6 +412,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-037"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "Reaction of an inorganic sulphite X with dilute H2SO4 generated compound Y. Reaction of Y with NaOH gives X. Further, the reaction of X with Y and water affords compound Z, Y and X, respectively, are :"
     options:
@@ -387,6 +424,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-038"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "The reaction of NO with N2O4 at 250K gives :"
     options:
@@ -398,6 +436,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-039"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "Mischmetal is an alloy consisting mainly of :"
     options:
@@ -409,6 +448,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-040"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "For a $d^4$ metal ion in an octahedral field, the correct electronic configuration is :"
     options:
@@ -420,6 +460,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-041"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "The increasing order of the boiling points of the major products A, B and C of the following reactions will be :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-06-s2/p15_q1_1.png)"
     options:
@@ -431,6 +472,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-042"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "The correct match"
     options:
@@ -442,6 +484,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-044"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "Which one of the following statement is not true?"
     options:
@@ -453,6 +496,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-045"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "The correct match"
     options:
@@ -464,36 +508,42 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-046"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "The atomic number of Unnilum is \\_\\_\\_\\_."
     answer: "101"
     explanation: "Answer: 101. From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-047"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "If the solubility product of $AB_2$ is $3.20 \\times 10^{-11} M^3$, then the solubility of $AB_2$ in pure water is \\_\\_\\_\\_ $\\times 10^{-4} mol L^{-1}$ [Assuming that neither kind of ion reacts with water]"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-048"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "The rate of a reaction decreased by 3.555 times when the temperature was changed from $40^\\circ C$ to $30^\\circ C$. the activation energy (in $kJ mol^{-1}$) of the reaction is \\_\\_\\_\\_."
     answer: "100"
     explanation: "Answer: 100. From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-049"
+    topic: "jee/chemistry/physical-chemistry/surface-chemistry"
     difficulty: "medium"
     stem: "For Freundlich adsorption isotherm, a plot of $\\log (x/m) (y - axis)$ and $\\log p(x - axis)$ gives a straight line, the intercept and slope for the line is 0.4771 and 2, respectively. The mass of gas, adsorbed per gram of adsorbent if the initial pressure is 0.04 atm is \\_\\_\\_\\_ $\\times 10^{-4}$ g."
     answer: "48"
     explanation: "Answer: 48. From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-050"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "A solution of phenol in chloroform when treated with aqueous $NaOH$ gives compound P as a major product. The mass percentage of carbon in P is \\_\\_\\_\\_."
     answer: "69"
     explanation: "Answer: 69. From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-051"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "If $\\alpha$ and $\\beta$ are the roots of the equation $2x(2x + 1) = 1$, then $\\beta$ is equal to:"
     options:
@@ -505,6 +555,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-052"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "Let $z = x + iy$ be a non-zero complex number such that $z^2 = i |z|^2$, where $i = \\sqrt{-1}$, then z lies on the:"
     options:
@@ -516,6 +567,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-053"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "The common difference of the A.P.$b_1,b_2,\\ldots,b_m$ is 2 more than common difference of A.P.$a_1,a_2,\\ldots,a_n$. If $a_{40} = -159$, $a_{100} = -399$ and $b_{100} = a_{70}$, then $b_1$ is equal to:"
     options:
@@ -527,6 +579,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-054"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "If the constant term in the binomial expansion of $\\left(\\sqrt{x} - \\frac{k}{x^2}\\right)^{10}$ is 405, then $|k|$ equals:"
     options:
@@ -538,6 +591,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-055"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "Let $\\mathcal{L}$ denote the line in the $xy$-plane with $x$ and $y$ intercepts as 3 and 1 respectively. Then the image of the point $(-1,-4)$ in the line is:"
     options:
@@ -549,6 +603,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-056"
+    topic: "jee/mathematics/coordinate-geometry/parabola"
     difficulty: "medium"
     stem: "The centre of the circle passing through the point (0,1) and touching the parabola $y = x^2$ at the point (2,4) is:"
     options:
@@ -560,6 +615,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-057"
+    topic: "jee/mathematics/coordinate-geometry/ellipse"
     difficulty: "medium"
     stem: "If the normal at an end of latus rectum of an ellipse passes through an extremity of the minor axis, then the eccentricity $e$ of the ellipse satisfies:"
     options:
@@ -571,6 +627,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-058"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "Consider the statement: \"For an integer $n$, if $n^3 - 1$ is even, then $n$ is odd\". The contrapositive statement of this statement is:"
     options:
@@ -593,6 +650,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-060"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let $\\theta = \\frac{\\pi}{5}$ and $A = \\begin{bmatrix} \\cos\\theta & \\sin\\theta \\\\ -\\sin\\theta & \\cos\\theta \\end{bmatrix}$. If $B = A + A^4$, then det($B$):"
     options:
@@ -604,6 +662,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-061"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "For a suitably chosen real constant $a$, let a function, $f : \\mathbb{R} - \\{-a\\} \\to \\mathbb{R}$ be defined by $f(x) = \\frac{a-x}{a+x}$. Further supposed that for any real number $x \\neq -a$, and $f(x) \\neq -a$, $(f\\circ f)(x) = x$. Then $f(-\\frac{1}{2})$ is equal to:"
     options:
@@ -615,6 +674,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-062"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be a function defined by $f(x) = \\max \\{x, x^2\\}$. Let $S$ denote the set of all points in $\\mathbb{R}$, where $f$ is not differentiable. Then:"
     options:
@@ -626,6 +686,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-063"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "If the tangent to the curve, $y = f(x) = x \\log_e x$, $(x > 0)$ at a point $(c, f(c))$ is parallel to the line-segment joining the points $(1, 0)$ and $(e, e)$, then $c$ is equal to:"
     options:
@@ -637,6 +698,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-064"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "For all twice differentiable functions $f : \\mathbb{R} \\to \\mathbb{R}$, with $f(0) = f(1) = f'(0) = 0$"
     options:
@@ -648,6 +710,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-065"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "The set of all real values $\\lambda$ for which the function $f(x) = (1 - \\cos^2 x) \\cdot (\\lambda + \\sin x)$, $x \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$, has exactly one maxima and exactly one minima, is:"
     options:
@@ -659,6 +722,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-066"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "The integral $\\int_{1}^{2} e^x \\cdot$ x $\\left(2 + \\log_e x\\right)$ dx equals :"
     options:
@@ -670,6 +734,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-067"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "The area (in sq. units) of the region enclosed by the curves $y = x^2 - 1$ and $y = 1 - x^2$ is equal to:"
     options:
@@ -681,6 +746,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-068"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "If $y = \\left(\\frac{2}{\\pi} x - 1\\right) \\cosec x$ is the solution of the differential equation, $\\frac{dy}{dx} + p(x) y = -\\frac{2}{\\pi} \\cosec x$, $0 < x < \\frac{\\pi}{2}$, then the function $p(x)$ is equal to :"
     options:
@@ -692,6 +758,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-069"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "A plane $P$ meets the coordinate axes at $A, B$ and $C$ respectively. The centroid of $\\triangle ABC$ is given to be (1, 1, 2). Then the equation of the line through this centroid and perpendicular to the plane $P$ is :"
     options:
@@ -703,6 +770,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-070"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "The probabilities of three events A, B and C are given P(A) = 0.6, P(B) = 0.4 and P(C) = 0.5. If P(A ∪ B) = 0.8, P(A ∩ C) = 0.3, P(A ∩ B ∩ C) = 0.2, P(B ∩ C) = β and P(A ∪ B ∪ C) = α, where 0.85 ≤ α ≤ 0.95, then β lies in the interval :"
     options:
@@ -714,30 +782,35 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-071"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "The number of words (with or without meaning) that can be formed from all the letters of the word \"LETTER\" in which vowels never come together is....."
     answer: "120"
     explanation: "Answer: 120. From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-072"
+    topic: "jee/mathematics/algebra/statistics"
     difficulty: "medium"
     stem: "Consider the data on x taking the values 0, 2, 4, 8, ..., $2^n$ with frequencies C0n, C1n, C2n, ..., Cnn respectively. If the mean of this data is 728 / $2^n,$ then n is equal to ...... ."
     answer: "6"
     explanation: "Answer: 6. From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-073"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "The sum of distinct values of λ for which the system of equations : (λ - 1)x + (3λ + 1)y + 2λz = 0 (λ - 1)x + (4λ - 2)y + (λ + 3)z = 0 2x + (3λ + 1)y + 3(λ - 1)z = 0, Has non-zero solutions, is ...... ."
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-074"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "Suppose that a function $f : R \\to R$ satisfies $f(x + y) = f(x)f(y)$ for all $x, y \\in R$ and $f(1) = 3$. If $\\sum_{i=1}^{n} f(i) = 363$, then $n$ is equal to ......"
     answer: "5"
     explanation: "Answer: 5. From JEE Main 2020 (6 Sep, Shift 2)."
 
   - slug: "jee-main-2020-09-06-s2-075"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If $\\vec{x}$ and $\\vec{y}$ be two non-zero vectors such that $|\\vec{x} + \\vec{y}| = |\\vec{x}|$ and $2\\vec{x} + \\lambda\\vec{y}$ is perpendicular to $\\vec{y}$, then the value of $\\lambda$ is ......"
     answer: "1"

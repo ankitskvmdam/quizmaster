@@ -2,9 +2,10 @@ slug: "2025-01-24-s2"
 title: "JEE Main 2025 (24 Jan, Shift 2)"
 date: "2025-01-24"
 label: "24 Jan, Shift 2"
-source: "AcadXL PDF of the JEE Main 2025 paper, 24 Jan Shift 2, with its answer key. Left out: Q12 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2025 paper, 24 Jan Shift 2, with its answer key. Left out: Q12 (its picture options could not be separated), Q42 (its formula did not convert cleanly), Q43 (its formula did not convert cleanly), Q44 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2025-01-24-s2-001"
+    topic: "jee/physics/mechanics/motion-in-a-plane"
     difficulty: "medium"
     stem: "The position vector of a moving body at any instant of time is given as $\\vec{r} = \\left(5t^2\\hat{i} - 5t\\hat{j}\\right)$ m. The magnitude and direction of velocity at $t = 2$ s is,"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-002"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A solid sphere is rolling without slipping on a horizontal plane. The ratio of the linear kinetic energy of the centre of mass of the sphere and rotational kinetic energy is :"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-003"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A solid sphere and a hollow sphere of the same mass and of same radius are rolled on an inclined plane. Let the time taken to reach the bottom by the solid sphere and the hollow sphere be $t_1$ and $t_2$, respectively, then"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-004"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "The temperature of a body in air falls from $40^\\circ C$ to $24^\\circ C$ in 4 minutes. The temperature of the air is $16^\\circ C$. The temperature of the body in the next 4 minutes will be:"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-005"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "Which of the following figure represents the relation between Celsius and Fahrenheit temperatures?"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-006"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "Given below are two statements. One is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): In an insulated container, a gas is adiabatically shrunk to half of its initial volume. The temperature of the gas decreases. Reason (R): Free expansion of an ideal gas is an irreversible and an adiabetic process."
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-007"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "The magnitude of heat exchanged by a system for the given cyclic process ABCA (as shown in figure) is (in SI unit):\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2025-01-24-s2/p4_q1_1.png)"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-008"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "A particle oscillates along the $x$-axis according to the law, $x(t) = x_0 \\sin^2\\left(\\frac{t}{2}\\right)$ where $x_0 = 1\\ m$. The kinetic energy (K) of the particle as a function of $x$ is correctly represented by the graph"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-009"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "In the first configuration (1) as shown in the figure, four identical charges ($q_0$) are kept at the corners $A$, $B$, $C$ and $D$ of square of side length 'a'. In the second configuration (2), the same charges are shifted to mid points $G$, $E$, $H$ and $F$, of the square, If $K = \\frac{1}{4\\pi\\varepsilon_0}$, the difference between the potential energies of configuration (2) and (1) is given by:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2025-01-24-s2/p6_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2025-01-24-s2/p6_q1_2.png)"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-010"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "A small uncharged conducting sphere is placed in contact with an identical sphere but having $4 \\times 10^{-8} C$ charge and then removed to a distance such that the force of repulsion between them is $9 \\times 10^{-3} N$. The distance between them is (Take $\\frac{1}{4\\pi\\varepsilon_0}$ as $9 \\times 10^9$ in SI units)"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-011"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "Given below are two statements. One is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): A electron in a certain region of uniform magnetic field is moving with constant velocity in a straight line path. Reason (R): The magnetic field in that region is along the direction of velocity of the electron."
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-013"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "A long straight wire of a circular cross-section with radius 'a' carries a steady current I. The current I is uniformly distributed across this cross-section. The plot of magnitude of magnetic field B with distance r from the centre of the wire is given by"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-014"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "A photograph of a landscape is captured by a drone camera at a height of 18 km. The size of the camera film is 2 cm × 2 cm and the area of the landscape photographed is 400 km². The focal length of the lens in the drone camera is:"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-015"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "In a Young's double slit experiment, three polarizers are kept as shown in the figure. The transmission axes of $P_1$ and $P_2$ are orthogonal to each other. The polarizer $P_3$ covers both the slits with its transmission axis at $45^\\circ$ to those of $P_1$ and $P_2$. An unpolarized light of wavelength $\\lambda$ and intensity $I_0$ is incident on $P_1$ and $P_2$. The intensity at a point after $P_3$ where the path difference between the light waves from $s_1$ and $s_2$ is $\\frac{\\lambda}{3}$, is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2025-01-24-s2/p9_q1_1.png)"
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-016"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "Young's double slit interference apparatus is immersed in a liquid of refractive index $1.44$. It has slit separation of $1.5\\ mm$. The slits are illuminated by a parallel beam of light whose wavelength in air is $690\\ nm$. The fringe-width on a screen placed behind the plane of slits at a distance of $0.72\\ m$, will be:"
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-017"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "The energy $E$ and momentum $p$ of a moving body of mass $m$ are related by some equation. Given that $c$ represents the speed of light, identify the correct equation"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-018"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "In photoelectric effect, the stopping potential $(V_0)$ v/s frequency $(\\nu)$ curve is plotted.\n( h is the Planck's constant and $\\phi_0$ is work function of metal )\n(A) $V_0$ v/s $\\nu$ is linear.\n(B) The slope of $V_0$ v/s $\\nu$ curve $= \\frac{\\phi_0}{h}$\n(C) h constant is related to the slope of $V_0$ v/s $\\nu$ line.\n(D) The value of electric charge of electron is not required to determine $h$ using the $V_0$ v/s $\\nu$ curve.\n(E) The work function can be estimated without knowing the value of $h$.\nChoose the correct answer from the options given below :"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-019"
+    topic: "jee/physics/electricity/electromagnetic-waves"
     difficulty: "medium"
     stem: "Arrange the following in the ascending order of wavelength $(\\lambda)$ :\n(A) Microwaves $(\\lambda_1)$\n(B) Ultraviolet rays $(\\lambda_2)$\n(C) Infrared rays $(\\lambda_3)$\n(D) X-rays $(\\lambda_4)$\nChoose the most appropriate answer from the options given below :"
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-020"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "The output of the circuit is low (zero) for :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2025-01-24-s2/p11_q1_1.png)"
     options:
@@ -214,36 +233,42 @@ questions:
     explanation: "Answer: (A). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-021"
+    topic: "jee/physics/mechanics/circular-motion"
     difficulty: "medium"
     stem: "A string of length $L$ is fixed at one end and carries a mass of $M$ at the other end. The mass makes $\\left(\\frac{3}{\\pi}\\right)$ rotations per second about the vertical axis passing through end of the string as shown. The tension in the string is ...... $ML$.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2025-01-24-s2/p11_q2_1.png)"
     answer: "36"
     explanation: "Answer: 36. From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-022"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "Acceleration due to gravity on the surface of earth is 'g'. If the diameter of earth is reduced to one third of its original value and mass remains unchanged, then the acceleration due to gravity on the surface of the earth is ...... g."
     answer: "9"
     explanation: "Answer: 9. From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-023"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "The increase in pressure required to decrease the volume of a water sample by 0.2% is P $\\times 10^5\\mathrm{Nm}^{-2}.$ Bulk modulus of water is 2.15 $\\times 10^9\\mathrm{Nm}^{-2}.$ The value of P is ."
     answer: "43"
     explanation: "Answer: 43. From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-024"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "A tightly wound long solenoid carries a current of 1.5 A. An electron is executing uniform circular motion inside the solenoid with a time period of 75 ns. The number of turns per metre in the solenoid is ."
     answer: "250"
     explanation: "Answer: 250. From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-025"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "The ratio of the power of a light source $S_1$ to that the light source $S_2$ is 2. $S_1$ is emitting $2 \\times 10^{15}$ photons per second at 600 nm. If the wavelength of the source $S_2$ is 300 nm, then the number of photons per second emitted by $S_2$ is ."
     answer: "5"
     explanation: "Answer: 5. From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-026"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "The elemental composition of a compound is 54.2%C, 9.2%H and 36.6%O. If the molar mass of the compound is 132 g mol$^{-1}$, the molecular formula of the compound is:"
     options:
@@ -255,6 +280,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-027"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "For hydrogen atom, the orbital/s with lowest energy is/are :\n(A) $4s$\n(B) $3p_x$\n(C) $3d_{x^2-y^2}$\n(D) $3d_{z^2}$\n(E) $4p_z$\nChoose the correct answer from the options given below :"
     options:
@@ -266,6 +292,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-028"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "The successive 5 ionisation energies of an element are $800, 2427, 3658, 25024$ and $32824\\ kJ/mol$, respectively. By using the above values predict the group in which the above element is present :"
     options:
@@ -277,6 +304,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-029"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "In the given structure, number of sp and $sp^2$ hybridized carbon atoms present respectively are :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2025-01-24-s2/p13_q3_1.png)"
     options:
@@ -288,6 +316,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-030"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "Given below are two statements: Statement (I): The first ionization energy of Pb is greater than that of Sn. Statement (II): The first ionization energy of Ge is greater than that of Si."
     options:
@@ -299,6 +328,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-031"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "Given below are two statements: Statement (I): Experimentally determined oxygen-oxygen bond lengths in the O₃ are found to be same and the bond length is greater than that of a O = O (double bond) but less than that of a single (O - O) bond. Statement (II): The strong lone pair-lone pair repulsion between oxygen atoms is solely responsible for the fact that the bond length in ozone is smaller than that of a double bond (O = O) but more than that of a single bond (O - O)."
     options:
@@ -310,6 +340,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-032"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "S(g) + $\\frac{3}{2}O_2(g) \\rightarrow SO_3(g)$ + 2x\\,kcal\n$SO_2(g) + \\frac{1}{2}O_2(g) \\rightarrow SO_3(g)$ + y\\,kcal"
     options:
@@ -321,6 +352,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-033"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "Which of the following mixing of 1 M base and 1 M acid leads to the largest increase in temperature?"
     options:
@@ -332,6 +364,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-034"
+    topic: "jee/chemistry/physical-chemistry/chemical-equilibrium"
     difficulty: "medium"
     stem: "For the reaction, $H_2(g) + I_2(g) \\rightleftharpoons$ 2HI(g). Attainment of equilibrium is predicted correctly by:"
     options:
@@ -343,6 +376,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-035"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "Identify correct statement/s : (A) $-OCH_3$ and $-NHCOCH_3$ are activating group. (B) -CN and -OH are meta directing group. (C) -CN and $-SO_3H$ are meta directing group. (D) Activating groups act as ortho- and para directing groups. (E) Halides are activating groups."
     options:
@@ -354,6 +388,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-036"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "Based on the data given below : $E^\\circ_{Cr_2O_7^{2-}/Cr^{3+}}$ = 1.33 V $\\quad E^\\circ_{Cl_2/Cl(-)}$ = 1.36 V $\\quad E^\\circ_{MnO_4^-/Mn^{2+}}$ = 1.51 V $\\quad E^\\circ_{Cr^{3+}/Cr}$ = -0.74 V the strongest reducing agent is :"
     options:
@@ -365,6 +400,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-037"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "Given below are two statements : Statement (I) : $\\frac{t_{1/2}}{[R]_0}$ is valid for first order reaction. Statement (II) : $\\log \\frac{[R]}{[R]_0}$ vs time graph with slope = $\\frac{k}{2.303}$ is valid for first order reaction.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2025-01-24-s2/p17_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2025-01-24-s2/p17_q1_2.png)"
     options:
@@ -376,6 +412,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-038"
+    topic: "jee/chemistry/inorganic-chemistry/salt-analysis"
     difficulty: "medium"
     stem: "Find the compound 'A' from the following reaction sequences. A $\\xrightarrow{\\text{aqua-regia}}$ B $\\xrightarrow{(1) KNO_2/NH_4OH \\quad (2) AcOH}$ yellow ppt"
     options:
@@ -387,6 +424,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-039"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "The conditions and consequence that favours the $t_{2g}^3 e_g^1$ configuration in a metal complex are"
     options:
@@ -398,6 +436,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-040"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "When Ethane-1,2-diamine is added progressively to an aqueous solution of Nickel (II) chloride, the sequence of colour change observed will be :"
     options:
@@ -409,6 +448,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-041"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "Match List - I with List - II."
     options:
@@ -419,40 +459,8 @@ questions:
     answer: "A"
     explanation: "Answer: (A). From JEE Main 2025 (24 Jan, Shift 2)."
 
-  - slug: "jee-main-2025-01-24-s2-042"
-    difficulty: "medium"
-    stem: "The structure of the major product formed in the following reaction is :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2025-01-24-s2/p19_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2025-01-24-s2/p19_q1_2.png)"
-    options:
-      A: "$\\begin{array}{c} \\text{I} \\\\ | \\\\ \\text{Br} \\\\ \\text{CN} \\\\ \\end{array}\\right.$ $\\text{Cl}$"
-      B: "$\\begin{array}{c} \\text{CN} \\\\ | \\\\ \\text{Br} \\\\ \\end{array}\\right.$ $\\text{Cl}$"
-      C: "$\\begin{array}{c} \\text{I} \\\\ | \\\\ \\text{Br} \\\\ \\end{array}\\right.$ $\\text{CN}$"
-      D: "$\\begin{array}{c} \\text{I} \\\\ | \\\\ \\text{Br} \\\\ \\end{array}\\right.$ $\\text{CN}$"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2025 (24 Jan, Shift 2)."
-
-  - slug: "jee-main-2025-01-24-s2-043"
-    difficulty: "medium"
-    stem: "Match List - I with List - II.\nList - I\n(A) RCN $\\begin{array}{c}$ (i) $SnCl_2,$ HCl \\\\ (ii) $H_3O^+ \\end{array} \\rightarrow$ RCHO\n(B) $\\begin{array}{c} \\text{$ } $\\\\\\end{array} \\xrightarrow[\\mathrm{Pd-BaSO_4}]{H_2} \\begin{array}{c} \\text{$ } $\\\\\\end{array}$\n(C) $\\begin{array}{c} \\text{$ } $\\\\\\end{array} \\xrightarrow[\\mathrm{(ii)} H_3O^+]{\\mathrm{(i)} CrO_2Cl_2, CS_2} \\begin{array}{c} \\text{$ } $\\\\\\end{array}$\n(D) $\\begin{array}{c} \\text{$ } $\\\\\\end{array} \\xrightarrow[\\mathrm{(ii)}$ anhydrous $AlCl_3/CuCl]{\\mathrm{(i)}$ CO, HCl} $\\begin{array}{c} \\text{$ } $\\\\\\end{array}$\nList - II\n(I) Etard reaction\n(II) Gatterman-Koch reaction\n(III) Rosenmund reduction\n(IV) Stephen reaction"
-    options:
-      A: "(A)-(III), (B)-(IV), (C)-(II), (D)-(I)"
-      B: "(A)-(I), (B)-(III), (C)-(II), (D)-(IV)"
-      C: "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)"
-      D: "(A)-(IV), (B)-(III), (C)-(I), (D)-(II)"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2025 (24 Jan, Shift 2)."
-
-  - slug: "jee-main-2025-01-24-s2-044"
-    difficulty: "medium"
-    stem: "For reaction $\\begin{array}{c} \\mathrm{NH_2}$ \\\\ $\\text{$ } $\\end{array} \\rightarrow \\begin{array}{c} \\mathrm{NH_2}$ \\\\ $\\text{$ } $\\end{array}$ (Major)"
-    options:
-      A: "$Br_2 | FeBr_3, H_2O(\\Delta), NaOH$"
-      B: "$H_2SO_4, Ac_2O, Br_2, H_2O(\\Delta), NaOH$"
-      C: "$Ac_2O, Br_2, H_2O(\\Delta), NaOH$"
-      D: "$Ac_2O, H_2SO_4, Br_2, NaOH$"
-    answer: "B"
-    explanation: "Answer: (B). From JEE Main 2025 (24 Jan, Shift 2)."
-
   - slug: "jee-main-2025-01-24-s2-045"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "Match List - I with List - II.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2025-01-24-s2/p21_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2025-01-24-s2/p21_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2025-01-24-s2/p21_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2025-01-24-s2/p21_q1_4.png)"
     options:
@@ -464,36 +472,42 @@ questions:
     explanation: "Answer: (B). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-046"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "The hydrocarbon (X) with molar mass 80 g $mol^{-1}$ and 90% carbon has ...... degree of unsaturation."
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-047"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "The possible number of stereoisomers for 5-phenylpent-4-en-2-ol is ......"
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-048"
+    topic: "jee/chemistry/organic-chemistry/practical-organic-chemistry"
     difficulty: "medium"
     stem: "In Carius method of estimation of halogen, 0.25 g of an organic compound gave 0.15 g of silver bromide (AgBr). The percentage of Bromine in the organic compound is ...... $\\times 10^{-1}\\%$ (Nearest integer)."
     answer: "255"
     explanation: "Answer: 255. From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-049"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "The observed and normal molar masses of compound $MX_2$ are 65.6 and 164 respectively. The percent degree of ionisation of $MX_2$ is ...... %. (Nearest integer)"
     answer: "75"
     explanation: "Answer: 75. From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-050"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "Consider a complex reaction taking place in three steps with rate constants $k_1, k_2$ and $k_3$ respectively. The overall rate constant k is given by the expression k = $\\sqrt{\\frac{k_1k_3}{k_2}}.$ If the activation energies of the three steps are 60,30 and 10 kJ $mol^{-1}$ respectively, then the overall energy of activation in $kJmol^{-1}$ is ...... . (Nearest integer)"
     answer: "20"
     explanation: "Answer: 20. From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-051"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "Group A consists of 7 boys and 3 girls, while group B consists of 6 boys and 5 girls. The number of ways, 4 boys and 4 girls can be invited for a picnic if 5 of them must be from group A and the remaining 3 from group B, is equal to:"
     options:
@@ -505,6 +519,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-052"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "In an arithmetic progression, if $S_{40} = 1030$ and $S_{12} = 57$, then $S_{30} - S_{10}$ is equal to:"
     options:
@@ -516,6 +531,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-053"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "If $7 = 5 + \\frac{1}{7}(5 + \\alpha) + \\frac{1}{7^2}(5 + 2\\alpha) + \\frac{1}{7^3}(5 + 3\\alpha) + \\ldots\\infty$, then the value of $\\alpha$ is:"
     options:
@@ -527,6 +543,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-054"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "Suppose A and B are the coefficients of $30^{th}$ and $12^{th}$ terms respectively in the binomial expansion of $(1 + x)^{2n - 1}$. If $2A = 5B$, then n is equal to:"
     options:
@@ -538,6 +555,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-055"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "Let the points $\\left(\\frac{11}{2}, \\alpha\\right)$ lie on or inside the triangle with sides $x + y = 11$, $x + 2y = 16$ and $2x + 3y = 29$. Then the product of the smallest and the largest values of $\\alpha$ is equal to :"
     options:
@@ -549,6 +567,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-056"
+    topic: "jee/mathematics/coordinate-geometry/parabola"
     difficulty: "medium"
     stem: "If the equation of the parabola with vertex V $\\left(\\frac{3}{2}, 3\\right)$ and the directrix $x + 2y = 0$ is $\\alpha x^2 + \\beta y^2 - \\gamma xy - 30x - 60y + 225 = 0$, then $\\alpha + \\beta + \\gamma$ is equal to :"
     options:
@@ -560,6 +579,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-057"
+    topic: "jee/mathematics/coordinate-geometry/ellipse"
     difficulty: "medium"
     stem: "The equation of the chord, of the ellipse $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$, whose mid-point is (3, 1) is :"
     options:
@@ -571,6 +591,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-058"
+    topic: "jee/mathematics/algebra/sets-and-relations"
     difficulty: "medium"
     stem: "Let A = $\\left\\{ x \\in (0, \\pi) - \\left\\{ \\frac{\\pi}{2} \\right\\} : \\log_{(2/\\pi)} |\\sin x| + \\log_{(2/\\pi)} |\\cos x| = 2 \\right\\}$ and B = $\\left\\{ x \\geq 0 : \\sqrt{x}(\\sqrt{x} - 4) - 3|\\sqrt{x} - 2| + 6 = 0 \\right\\}$. Then n(A ∪ B) is equal to :"
     options:
@@ -582,6 +603,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-059"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "For some a, b, let $f(x) = \\begin{vmatrix} a + \\frac{\\sin x}{x} & 1 & b \\\\ a & 1 + \\frac{\\sin x}{x} & b \\\\ a & 1 & b + \\frac{\\sin x}{x} \\end{vmatrix}, x \\neq 0, \\lim_{x \\to 0} f(x) = \\lambda + \\mu a + \\nu b$. Then $ (\\lambda + \\mu + \\nu)^2 $ is equal to :"
     options:
@@ -593,6 +615,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-060"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "If the system of equations\n$x + 2y - 3z = 2$\n$2x + \\lambda y + 5z = 5$\n$14x + 3y + \\mu z = 33$\nhas infinitely many solutions, then $\\lambda + \\mu$ is equal to :"
     options:
@@ -604,6 +627,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-061"
+    topic: "jee/mathematics/trigonometry/inverse-trigonometric-functions"
     difficulty: "medium"
     stem: "If $\\alpha > \\beta > \\gamma > 0$, then the expression\n$\\cot^{-1} \\left\\{ \\beta + \\frac{(1+\\beta^2)}{(\\alpha-\\beta)} \\right\\} + \\cot^{-1} \\left\\{ \\gamma + \\frac{(1+\\gamma^2)}{(\\beta-\\gamma)} \\right\\} + \\cot^{-1} \\left\\{ \\alpha + \\frac{(1+\\alpha^2)}{(\\gamma-\\alpha)} \\right\\}$ is equal to :"
     options:
@@ -615,6 +639,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-062"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "The function $f : (-\\infty, \\infty) \\to (-\\infty, 1)$, defined by $f(x) = \\frac{2^x - 2^{-x}}{2^x + 2^{-x}}$ is:"
     options:
@@ -626,6 +651,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-063"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "The number of real solution(s) of the equation $x^2 + 3x + 2 = \\min\\{|x - 3|, |x + 2|\\}$ is:"
     options:
@@ -637,6 +663,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-064"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "Let $[x]$ denote the greatest integer function, and let m and n respectively be the numbers of the points, where the function $f(x) = [x] + |x - 2|$, $-2 < x < 3$, is not continuous and not differentiable. Then m + n is equal to:"
     options:
@@ -648,6 +675,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-065"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Let $(2, 3)$ be the largest open interval in which the function $f(x) = 2 \\log_e (x - 2) - x^2 + ax + 1$ is strictly increasing and (b, c) be the largest open interval, in which the function $g(x) = (x - 1)^3 (x + 2 - a)^2$ is strictly decreasing. Then $100(a + b - c)$ is equal to:"
     options:
@@ -659,6 +687,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-066"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "The area of the region enclosed by the curves $y = e^x$, $y = |e^x - 1|$ and y-axis is:"
     options:
@@ -670,6 +699,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-067"
+    topic: "jee/mathematics/calculus/differentiation"
     difficulty: "medium"
     stem: "Let $f : (0, \\infty) \\to \\mathbb{R}$ be a function which is differentiable at all points of its domain and satisfies the condition $x^2 f'(x) = 2x f(x) + 3$, with $f(1) = 4$. Then $2f(2)$ is equal to:"
     options:
@@ -681,6 +711,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-068"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $\\vec{a} = 3\\hat{i} - \\hat{j} + 2\\hat{k}$, $\\vec{b} = \\vec{a} \\times (\\hat{i} - 2\\hat{k})$ and $\\vec{c} = \\vec{b} \\times \\hat{k}$. Then the projection of $\\vec{c} - 2\\hat{j}$ on $\\vec{a}$ is:"
     options:
@@ -692,6 +723,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-069"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let the position vectors of three vertices of a triangle be $4\\vec{p} + \\vec{q} - 3\\vec{r}$, $-5\\vec{p} + \\vec{q} + 2\\vec{r}$ and $2\\vec{p} - \\vec{q} + 2\\vec{r}$. If the position vectors of the orthocenter and the circumcenter of the triangle are $\\frac{\\vec{p} + \\vec{q} + \\vec{r}}{4}$ and $\\alpha\\vec{p} + \\beta\\vec{q} + \\gamma\\vec{r}$ respectively, then $\\alpha + 2\\beta + 5\\gamma$ is equal to:"
     options:
@@ -703,6 +735,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-070"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "Let $A = [a_{ij}]$ be a square matrix of order 2 with entries either 0 or 1. Let $E$ be the event that $A$ is an invertible matrix. Then the probability $P(E)$ is :"
     options:
@@ -714,30 +747,35 @@ questions:
     explanation: "Answer: (C). From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-071"
+    topic: "jee/mathematics/coordinate-geometry/hyperbola"
     difficulty: "medium"
     stem: "Let $H_1 : \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ and $H_2 : -\\frac{x^2}{A^2} + \\frac{y^2}{B^2} = 1$ be two hyperbolas having length of latus rectums $15\\sqrt{2}$ and $12\\sqrt{5}$ respectively. Let their ecentricities be $e_1 = \\sqrt{\\frac{5}{2}}$ and $e_2$ respectively. If the product of the lengths of their transverse axes is $100\\sqrt{10}$, then $25e_2^2$ is equal to \\_\\_\\_\\_."
     answer: "55"
     explanation: "Answer: 55. From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-072"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "Number of functions $f : \\{1, 2, \\ldots, 100\\} \\rightarrow \\{0, 1\\}$, that assign 1 to exactly one of the positive integers less than or equal to 98 , is equal to \\_\\_\\_\\_."
     answer: "392"
     explanation: "Answer: 392. From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-073"
+    topic: "jee/mathematics/calculus/indefinite-integrals"
     difficulty: "medium"
     stem: "If $\\int \\frac{2x^2+5x+9}{\\sqrt{x^2+x+1}}\\,dx = x\\sqrt{x^2+x+1} + \\alpha\\sqrt{x^2+x+1} + \\beta \\log_e \\left|x + \\frac{1}{2} + \\sqrt{x^2+x+1}\\right| + C$, where $C$ is the constant of integration, then $\\alpha + 2\\beta$ is equal to \\_\\_\\_\\_."
     answer: "16"
     explanation: "Answer: 16. From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-074"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "Let $y = y(x)$ be the solution of the differential equation $2\\cos x \\frac{dy}{dx} = \\sin 2x - 4y\\sin x, x \\in \\left(0, \\frac{\\pi}{2}\\right)$. If $y\\left(\\frac{\\pi}{3}\\right) = 0$, then $y'\\left(\\frac{\\pi}{4}\\right) + y\\left(\\frac{\\pi}{4}\\right)$ is equal to \\_\\_\\_\\_."
     answer: "1"
     explanation: "Answer: 1. From JEE Main 2025 (24 Jan, Shift 2)."
 
   - slug: "jee-main-2025-01-24-s2-075"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let P be the image of the point Q(7, -2, 5) in the line L : $\\frac{x-1}{2} = \\frac{y+1}{3} = \\frac{z}{4}$ and R(5, p, q) be a point on L. Then the square of the area of $\\triangle$ PQR is \\_\\_\\_\\_."
     answer: "957"

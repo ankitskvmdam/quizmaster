@@ -309,6 +309,8 @@ def main(src: str, dst: str, exclude_file: str | None = None, oos_subjects: froz
     # Newest first inside each chapter; ties keep a stable order by id.
     for q in sorted(qs, key=lambda q: (-(q["year"] or 0), str(q["examDate"] or ""), q["question_id"])):
         if q["question_id"] in EXCLUDED_IDS:
+            # The chapter stays even if every one of its questions is now a paper's: paper questions are tagged to it.
+            tree[q["subject"]][q["chpaterGroup"]][q["chapter_key"]]  # noqa: B018 (creates the chapter)
             skipped["in a previous-year paper"] += 1
             continue
         try:
@@ -350,7 +352,8 @@ def main(src: str, dst: str, exclude_file: str | None = None, oos_subjects: froz
                 write_yaml(d / "topic.yaml", {"slug": chapter, "name": title(chapter),
                                               "description": f"Previous-year JEE Main questions on {title(chapter)}.",
                                               "position": ci})
-                write_yaml(d / "questions.yaml", items)
+                if items:  # a chapter whose questions all live in papers has no file of its own
+                    write_yaml(d / "questions.yaml", items)
                 counts[f"{subject}/{group}/{chapter}"] = len(items)
 
     total = sum(counts.values())

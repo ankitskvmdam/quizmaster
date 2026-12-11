@@ -98,7 +98,7 @@ def main():
     a = ap.parse_args()
 
     course = Path(a.course)
-    allowed = {str(p.parent.relative_to(course)).replace("\\", "/") for p in course.glob("*/*/*/questions.yaml")}
+    allowed = {str(p.parent.relative_to(course)).replace("\\", "/") for p in course.glob("*/*/*/topic.yaml")}
     raw = json.load(open(a.dataset, encoding="utf-8"))
     docs = []
     for q in raw:

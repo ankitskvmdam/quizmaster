@@ -2,9 +2,10 @@ slug: "2023-04-11-s2"
 title: "JEE Main 2023 (11 Apr, Shift 2)"
 date: "2023-04-11"
 label: "11 Apr, Shift 2"
-source: "AcadXL PDF of the JEE Main 2023 paper, 11 Apr Shift 2, with its answer key. Left out: Q40 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2023 paper, 11 Apr Shift 2, with its answer key. Left out: Q36 (its formula did not convert cleanly), Q40 (its picture options could not be separated), Q70 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2023-04-11-s2-001"
+    topic: "jee/physics/mechanics/vector-algebra"
     difficulty: "medium"
     stem: "When vector $\\vec{A} = 2\\hat{i} + 3\\hat{j} + 2\\hat{k}$ is subtracted from vector $\\vec{B}$, it gives a vector equal to $2\\hat{j}$. Then the magnitude of vector $\\vec{B}$ will be:"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-002"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "If force ($F$), velocity ($V$) and time ($T$) are considered as fundamental physical quantity, then dimensional formula of density will be:"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-003"
+    topic: "jee/physics/mechanics/motion-in-a-plane"
     difficulty: "medium"
     stem: "A projectile is projected at $30^\\circ$ from horizontal with initial velocity $40ms^{-1}$. The velocity of the projectile at $t = 2s$ from the start will be:"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-004"
+    topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
     stem: "A body of mass 500g moves along x-axis such that its velocity varies with displacement x according to the relation $v = 10\\sqrt{x}ms^{-1}$ the force acting on the body is:"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-005"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "A space ship of mass $2 \\times 10^4kg$ is launched into a circular orbit close to the earth surface. The additional velocity to be imparted to the space ship in the orbit to overcome the gravitational pull will be (if $g = 10ms^{-2}$ and radius of earth = 6400km ):"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-006"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "Eight equal drops of water are falling through air with a steady speed of $10cms^{-1}$. If the drops coalesce, the new velocity is:"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-007"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "The thermodynamic process, in which internal energy of the system remains constant is"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-008"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "The root mean square speed of molecules of nitrogen gas at 27°C is approximately: (Given mass of a nitrogen molecule = 4.6 × 10⁻²⁶ kg and take Boltzmann constant $k_B$ = 1.4 × 10⁻²³ J K⁻¹)"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-009"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "A car P travelling at 20 ms⁻¹ sounds its horn at a frequency of 400 Hz. Another car Q is travelling behind the first car in the same direction with a velocity 40 ms⁻¹. The frequency heard by the passenger of the car Q is approximately: (Take, velocity of sound = 360 ms⁻¹)"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-010"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "If V is the gravitational potential due to sphere of uniform density on its surface, then its value at the centre of sphere will be:"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-011"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "A capacitor of capacitance $C$ is charged to a potential $V$. The flux of the electric field through a closed surface enclosing the positive plate of the capacitor is:"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-012"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "The current flowing through $R_2$ is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-11-s2/p4_q2_1.png)"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-013"
+    topic: "jee/physics/electricity/electromagnetic-induction"
     difficulty: "medium"
     stem: "Given below are two statements: one is labelled as Assertion $A$ and the other is labelled as Reason $R$\nAssertion $A$: A bar magnet dropped through a metallic cylindrical pipe takes more time to come down compared to a non-magnetic bar with same geometry and mass.\nReason $R$: For the magnetic bar, Eddy currents are produced in the metallic pipe which oppose the motion of the magnetic bar.\nIn the light of the above statements, choose the correct answer from the options given below"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-014"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "An electron is allowed to move with constant velocity along the axis of current carrying straight solenoid.\n(A) The electron will experience magnetic force along the axis of the solenoid.\n(B) The electron will not experience magnetic force.\n(C) The electron will continue to move along the axis of the solenoid.\n(D) The electron will be accelerated along the axis of the solenoid.\n(E) The electron will follow parabolic path-inside the solenoid.\nChoose the correct answer from the option given below:"
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-015"
+    topic: "jee/physics/electricity/electromagnetic-waves"
     difficulty: "medium"
     stem: "A plane electromagnetic wave of frequency $20MHz$ propagates in free space along $x$-direction. At a particular space and time $\\vec{E} = 6.6\\hat{j}\\,V\\,m^{-1}$. What is $\\vec{B}$ at this point?"
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-016"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "When one light ray is reflected from a plane mirror with $30^\\circ$ angle of reflection, the angle of deviation of the ray after reflection is:"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-017"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "The ratio of the de-Broglie wavelengths of proton and electron having same kinetic energy: (Assume $m_p = m_e \\times 1849$)"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-018"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "The energy of $He^+$ ion in its first state is, (The ground state energy for the Hydrogen atom $-13.6eV$):"
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-019"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "The logic operations performed by the given digital circuit is equivalent to:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-11-s2/p7_q1_1.png)"
     options:
@@ -214,6 +233,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-020"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "In satellite communication, the uplink frequency band used is:"
     options:
@@ -225,66 +245,77 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-021"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "A block of mass $5kg$ starting from rest pulled up on a smooth incline plane making an angle of $30^\\circ$ with horizontal with an effective acceleration of $1ms^{-2}$. The power delivered by the pulling force at $t = 10s$ from the start is \\_\\_\\_\\_ W. [Use $g = 10ms^{-2}$] (Calculate the nearest integer value)"
     answer: "300"
     explanation: "Answer: 300. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-022"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "A nucleus disintegrates into two nuclear parts, in such a way that ratio of their nuclear sizes is $1 : 2^{1/3}$. Their respective speed have a ratio of $n : 1$. The value of $n$ is \\_\\_\\_\\_"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-023"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A circular plate is rotating in horizontal plane, about an axis passing through its centre and perpendicular to the plate, with an angular velocity $\\omega$. A person sits at the centre having two dumbbells in his hands. When he stretched out his hands, the moment of inertia of the system becomes triple. If $E$ be the initial Kinetic energy of the system, then final Kinetic energy will be $\\frac{E}{x}$. The value of $x$ is"
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-024"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "The surface tension of soap solution is $3.5 \\times 10^{-2} Nm^{-1}$. The amount of work done required to increase the radius of soap bubble from $10cm$ to $20cm$ is \\_\\_\\_\\_ $\\times 10^{-4}$ J. (take $\\pi = \\frac{22}{7}$)"
     answer: "264"
     explanation: "Answer: 264. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-025"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "A wire of density $8 \\times 10^{3} kgm^{-3}$ is stretched between two clamps $0.5m$ apart. The extension developed in the wire is $3.2 \\times 10^{-4} m$. If $Y = 8 \\times 10^{10} Nm^{-2}$, the fundamental frequency of vibration in the wire will be \\_\\_\\_\\_ Hz."
     answer: "80"
     explanation: "Answer: 80. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-026"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "In the given circuit. $C_1 = 2\\mu F, C_2 = 0.2\\mu F, C_3 = 2\\mu F, C_4 = 4\\mu F, C_5 = 2\\mu F, C_6 = 2\\mu F$. The charge stored on capacitor $C_4$ is \\_\\_\\_\\_ $\\mu C$.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-11-s2/p8_q4_1.png)"
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-027"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "Two identical cells each of emf 1.5V are connected in series across a $10\\Omega$ resistance. An ideal voltmeter connected across $10\\Omega$ resistance reads 1.5V. The internal resistance of each cell is \\_\\_\\_\\_ $\\Omega.$"
     answer: "5"
     explanation: "Answer: 5. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-028"
+    topic: "jee/physics/electricity/alternating-current"
     difficulty: "medium"
     stem: "A coil has an inductance of 2H and resistance of $4\\Omega.$ A 10V is applied across the coil. The energy stored in the magnetic field after the current has built up to its equilibrium value will be \\_\\_\\_\\_ $\\times 10^{-2}J$"
     answer: "625"
     explanation: "Answer: 625. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-029"
+    topic: "jee/physics/electricity/electromagnetic-induction"
     difficulty: "medium"
     stem: "A metallic cube of side 15cm moving along y-axis at a uniform velocity of $2ms^{-1}.$ In a region of uniform magnetic field of magnitude 0.5T directed along z- axis. In equilibrium the potential difference between the faces of higher and lower potential developed because of the motion through the field will be mV.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-11-s2/p9_q3_1.png)"
     answer: "150"
     explanation: "Answer: 150. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-030"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "As shown in the figure, a plane mirror is fixed at a height of 50cm from the bottom of tank containing water $\\left(\\mu = \\frac{4}{3}\\right)$. The height of water in the tank is 8cm. A small bulb is placed at the bottom of the water tank. The distance of image of the bulb formed by mirror from the bottom of the tank is \\_\\_\\_\\_ cm.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-11-s2/p10_q1_1.png)"
     answer: "98"
     explanation: "Answer: 98. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-031"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "A solution is prepared by adding 2g of \"X\" to 1 mole of water. Mass percent of \"X\" in solution is"
     options:
@@ -296,6 +327,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-032"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "Which one of the following pairs is an example of polar molecular solids?"
     options:
@@ -307,6 +339,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-033"
+    topic: "jee/chemistry/inorganic-chemistry/hydrogen"
     difficulty: "medium"
     stem: "Which hydride among the following is less stable?"
     options:
@@ -318,6 +351,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-034"
+    topic: "jee/chemistry/inorganic-chemistry/s-block-elements"
     difficulty: "medium"
     stem: "Alkali metal from the following with least melting point is"
     options:
@@ -329,6 +363,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-035"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "Compound from the following that will not produce precipitate on reaction with $AgNO_3$ is"
     options:
@@ -339,18 +374,8 @@ questions:
     answer: "D"
     explanation: "Answer: (D). From JEE Main 2023 (11 Apr, Shift 2)."
 
-  - slug: "jee-main-2023-04-11-s2-036"
-    difficulty: "medium"
-    stem: "The major product formed in the following reaction is\n$ \\mathrm{C_6H_5-CH(OH)-CH(CH_3)-CH_2CHO} \\xrightarrow[\\Delta]{Zn(Hg)/HCl} \\text{Major product} $\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-11-s2/p12_q1_1.png)"
-    options:
-      A: "$ \\mathrm{C_6H_5-CH(OH)-CH(CH_3)-C_2H_5} $"
-      B: "$ \\mathrm{C_6H_5-CH=C(CH_3)-C_2H_5} $"
-      C: "$ \\mathrm{C_6H_5-CH=CH-C_2H_5} $"
-      D: "$ \\mathrm{\\chemfig{*4(-=-(-CH_3)-)} } $"
-    answer: "B"
-    explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
-
   - slug: "jee-main-2023-04-11-s2-037"
+    topic: "jee/chemistry/organic-chemistry/hydrocarbons"
     difficulty: "medium"
     stem: "Given below are two statements, one is labelled as Assertion A and the other is labelled as Reason R. Assertion A: $\\begin{array}{c} \\text{ } \\\\ \\text{ } \\\\ \\text{ } \\\\ \\end{array} \\begin{array}{c} \\text{ } \\\\ \\text{ } \\\\ \\text{ } \\\\ \\end{array}$ can be subjected to Wolff-Kishner reduction to give $\\begin{array}{c} \\text{ } \\\\ \\text{ } \\\\ \\text{ } \\\\ \\end{array} \\begin{array}{c} \\text{ } \\\\ \\text{ } \\\\ \\text{ } \\\\ \\end{array}$ Reason R: Wolff-Kishner reduction is used to convert $\\begin{array}{c} \\text{ } \\\\ \\text{ } \\\\ \\text{ } \\\\ \\end{array} \\begin{array}{c} \\text{ } \\\\ \\text{ } \\\\ \\text{ } \\\\ \\end{array}$ into $\\begin{array}{c} \\text{ } \\\\ \\text{ } \\\\ \\text{ } \\\\ \\end{array} \\begin{array}{c} \\text{ } \\\\ \\text{ } \\\\ \\text{ } \\\\ \\end{array}$ In the light of the above statements, choose the correct answer from the options given below:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-11-s2/p13_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-11-s2/p13_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-11-s2/p13_q1_3.png)"
     options:
@@ -362,6 +387,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-038"
+    topic: "jee/chemistry/inorganic-chemistry/environmental-chemistry"
     difficulty: "medium"
     stem: "Which of the following compounds is an example of Freon?"
     options:
@@ -373,6 +399,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-039"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "What weight of glucose must be dissolved in 100g of water to lower the vapour pressure by 0.20mmHg? (Assume dilute solution is being formed) Given: Vapour pressure of pure water is 54.2mmHg at room temperature. Molar mass of glucose is $180gmol^{-1}$"
     options:
@@ -384,6 +411,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-041"
+    topic: "jee/chemistry/inorganic-chemistry/isolation-of-elements"
     difficulty: "medium"
     stem: "Given below are two statements: Statement I: In the metallurgy process,sulphide ore is converted to oxide before reduction. Statement II: Oxide ores in general are easier to reduce."
     options:
@@ -395,6 +423,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-042"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "One mole of $P_4$ reacts with 8 moles of $SOCl_2$ to give 4 moles of A, x mole of $SO_2$ and 2 moles of B."
     options:
@@ -406,6 +435,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-043"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "Given below are two statements, one is labelled as Assertion A and the other is labelled as Reason R. Assertion A: A solution of the product obtained by heating a mole of glycine with a mole of chlorine in presence of red phosphorous generates chiral carbon atom. Reason R: A molecule with 2 chiral carbons is always optically active."
     options:
@@ -417,6 +447,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-044"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "The magnetic moment is measured in Bohr Magneton (BM). Spin only magnetic moment of $Fe$ in $[Fe(H_2O)_6]^{3+}$ and $[Fe(CN)_6]^{3-}$ complexes respectively is:"
     options:
@@ -428,6 +459,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-045"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "Given below are two statements, one is labelled as assertion $A$ and the other is labelled as Reason $R$. assertion $A$: $[CoCl(NH_3)_5]^{2+}$ absorbs at lower wavelength of light with respect to $[Co(NH_3)_5(H_2O)]^{3+}$. Reason $R$: It is because the wavelength of light absorbed depends on the oxidation state of the metal ion. In the light of the above statements, choose the correct answer from the options given below:"
     options:
@@ -439,6 +471,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-046"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "List - I (Complex)\nA. $Mg(NH_4)PO_4$\nB. $K_3[Co(NO_2)_6]$\nC. $MnO(OH)_2$\nD. $Fe_4[Fe(CN)_6]_3$\nList - II (Colour)\nI. brown\nII. white\nIII. yellow\nIV. blue"
     options:
@@ -450,6 +483,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-047"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "If $N^{2+}$ is replaced by $Pt^{2+}$ in the complex $[NiCl_2Br_2]^{2-}$, which of the following properties are expected to get changed?"
     options:
@@ -461,6 +495,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-048"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "H3C-CH2-CH-CH3\n          | OH\n(i) NaI, H3PO4\n(ii) Mg, Dry ether\n(iii) D2O\nProduct [X] formed in the above reaction is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-11-s2/p18_q1_1.png)"
     options:
@@ -472,6 +507,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-049"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "Compoun is $\\begin{array}{c} \\text{ } \\\\ \\text{ } \\\\ \\text{ } \\end{array} \\xrightarrow[\\mathrm{NaNO_2 / HCl}]{} A \\xrightarrow[\\mathrm{NH_4SH}]{} B(\\text{Major})$\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-11-s2/p19_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-11-s2/p19_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-11-s2/p19_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-11-s2/p19_q1_4.png)"
     options:
@@ -483,6 +519,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-050"
+    topic: "jee/chemistry/organic-chemistry/polymers"
     difficulty: "medium"
     stem: "Given below are two statements: Statement I: Ethane at 333 to 343K and 6 — 7 atm pressure in the presence of $\\mathrm{AlEt_3}$ and $\\mathrm{TiCl_4}$ undergoes addition polymerization to give LDP. Statement II: Caprolactam at 533 — 543K in $\\mathrm{H_2O}$ through step growth polymerizes to give Nylon6."
     options:
@@ -494,66 +531,77 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-051"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "The volume of hydrogen liberated at STP by treating $2.4\\,g$ of magnesium with excess of hydrochloric acid is ......$\\times 10^{-2}\\,L$. Given Molar volume of gas is $22.4\\,L$ at STP. Molar mass of magnesium is $24\\,g\\,mol^{-1}$"
     answer: "224"
     explanation: "Answer: 224. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-052"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "The number of correct statements from the following is ........... A. For $1s$ orbital, the probability density is maximum at the nucleus B. For $2s$ orbital, the probability density first increases to maximum and then decreases sharply to zero. C. Boundary surface diagrams of the orbitals encloses a region of $100\\,\\%$ probability of finding the electron. D. $p$ and $d$-orbitals have $1$ and $2$ angular nodes respectively E. probability density of $p$-orbital is zero at the nucleus"
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-053"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "The maximum number of lone pairs of electron on the central atom from the following species is ...... $ClO_3^-$, $XeF_4$, $SF_4$ and $I_3^-$"
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-054"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "The total number of intensive properties from the following is........... Volume, Molar heat capacity, molarity, $E^o_{cell}$, Gibbs free energy change, Molar mass, Mole"
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-055"
+    topic: "jee/chemistry/physical-chemistry/chemical-equilibrium"
     difficulty: "medium"
     stem: "$4.5$ moles each of hydrogen and iodine is heated in a sealed ten litre vessel. At equilibrium, $3$ moles of $HI$ were found. The equilibrium constant for $H_2\\,(g) + I_2\\,(g) \\rightleftharpoons 2HI_{(g)}$ is ........"
     answer: "1"
     explanation: "Answer: 1. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-056"
+    topic: "jee/chemistry/inorganic-chemistry/s-block-elements"
     difficulty: "medium"
     stem: "$Mg(NO_3)_2.XH_2O$ and $Ba(NO_3)_2.YH_2O$, represent formula of the crystalline forms of nitrate salts. Sum of $X$ and $Y$ is......."
     answer: "6"
     explanation: "Answer: 6. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-057"
+    topic: "jee/chemistry/organic-chemistry/hydrocarbons"
     difficulty: "medium"
     stem: "The number of possible isomeric products formed when 3-chloro-1-butene reacts with $HCl$ through carbocation formation is........."
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-058"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "The number of correct statements from the following is...........\nA. $E_{cell}$ is an intensive parameter\nB. A negative $E^o$ means that the redox couple is a stronger reducing agent than the $H^+/H_2$ couple.\nC. The amount of electricity required for oxidation or reduction depends on the stoichiometry of the electrode reaction.\nD. The amount of chemical reaction which occurs at any electrode during electrolysis by a current is proportional to the quantity of electricity passed through the electrolyte."
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-059"
+    topic: "jee/chemistry/physical-chemistry/surface-chemistry"
     difficulty: "medium"
     stem: "The number of correct statements about modern adsorption theory of heterogeneous catalysis from the following is ......\nA. The catalyst is diffused over the surface of reactants.\nB. Reactants are adsorbed on the surface of the catalyst.\nC. Occurrence of chemical reaction on the catalyst's surface through formation of an intermediate.\nD. It is a combination of intermediate compound formation theory and the old adsorption theory.\nE. It explains the action of the catalyst as well as those of catalytic promoters and poisons."
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-060"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "Number of compounds from the following which will not produce orange red precipitate with Benedict solution is........\nGlucose, maltose, sucrose, ribose, 2-deoxyribose, amylose, lactose"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-061"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "For $a \\in \\mathbb{C}$, let $A = z \\in \\mathbb{C} : Re(a+\\bar{z}) > Im(\\bar{a}+z)$ and $B = z \\in \\mathbb{C} : Re(a+\\bar{z}) < Im(\\bar{a}+z)$. Then among the two statements:\n$(S1)$ : If $Re(a), Im(a) > 0$, then the set $A$ contains all the real numbers\n$(S2)$ : If $Re(a), Im(a) < 0$, then the set $B$ contains all the real numbers,"
     options:
@@ -565,6 +613,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-062"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "If the letters of the word MATHS are permuted and all possible words so formed are arranged as in a dictionary with serial numbers, then the serial number of the word THAMS is"
     options:
@@ -576,6 +625,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-063"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "Let $a, b, c$ and $d$ be positive real numbers such that $a+b+c+d = 11$. If the maximum value of $a^5b^3c^2d$ is $3750\\beta$, then the value of $\\beta$ is"
     options:
@@ -587,6 +637,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-064"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "The sum of the coefficients of three consecutive terms in the binomial expansion of $(1 + x)^{n+2}$, which are in the ratio $1 : 3 : 5$, is equal to"
     options:
@@ -598,6 +649,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-065"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "If the $1011^{th}$ term from the end in the binomial expansion of $\\left(\\frac{4x}{5} - \\frac{5}{2x}\\right)^{2022}$ is 1024 times $1011^{th}$ term from the beginning, then $32|x|$ is equal to"
     options:
@@ -609,6 +661,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-066"
+    topic: "jee/mathematics/coordinate-geometry/ellipse"
     difficulty: "medium"
     stem: "If the radius of the largest circle with centre $(2, 0)$ inscribed in the ellipse $x^2 + 4y^2 = 36$ is $r$, then $12r^2$ is equal to"
     options:
@@ -631,6 +684,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-068"
+    topic: "jee/mathematics/algebra/statistics"
     difficulty: "medium"
     stem: "Let the mean of 6 observations 1,2,4,5,x and y be 5 and their variance be 10. Then their mean deviation about the mean is equal to"
     options:
@@ -652,18 +706,8 @@ questions:
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
 
-  - slug: "jee-main-2023-04-11-s2-070"
-    difficulty: "medium"
-    stem: "Let A = {1,3,4,6,9} and B = {2,4,5,8,10}. Let R be a relation defined on A × B such that R = ${(a_1,b_1),(a_2,b_2): a_1$ ≤ $b_2$ and $b_1$ ≤ $a_2}.$ Then the number of elements in the set R is"
-    options:
-      A: "160"
-      B: "52"
-      C: "26"
-      D: "180"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2023 (11 Apr, Shift 2)."
-
   - slug: "jee-main-2023-04-11-s2-071"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "If $\\begin{vmatrix} x+1 & x & x \\\\ x & x+\\lambda & x \\\\ x & x & x+\\lambda^2 \\end{vmatrix} = \\frac{9}{8}(103x + 81)$, then $\\lambda, \\frac{\\lambda}{3}$ are the roots of the equation"
     options:
@@ -675,6 +719,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-072"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "If the system of linear equations\n$7x + 11y + \\alpha z = 13$\n$5x + 4y + 7z = \\beta$\n$175x + 194y + 57z = 361$\nhas infinitely many solutions, then $\\alpha + \\beta + 2$ is equal to"
     options:
@@ -686,6 +731,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-073"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "The domain of the function $f(x) = \\frac{1}{\\sqrt{[x]^2 - 3[x] - 10}}$ is (where $[x]$ denotes the greatest integer less than or equal to $x$)"
     options:
@@ -697,6 +743,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-074"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "Let $f$ and $g$ be two functions defined by $f(x) = \\begin{cases} x + 1, & x < 0 \\\\ |x - 1|, & x \\geq 0 \\end{cases}$ and $g(x) = \\begin{cases} x + 1, & x < 0 \\\\ 1, & x \\geq 0 \\end{cases}$. Then $(g \\circ f)(x)$ is"
     options:
@@ -708,6 +755,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-075"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "If $f : \\mathbb{R} \\to \\mathbb{R}$ be a continuous function satisfying $\\int_0^{\\pi/2} f(\\sin 2x) \\sin x \\, dx + \\alpha \\int_0^{\\pi/4} f(\\cos 2x) \\cos x \\, dx = 0$, then the value of $\\alpha$ is"
     options:
@@ -719,6 +767,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-076"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "Let the function $f : [0, 2] \\to \\mathbb{R}$ be defined as $f(x) = \\begin{cases} e^{\\min\\{x^2, x - [x]\\}}, & x \\in [0,1) \\\\ e^{x - \\log_e x}, & x \\in [1,2] \\end{cases}$, where $[t]$ denotes the greatest integer less than or equal to $t$. Then the value of the integral $\\int_0^2 x f(x) \\, dx$ is"
     options:
@@ -730,6 +779,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-077"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "Let $y = y(x)$ be the solution of the differential equation $\\frac{dy}{dx} + \\frac{5}{x(x^5+1)}y = \\frac{(x^5+1)^2}{x^7}, x > 0$. If $y(1) = 2$, then $y(2)$ is equal to"
     options:
@@ -741,6 +791,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-078"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If four distinct points with position vectors $\\vec{a}, \\vec{b}, \\vec{c}$ and $\\vec{d}$ are coplanar, then $[\\vec{a}\\vec{b}\\vec{c}]$ is equal to"
     options:
@@ -752,6 +803,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-079"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let the line passing through the points $P(2, -1, 2)$ and $Q(5, 3, 4)$ meet the plane $x - y + z = 4$ at the point $R$. Then the distance of the point $R$ from the plane $x + 2y + 3z + 2 = 0$ measured parallel to the line $\\frac{x-7}{2} = \\frac{y+3}{2} = \\frac{z-2}{1}$ is"
     options:
@@ -763,6 +815,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-080"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $P$ be the plane passing through the points $(5,3,0)$, $(13,3,-2)$ and $(1,6,2)$. For $\\alpha \\in \\mathbb{N}$, if the distance of the points $A(3,4,\\alpha)$ and $B(2,\\alpha,a)$ from the plane $P$ are 2 and 3 respectively, then the positive value of $a$ is"
     options:
@@ -774,60 +827,70 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-081"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "The number of points, where the curve $f(x) = e^{8x} - e^{6x} - 3e^{4x} - e^{2x} + 1, x \\in \\mathbb{R}$ cuts $x$-axis, is equal to............"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-082"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "Let $S = \\left\\{ z \\in \\mathbb{C} - i, 2i : \\frac{z^2 + 8iz - 15}{z^2 - 3iz - 2} \\in \\mathbb{R} \\right\\}$. $\\alpha - \\frac{13}{11}i \\in S$, $\\alpha \\in \\mathbb{R} - 0$, then $242\\alpha^2$ is equal to"
     answer: "1680"
     explanation: "Answer: 1680. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-083"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "For $k \\in \\mathbb{N}$, if the sum of the series $1 + \\frac{4}{k} + \\frac{8}{k^2} + \\frac{13}{k^3} + \\frac{19}{k^4} + \\cdots$ is 10, then the value of $k$ is"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-084"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "If the line $l_1 : 3y - 2x = 3$ is the angular bisector of the lines $l_2 : x - y + 1 = 0$ and $l_3 : \\alpha x + \\beta y + 17 = 0$, then $\\alpha^2 + \\beta^2 - \\alpha - \\beta$ is equal to ............"
     answer: "348"
     explanation: "Answer: 348. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-085"
+    topic: "jee/mathematics/coordinate-geometry/parabola"
     difficulty: "medium"
     stem: "Let the tangent to the parabola $y^2 = 12x$ at the point $(3, \\alpha)$ be perpendicular to the line $2x + 2y = 3$. Then the square of distance of the point $(6, -4)$ from the normal to the hyperbola $\\alpha^2 x^2 - 9y^2 = 9\\alpha^2$ at its point $(\\alpha - 1, \\alpha + 2)$ is equal to ............"
     answer: "116"
     explanation: "Answer: 116. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-086"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "Let $A = \\{1, 2, 3, 4, 5\\}$ and $B = \\{1, 2, 3, 4, 5, 6\\}$. Then the number of functions $f : A \\to B$ satisfying $f(1) + f(2) = f(4) - 1$ is equal to ............"
     answer: "360"
     explanation: "Answer: 360. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-087"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "If $A$ is the area in the first quadrant enclosed by the curve $C : 2x^2 - y + 1 = 0$, the tangent to $C$ at the point $(1, 3)$ and the line $x + y = 1$, then the value of $60A$ is ............"
     answer: "16"
     explanation: "Answer: 16. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-088"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $\\vec{a} = \\hat{i} + 2\\hat{j} + 3\\hat{k}$ and $\\vec{b} = \\hat{i} + \\hat{j} - \\hat{k}$. If $\\vec{c}$ is a vector such that $\\vec{a} \\cdot \\vec{c} = 11$, $\\vec{b} \\cdot (\\vec{a} \\times \\vec{c}) = 27$ and $\\vec{b} \\cdot \\vec{c} = -\\sqrt{3}|\\vec{b}|$, then $|\\vec{a} \\times \\vec{c}|^2$ is equal to"
     answer: "285"
     explanation: "Answer: 285. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-089"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let the line $L : x = \\frac{1 - y}{-2} = \\frac{z - 3}{\\lambda}$, $\\lambda \\in \\mathbb{R}$ meet the plane $P : x + 2y + 3z = 4$ at the point $(\\alpha, \\beta, \\gamma)$. If the angle between the line $L$ and the plane $P$ is $\\cos^{-1}\\left(\\sqrt{\\frac{5}{14}}\\right)$, then $\\alpha + 2\\beta + 6\\gamma$ is equal to"
     answer: "11"
     explanation: "Answer: 11. From JEE Main 2023 (11 Apr, Shift 2)."
 
   - slug: "jee-main-2023-04-11-s2-090"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "Let the probability of getting head for a biased coin be $\\frac{1}{4}.$ It is tossed repeatedly until a head appears. Let $N$ be the number of tosses required. If the probability that the equation $64x^2 + 5Nx + 1 = 0$ has no real root is $\\frac{p}{q},$ where $p$ and $q$ are co-prime, then $q - p$ is equal to......"
     answer: "27"

@@ -5,6 +5,7 @@ label: "9 Apr, Shift 2"
 source: "AcadXL PDF of the JEE Main 2019 paper, 9 Apr Shift 2, with its answer key. Left out: Q21 (its formula did not convert cleanly), Q51 (its picture options could not be separated), Q55 (its formula did not convert cleanly), Q82 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2019-04-09-s2-001"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "The area of a square is $5.29cm^2$. The area of 7 such squares taking into account the significant figures is:"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-002"
+    topic: "jee/physics/mechanics/motion-in-a-straight-line"
     difficulty: "medium"
     stem: "The position vector of a particle changes with time according to the relation $\\vec{r}(t) = 15t^2\\hat{i} + (4 - 20t^2)\\hat{j}$. What is the magnitude of the acceleration at $t = 1$?"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-003"
+    topic: "jee/physics/mechanics/motion-in-a-straight-line"
     difficulty: "medium"
     stem: "The position of a particle as a function of time $t$, is given by $x(t) = at + bt^2 - ct^3$ where $a$, $b$ and $c$ are constants. When the particles zero acceleration, then its velocity will be:"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-004"
+    topic: "jee/physics/mechanics/center-of-mass"
     difficulty: "medium"
     stem: "A wedge of mass $M = 4m$ lies on a frictionless plane. A particle of mass $m$ approaches the wedge with speed $v$. There is no friction between the particle and the plane or between the particle and the wedge. The maximum height climbed by the particle on the wedge is given by:"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-005"
+    topic: "jee/physics/mechanics/center-of-mass"
     difficulty: "medium"
     stem: "A particle of mass $m$ is moving with speed $2v$ and collides with a mass $2m$ moving with speed $v$ in the same direction. After the collision, the first mass is stopped completely while the second one splits into two particles each of mass $m$, which move at an angle $45^\\circ$ with respect to the original direction. The speed of each of the moving particle will be"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-006"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "Moment of inertia of a body about a given axis is $1.5\\ kgm^2$. Initially the body is at rest. In order to produce a rotational kinetic energy of $1200J$, the angular acceleration of $20\\ rad/s^2$ must be applied about the axis for a duration of:"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-007"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A thin smooth rod of length $L$ and mass $M$ is rotating freely with angular speed $\\omega_0$ about an axis perpendicular to the rod and passing through center. Two beads of mass $m$ and negligible size are at the center of the rod initially. The beads of mass $m$ and negligible size are at the center of the rod initially. The beads are free to slide along the rod. The angular speed of the system, when the beads reach the opposite ends of the rod, will be:"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-008"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "A test particle is moving in a circular orbit in the gravitational field produced by a mass density $\\rho(r) = \\frac{K}{r^2}$. Identify the current relation between the radius $R$ of the particle's orbit and its period $T$:"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-009"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "A wooden block floating in a bucket of water has $\\frac{4}{5}$ of its volume submerged. When certain amount of an oil is poured into the bucket, it is found that the block is just under the oil surface with half of its volume under water and half in oil. The density of oil relative to that of water is:"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-010"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "Two materials having coefficients of thermal conductivity $3K$ and $K$ and thickness $d$ and $3d$ respectively, are joined to form a slab as shown in the figure. The temperatures of the outer surfaces are $\\theta_2$ and $\\theta_1$ respectively, ($\\theta_2 > \\theta_1$). The temperature at the interface is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s2/p4_q2_1.png)"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-011"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "A massless spring ($k = 800\\ N/m$), attached with a mass (500g) is completely immersed in $1\\ kg$ of water. The spring is stretched by $2\\ cm$ and released so that it starts vibrating. What would be the order of magnitude of the change in the temperature of water when the vibrations stop completely? (Assume that the water container and spring receive negligible heat and specific heat of mass = $400\\ J/kgK$, specific heat of water = $4184\\ J/kgK$)"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-012"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "The specific heats, $C_p$ and $C_v$ of a gas of diatomic molecules, A, are given (in units of $Jmol^{-1}K^{-1}$) by 29 and 22, respectively. Another gas of diatomic molecules, B, has the corresponding values 30 and 21. If they are treated as ideal gases, then:"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-013"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "A string 2.0m long and fixed at its ends is driven by a 240Hz vibrator. The string vibrates in its third harmonic mode. The speed of the wave and its fundamental frequency is"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-014"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "Two cars A and B are moving away from each other in opposite directions. Both the cars are moving with speed of $20ms^{-1}$ with respect to the ground. If an observer in car A detects a frequency $2000Hz$ of the sound coming from car B, what is the natural frequency of the sound source in car B? (speed of sound in air = $340ms^{-1}$)"
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-015"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "Four point charges $-q$, $+q$, $+q$ and $-q$ are placed on y-axis at $y=-2d$, $y=-d$, and $y=+2d$, respectively. The magnitude of the electric field $E$ at a point on the x-axis at $x=D$, with $D \\gg d$, will behave as:"
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-016"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "The parallel combination of two air filled parallel plate capacitors of capacitance $C$ and $nC$ is connected to a battery of voltage, $V$. When the capacitors are fully charged, the battery is removed and after that a dielectric material of dielectric constant $K$ is placed the two plates of the first capacitor. The new potential difference of the combined system is:"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-017"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "In a conductor, if the number of conduction electrons per unit volume is $8.5 \\times 10^{28}\\ m^{-3}$ and mean free time is $25\\ fs$ (femto second), it's approximate resistivity is: $(m_e = 9.1 \\times 10^{-31}\\ kg)$"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-018"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "The resistance of a galvanometer is 50ohm and the maximum current which can be passed through it is 0.002A. What resistance must be connected to it in order to convert it into an ammeter of range 0 - 0.5A?"
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-019"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "A metal wire of resistance 3Ω is elongated to make a uniform wire of double its previous length. This new wire is now bent and the ends joined to make a circle. If two points on this circle make an angle 60° at the center, the equivalent resistance between these two points will be:"
     options:
@@ -214,6 +233,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-020"
+    topic: "jee/physics/electricity/electromagnetic-induction"
     difficulty: "medium"
     stem: "Two coils 'P' and 'Q' are separated by some distance. When a current of 3A flows through coil 'P', a magnetic flux of $10^{-3}Wb$ passes through 'Q'. No current is passed through 'Q'. When no current passes through 'P' and a current of 2A passes through 'Q', the flux through 'P' is:"
     options:
@@ -225,6 +245,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-022"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "A moving coil galvanometer has a coil with 175 turns and area $1cm^2.$ It uses a torsion band of torsion constant $10^{-6}Nm/rad$ The coil is placed in a magnetic field B parallel to its plane. The coil deflects by $1^\\circ$ for a current of 1mA The value of B (in tesla) is approximately:"
     options:
@@ -236,6 +257,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-023"
+    topic: "jee/physics/electricity/electromagnetic-waves"
     difficulty: "medium"
     stem: "Sunlight of intensity $50Wm^{-2}$ is incident normally on the surface of a solar panel. Some part of incident energy (25) is reflected from the surface and the rest is absorbed. The force exerted on $1m^2$ surface area will be close to (c = 3 $\\times 10^{8}ms^{-1})$"
     options:
@@ -247,6 +269,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-024"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "Diameter of the objective lens of a telescope is 250cm. For light of wavelength 600nm coming from a distant object, the limit of resolution of the telescope is close to:"
     options:
@@ -258,6 +281,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-025"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "A thin convex lens $L$ (refractive index = 1.5) is placed on a plane mirror $M$. When a pin is placed at $A$, such that $OA = 18cm$, its real inverted image is formed at $A$ itself, as shown in figure. When liquid of refractive index $\\mu_l$ is put between the lens and the mirror, the pin has to be moved to $A$ such that $OA$ to get its inverted real image at $A$ itself. The value of $\\mu_l$ will be:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s2/p9_q2_1.png)"
     options:
@@ -269,6 +293,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-026"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "A convex lens of focal length 20cm produces images of the same magnification 2 when an object is kept at two distances $x_1$ and $x_2$ ($x_1 > x_2$) from the lens. The ratio of $x_1$ and $x_2$ is:"
     options:
@@ -280,6 +305,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-027"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "A particle 'P' is formed due to a completely inelastic collision of particles 'x' and 'y' having de-Broglie wavelengths $\\lambda_x'$ and $\\lambda_y'$ respectively. If x and y were moving in opposite directions, then the de-Broglie wavelength of 'P' is:"
     options:
@@ -291,6 +317,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-028"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "A H $e^+$ ion is in its first excited state. Its ionization energy is:"
     options:
@@ -302,6 +329,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-029"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "The logic gate equivalent to the given logic circuit is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s2/p10_q3_1.png)"
     options:
@@ -313,6 +341,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-030"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "The physical sizes of the transmitter and receiver antenna in a communication system are:"
     options:
@@ -324,6 +353,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-031"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "What would be the molality of 20% (mass/mass) aqueous solution of KI? (molar mass of KI = 166 g $mol^{-1})$"
     options:
@@ -335,6 +365,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-032"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "Which one of the following about an electron occupying the 1s orbital in a hydrogen atom is incorrect? (The Bohr radius is represented by $a_0$.)"
     options:
@@ -346,6 +377,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-033"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "Among the following species, the diamagnetic molecule is:"
     options:
@@ -357,6 +389,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-034"
+    topic: "jee/chemistry/physical-chemistry/gaseous-state"
     difficulty: "medium"
     stem: "At a given temperature $T$, gases $Ne$, $Ar$, $Xe$ and $Kr$ are found to deviate from ideal gas behaviour. Their equation of state is given as $p = \\frac{RT}{V - b}$ at $T$. Here, $b$ is the van der Waals constant. Which gas will exhibit steepest increase in the plot of $Z$ (compression factor) vs $p$?"
     options:
@@ -368,6 +401,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-035"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "During compression of a spring the work done is $10k.J$ and $2k.J$ escaped to the surroundings as heat. The change in internal energy, $\\Delta U (ink.J)$ is:"
     options:
@@ -379,6 +413,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-036"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "In an acid-base titration, $0.1M HCl$ solution was added to the $NaOH$ solution of unknown strength. Which of the following correctly shown the change of $pH$ of the titration mixture in this experiment?"
     options:
@@ -390,6 +425,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-037"
+    topic: "jee/chemistry/inorganic-chemistry/s-block-elements"
     difficulty: "medium"
     stem: "The structures of beryllium chloride in the solid state and vapour phase, respectively, are:"
     options:
@@ -401,6 +437,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-038"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "The amorphous form of silica is:"
     options:
@@ -412,6 +449,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-039"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "The correct statements among I to III regading group 13 element oxides are, (I) Boron trioxide is acidic. (II) Oxides of aluminium and gallium are amphoteric. (III) Oxides of indium and thallium are basic."
     options:
@@ -423,6 +461,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-040"
+    topic: "jee/chemistry/inorganic-chemistry/environmental-chemistry"
     difficulty: "medium"
     stem: "The layer of atmosphere between 10km to 50km above the sea level is called as:"
     options:
@@ -434,6 +473,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-041"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "Molal depression constant for a solvent is $4.0Kkgmol^{-1}$. The depression in the freezing point of the solvent for $0.03molkg^{-1}$ solution of $K_2SO_4$ is: (Assume complete dissociation of the electrolyte)"
     options:
@@ -445,6 +485,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-042"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "A solution of $Ni(NO_3)_2$ is electrolyzed between platinum electrode 0.1 Faraday electricity. How many mole of $Ni$ will be deposited at the cathode?"
     options:
@@ -456,6 +497,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-043"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "Consider the given plot of enthalpy of the following reaction between A and B. $A + B \\rightarrow C + D$.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s2/p14_q2_1.png)"
     options:
@@ -467,6 +509,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-044"
+    topic: "jee/chemistry/physical-chemistry/solid-state"
     difficulty: "medium"
     stem: "10mL of $1mM$ surfactant solution forms a monolayer covering $0.24cm^2$ on a polar substrate. If the polar head is approximated as a cube, what is its edge length?"
     options:
@@ -478,6 +521,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-045"
+    topic: "jee/chemistry/inorganic-chemistry/isolation-of-elements"
     difficulty: "medium"
     stem: "Assertion: For the extraction of iron, haematite ore is used. Reason: Haematite is a carbonate ore of iron."
     options:
@@ -489,6 +533,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-046"
+    topic: "jee/chemistry/inorganic-chemistry/isolation-of-elements"
     difficulty: "medium"
     stem: "The one that is not a carbonate are is:"
     options:
@@ -500,6 +545,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-047"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "$HF$ has highest boiling point among hydrogen halides, because it has:"
     options:
@@ -511,6 +557,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-048"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "The maximum number of possible oxidation states of actinoids are shown by:"
     options:
@@ -522,6 +569,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-049"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "The correct statements among I to III are: (I) Valence bond theory cannot explain the color exhibited by transition metal complexes. (II) Valence bond theory can predict quantitatively the magnetic properties of transition metal complexes. (III) Valence bond theory cannot distinguish ligands as weak and strong field ones."
     options:
@@ -533,6 +581,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-050"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "The maximum possible denticities of a ligand given below towards a common transition and inner-transition metal ion, respectively, are:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s2/p16_q2_1.png)"
     options:
@@ -544,6 +593,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-052"
+    topic: "jee/chemistry/organic-chemistry/hydrocarbons"
     difficulty: "medium"
     stem: "Increasing order of reactivity of the following compounds for SN1 substitution is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s2/p17_q2_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s2/p17_q2_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2019-04-09-s2/p17_q2_3.png)"
     options:
@@ -555,6 +605,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-053"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "p-Hydroxybenzophenone upon reaction with bromine in carbon tetrachloride gives:"
     options:
@@ -566,6 +617,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-054"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "In the following reaction\n$\\mathrm{carbonyl~compound} + \\mathrm{MeOH} \\rightleftharpoons_{\\mathrm{HCl}} \\mathrm{acetal}$"
     options:
@@ -577,6 +629,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-056"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "Hinsberg's reagent is:"
     options:
@@ -588,6 +641,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-057"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "The major products A and B for the following reactions are, respectively:"
     options:
@@ -599,6 +653,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-058"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "The peptide that gives positive ceric ammonium nitrate and carbylamine tests is:"
     options:
@@ -610,6 +665,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-059"
+    topic: "jee/chemistry/organic-chemistry/polymers"
     difficulty: "medium"
     stem: "Which of the following compounds is a constituent of the polymer $\\left[ \\mathrm{HN-C(=O)-NH-CH_2} \\right]_n$?"
     options:
@@ -621,6 +677,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-060"
+    topic: "jee/chemistry/organic-chemistry/chemistry-in-everyday-life"
     difficulty: "medium"
     stem: "Noradrenaline is a/an"
     options:
@@ -632,6 +689,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-061"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "If $m$ is chosen in the quadratic equation $(m^2 + 1) x^2 - 3x + (m^2 + 1)^2 = 0$ such that the sum of its roots is greatest, then the absolute difference of the cubes of its roots is:"
     options:
@@ -643,6 +701,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-062"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "Let $z \\in C$ be such that $|z| < 1$. If $\\omega = \\frac{5 + 3z}{5(1 - z)}$, then:"
     options:
@@ -654,6 +713,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-063"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "If the sum and product of the first three terms in an A.P. are 33 and 1155, respectively, then a value of its $11^{th}$ term is:"
     options:
@@ -665,6 +725,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-064"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "Some identical balls are arranged in rows to form an equilateral triangle. The first row consists of one ball, the second row consists of two balls and so on. If 99 more identical balls are added to the total number of balls used in forming the equilateral triangle, then all these balls can be arranged in a square, whose each side contains exactly 2 balls less than the number of balls each side of the triangle contains. Then the number of balls used to form the equilateral triangle is"
     options:
@@ -676,6 +737,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-065"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "The sum of the series $1 + 2 \\times 3 + 3 \\times 5 + 4 \\times 7 + \\ldots$ up to $11^{th}$ term is:"
     options:
@@ -687,6 +749,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-066"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "If some three consecutive coefficients in the binomial expansion of $(x + 1)^n$ in powers of $x$ are in the ratio $2 : 15 : 70$, then the average of these three coefficients is:"
     options:
@@ -698,6 +761,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-067"
+    topic: "jee/mathematics/trigonometry/trigonometric-ratio-and-identites"
     difficulty: "medium"
     stem: "The value of $\\sin10^\\circ \\sin30^\\circ \\sin50^\\circ \\sin70^\\circ$ is:"
     options:
@@ -709,6 +773,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-068"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "If the two lines $x + (a - 1)y = 1$ and $2x + a^2y = 1$, ($a \\in R - \\{0,1\\}$) are perpendicular, then the distance of their point of intersection from the origin is"
     options:
@@ -720,6 +785,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-069"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "The common tangent to the circles $x^2 + y^2 = 4$ and $x^2 + y^2 + 6x + 8y - 24 = 0$ also passes through the point:"
     options:
@@ -731,6 +797,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-070"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "A rectangle is inscribed in a circle with a diameter lying along the line $3y = x + 7$. If the two adjacent vertices of the rectangle are $(-8,5)$ and $(6,5)$, then the area of the rectangle (in sq. units) is:"
     options:
@@ -742,6 +809,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-071"
+    topic: "jee/mathematics/coordinate-geometry/parabola"
     difficulty: "medium"
     stem: "The area (in sq. units) of the smaller of the two circles that touch the parabola, $y^2 = 4x$ at the point $(1,2)$ and the $x$-axis is"
     options:
@@ -753,6 +821,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-072"
+    topic: "jee/mathematics/coordinate-geometry/ellipse"
     difficulty: "medium"
     stem: "If the tangent to the parabola $y^2 = x$ at a point $(\\alpha, \\beta), (\\beta > 0)$ is also a tangent to the ellipse, $x^2 + 2y^2 = 1$ then $\\alpha$ is equal to:"
     options:
@@ -764,6 +833,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-073"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "If $f(x) = [x] - \\left[\\frac{x}{4}\\right], x \\in R$, where $[x]$ denotes the greatest integer function, then:"
     options:
@@ -786,6 +856,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-075"
+    topic: "jee/mathematics/algebra/statistics"
     difficulty: "medium"
     stem: "The mean and the median of the following ten numbers in increasing order 10, 22, 26, 29, 34, x, 42, 67, 70, y are 42 and 35 respectively, then $\\frac{y}{x}$ is equal to:"
     options:
@@ -797,6 +868,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-076"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Two poles standing on a horizontal ground are of heights $5m$ and $10m$ respectively. The line joining their tops makes an angle of $15^\\circ$ with the ground. Then the distance (in $m$) between the poles, is"
     options:
@@ -808,6 +880,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-077"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "The total number of matrices $A = \\begin{pmatrix} 0 & 2y & 1 \\\\ 2x & y & -1 \\\\ 2x & -y & 1 \\end{pmatrix}$, $(x,y \\in R, x \\neq y)$ for which $A^T A = 3I_3$ is:"
     options:
@@ -819,6 +892,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-078"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "If the system of equations $2x + 3y - z = 0$, $x + ky - 2z = 0$ and $2x - y + z = 0$ has a non-trivial solution $(x, y, z)$, then $\\frac{x}{y} + \\frac{y}{z} + \\frac{z}{x} + k$ is equal to"
     options:
@@ -830,6 +904,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-079"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "The domain of the definition of the function $f(x) = \\frac{1}{4 - x^2} + log_{10}(x^3 - x)$ is:"
     options:
@@ -841,6 +916,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-080"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "If the function $f(x) = \\begin{cases} a |\\pi - x| + 1, & x \\leq 5 \\\\ b |x - \\pi| + 3, & x > 5 \\end{cases}$ is continuous at $x = 5$, then the value of $a - b$ is:"
     options:
@@ -852,6 +928,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-081"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "A water tank has the shape of an inverted right circular cone, whose semi-vertical angle is $\\tan^{-1}\\left(\\frac{1}{2}\\right)$. Water is poured into it at a constant rate of $5\\ \\mathrm{cubiccm/min}$. Then the rate (in $m/min$), at which the level of water is rising at the instant when the depth of water in the tank is $10\\ m$; is:"
     options:
@@ -863,6 +940,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-083"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "If $f : \\mathbb{R} \\to \\mathbb{R}$ is a differentiable function and $f(2) = 6$, then $\\lim_{x \\to 2} 2\\int_6^{f(x)} \\frac{2t\\,dt}{(x-2)}$ is:"
     options:
@@ -874,6 +952,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-084"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "The value of the integral $\\int_0^1 x\\cot^{-1}(1-x^2+x^4)\\,dx$ is"
     options:
@@ -885,6 +964,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-085"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "The area (in sq. units) of the region $A=\\{(x,y): \\frac{y^2}{2}\\le x\\le y+4\\}$ is:"
     options:
@@ -896,6 +976,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-086"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "If $\\cos x\\frac{dy}{dx}-y\\sin x=6x$, $\\left(0<x<\\frac{\\pi}{2}\\right)$ and $y\\left(\\frac{\\pi}{3}\\right)=0$, then $y\\left(\\frac{\\pi}{6}\\right)$ is equal to"
     options:
@@ -907,6 +988,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-087"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If a unit vector $\\vec{a}$ makes angles $\\frac{\\pi}{3}$ with $\\hat{i}$, $\\frac{\\pi}{4}$ with $\\hat{j}$ and $\\theta\\in(0,\\pi)$ with $\\hat{k}$, then a value of $\\theta$ is:"
     options:
@@ -918,6 +1000,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-088"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $P$ be the plane, which contains the line of intersection of the planes, $x + y + z - 6 = 0$ and $2x + 3y + z + 5 = 0$ and it is perpendicular to the $xy$-plane. Then the distance of the point $(0, 0, 256)$ from $P$ is equal to:"
     options:
@@ -929,6 +1012,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-089"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "The vertices $B$ and $C$ of a $\\triangle$ ABC lie on the line, $\\frac{x + 2}{3} = \\frac{y - 1}{0} = \\frac{z}{4}$ such that $BC = 5$ units. Then the area (in sq. units) of this triangle, given the point $A(1, -1, 2)$, is:"
     options:
@@ -940,6 +1024,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2019 (9 Apr, Shift 2)."
 
   - slug: "jee-main-2019-04-09-s2-090"
+    topic: "jee/mathematics/algebra/sets-and-relations"
     difficulty: "medium"
     stem: "Two newspapers $A$ and $B$ are published in a city. It is known that 25 of the city population reads $A$ and 20 reads $B$ while 8 reads both $A$ and $B$. Further, 30 of those who read $A$ but not $B$ look into advertisements and 40 of those who read $B$ but not $A$ also look into advertisements, while 50 of those who read both $A$ and $B$ look into advertisements. Then the percentage of the population who look into advertisements is:"
     options:

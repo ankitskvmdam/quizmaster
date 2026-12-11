@@ -5,6 +5,7 @@ label: "9 Apr, Online"
 source: "AcadXL PDF of the JEE Main 2014 paper, 9 Apr (online), with its answer key. Left out: Q11 (its formula did not convert cleanly), Q14 (its picture options could not be separated), Q58 (its picture options could not be separated), Q84 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2014-04-09-online-001"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "An experiment is performed to obtain the value of acceleration due to gravity g by using a simple pendulum of length L. In this experiment time for 100 oscillations is measured by using a watch of 1 second least count and the value is 90.0 seconds. The length L is measured by using a meter scale of least count 1 mm and the value is 20.0 cm. The error in the determination of g would be:"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-002"
+    topic: "jee/physics/mechanics/motion-in-a-plane"
     difficulty: "medium"
     stem: "The position of a projectile launched from the origin at t = 0 is given by $\\vec{r} = (40\\hat{i} + 50\\hat{j})$ m at t = 2 s. If the projectile was launched at an angle $\\theta$ from the horizontal, then $\\theta$ is (take g = 10 ms-2)."
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-003"
+    topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
     stem: "A block A of mass 4 kg is placed on another block B of mass 5 kg, and the block B rests on a smooth horizontal table. If the minimum force that can be applied on A so that both the blocks move together is 12 N, the maximum force that can be applied on B for the blocks to move together will be:"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-004"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "Water is flowing at a speed of 1.5 m $s^{-1}$ through a horizontal tube of cross-sectional area $10^{-2} m^2$ and you are trying to stop the flow by your palm. Assuming that the water stops immediately after hitting the palm, the minimum force that you must exert should be (density of water = $10^3$ kg $m^{-3})$"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-005"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A cylinder of mass Mc and sphere of mass Ms are placed at points A and B of two inclines, respectively. (See figure). If they roll on the incline without slipping such that their accelerations are the same, then the ratio $\\frac{\\sin\\theta_c}{\\sin\\theta_s}$ is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-09-online/p2_q3_1.png)"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-006"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "India's Mangalyan was sent to the Mars by launching it into a transfer orbit EOM around the sun. It leaves the earth at $E$ and meets Mars at $M$. If the semi-major axis of Earth's orbit is $a_e = 1.5 \\times 10^{11} \\mathrm{m}$, that of Mar's orbit $a_m = 2.28 \\times 10^{11} \\mathrm{m}$, taking Kepler's laws, give the estimate of time for Mangalyan to reach Mars from Earth.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-09-online/p3_q1_1.png)"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-007"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "In materials like aluminium and copper, the correct order of magnitude of various elastic moduli is:"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-008"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "A capillary tube is immersed vertically in water and the height of the water column is x. When this arrangement is taken into a mine of depth d, the height of the water column is y. If R is the radius of earth, the ratio $\\frac{x}{y}$ is :"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-009"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "Water of volume 2 L in a closed container is heated with a coil of 1 kW. While water is heated, the container loses energy at a rate of 160 J/s. In how much time will the temperature of water rise from 270C to 770C? (Specific heat of water is 4.2 kJ/kg and that of the container is negligible)."
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-010"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "The equation of state for a gas is given by PV = nRT + $\\alpha$ V, where n is the number of moles and $\\alpha$ is a positive constant. The initial temperature and pressure of one mole of the gas contained in a cylinder are T0 and P0 respectively. The work done by the gas when its temperature doubles isobarically will be :"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-012"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "A particle which is simultaneously subjected to two perpendicular simple harmonic motions represented by; $x = a_1 \\cos \\omega t$ and $y = a_2 \\cos 2\\omega t$ traces a curve given by :"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-013"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "The amplitude of a simple pendulum, oscillating in air with a small spherical bob, decreases from 10 cm to 8 cm in 40 seconds. Assuming that Stokes law is valid, and ratio of the coefficient of viscosity of air to that of carbon dioxide is 1.3, the time in which amplitude of this pendulum will reduce from 10 cm to 5 cm in carbondioxide will be close to (ln 5 = 1.601, ln 2 = 0.693)."
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-015"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "A transverse wave is represented by: $y = \\frac{10}{\\pi} \\sin\\left(\\frac{2\\pi}{T} t - \\frac{2\\pi}{\\lambda} x\\right)$. For what value of the wavelength the wave velocity is twice the maximum particle velocity?"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-016"
+    topic: "jee/physics/electricity/electromagnetic-waves"
     difficulty: "medium"
     stem: "The magnitude of the average electric field normally present in the atmosphere just above the surface of the Earth is about $150\\ N/C$, directed inward towards the center of the Earth. This gives the total net surface charge carried by the Earth to be: [Given: $\\varepsilon_0 = 8.85 \\times 10^{-12}\\ C^2/N\\cdot m^2, R_E = 6.37 \\times 10^6\\ m$]"
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-017"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "Three capacitances, each of $3\\ \\mu F$, are provided. These cannot be combined to provide the resultant capacitance of:"
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-018"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "A d.c. main supply of e.m.f. $220V$ is connected across a storage battery of e.m.f. $200V$ through a resistance of $1\\Omega$. The battery terminals are connected to external resistance $R$. The minimum value of $R$, so that a current passes through the battery to charge it is:"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-019"
+    topic: "jee/physics/electricity/magnetic-properties-of-matter"
     difficulty: "medium"
     stem: "The magnetic field of earth at the equator is approximately $4 \\times 10^{-5}$T. The radius of earth is $6.4 \\times 10^{6}$m. Then the dipole moment of the earth will be nearly of the order of :"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-020"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "The mid points of two small magnetic dipoles of length $d$ in end-on positions, are separated by a distance $x(x>>d)$. The magnitude of force between them is proportional to $x^{-n}$ where $n$ is :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-09-online/p8_q2_1.png)"
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-021"
+    topic: "jee/physics/electricity/alternating-current"
     difficulty: "medium"
     stem: "When the rms voltages $V_L$, $V_C$ and $V_R$ are measured respectively across the inductor $L$, the capacitor $C$ and the resistor $R$ in a series LCR circuit connected to an AC source, it is found that the ratio $V_L : V_C : V_R = 1 : 2 : 3$. If the rms voltage of the AC source is 100V, then $V_R$ is close to :"
     options:
@@ -214,6 +233,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-022"
+    topic: "jee/physics/electricity/electromagnetic-waves"
     difficulty: "medium"
     stem: "List - I (Wavelength Range)\n(a) 700 nm to 1 mm (Infrared waves)\n(b) 1 nm to 400 nm (Ultraviolet rays)\n(c) < $10^{-3}$ nm (Gamma rays)\n(d) 1 mm to 0.1 m (Microwaves)\nList - II (Method of Production)\n(i) Vibration of atoms and molecules\n(ii) Inner shell electrons in atoms moving from one energy level to a lower level\n(iii) Radioactive decay of the nucleus\n(iv) Magnetron valve"
     options:
@@ -225,6 +245,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-023"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "The focal lengths of objective lens and eye lens of a Galilean Telescope are respectively 30 cm and 3.0 cm. Telescope produces virtual, erect image of an object situated far away from it at least distance of distinct vision from the eye lens. In this condition the Magnifying Power of the Galilean Telescope should be :"
     options:
@@ -236,6 +257,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-024"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "A diver looking up through the water sees the outside world contained in a circular horizon. The refractive index of water is $\\frac{4}{3}$, and the diver's eyes are 15cm below the surface of the water. Then the radius of the circle is :"
     options:
@@ -247,6 +269,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-025"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "Using monochromatic light of wavelength $\\lambda,$ an experimentalist sets up the Young's double slit experiment in three ways as shown. If she observes that $y = \\beta$, the wavelength of light used is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-09-online/p10_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-09-online/p10_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-09-online/p10_q1_3.png)"
     options:
@@ -258,6 +281,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-026"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "For which of the following particles will it be most difficult to experimentally verify the de-Broglie relationship?"
     options:
@@ -269,6 +293,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-027"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "If the binding energy of the electron in a hydrogen atom is 13.6eV, the energy required to remove the electron from the first excited state of $Li^{++}$ is:"
     options:
@@ -280,6 +305,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-028"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "Identify the gate and match A, B, Y in the bracket to check.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-09-online/p11_q2_1.png)"
     options:
@@ -291,6 +317,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-029"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "An n-p-n transistor has three leads A, B and C. Connecting B and C by moist fingers, A to the positive lead of an ammeter, and C to the negative lead of the ammeter, one finds large deflection. Then, A, B and C refer respectively to:"
     options:
@@ -313,6 +340,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-031"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "The amount of oxygen in 3.6 moles of water is:"
     options:
@@ -324,6 +352,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-032"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "Dissolving 120 g of a compound of (mol. wt. 60) in 1000 g of water gave a solution of density 1.12 g/mL. The molarity of the solution is:"
     options:
@@ -335,6 +364,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-033"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "The energy of an electron in first Bohr's orbit of H atom is $-13.6\\mathrm{eV}$. The energy value of electron in the first excited state of $\\mathrm{Li}^{2+}$ is:"
     options:
@@ -346,6 +376,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-034"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "In the following sets of reactants which two sets best exhibit the amphoteric character of Al2O3 . xH2O ?"
     options:
@@ -357,6 +388,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-035"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "Which of the following has unpaired electron(s)?"
     options:
@@ -368,6 +400,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-036"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "The number and type of bonds in $C_2^{2-} $ ion in $CaC_2 $ are:"
     options:
@@ -379,6 +412,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-037"
+    topic: "jee/chemistry/physical-chemistry/gaseous-state"
     difficulty: "medium"
     stem: "Van der Waal's equation for a gas is stated as, $P = \\frac{nRT}{V - nb} - a\\left(\\frac{n}{V}\\right)^2$. This equation reduces to the perfect gas equation, $P = \\frac{nRT}{V}$ When,"
     options:
@@ -390,6 +424,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-038"
+    topic: "jee/chemistry/physical-chemistry/gaseous-state"
     difficulty: "medium"
     stem: "The temperature at which oxygen molecules have the same root mean square speed as helium atoms have at 300 K is: (Atomic masses : He = 4 u, O = 16 u)"
     options:
@@ -401,6 +436,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-039"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "The standard enthalpy of formation of $NH_3$ is $-46.0\\ kJ/mol$. If bond enthalpy of $H_2$ is $-436\\ kJ/mol$ and that of $N_2$ is $-712\\ kJ/mol$, the average bond enthalpy of $N - H$ bond in $NH_3$ is:"
     options:
@@ -412,6 +448,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-040"
+    topic: "jee/chemistry/physical-chemistry/chemical-equilibrium"
     difficulty: "medium"
     stem: "At a certain temperature, only 50% HI is dissociated into $H_2$ and $I_2$ at equilibrium. The equilibrium constant is:"
     options:
@@ -423,6 +460,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-041"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "In which of the following pairs A is more stable than B?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-09-online/p15_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-09-online/p15_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-09-online/p15_q1_3.png)"
     options:
@@ -434,6 +472,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-042"
+    topic: "jee/chemistry/physical-chemistry/solid-state"
     difficulty: "medium"
     stem: "In a face centered cubic lattice atoms A are at the corner points and atoms B at the face centered points. If atom B is missing from one of the face centered points, the formula of the ionic compound is :"
     options:
@@ -445,6 +484,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-043"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "The standard electrode potentials $\\left( E^\\circ_{M^+/M} \\right)$ of four metals A,B,C and D are $-1.2\\,\\mathrm{V},0.6\\,\\mathrm{V},0.85\\,\\mathrm{V}$ and $-0.76\\,\\mathrm{V}$, respectively. The sequence of deposition of metals on applying potential is"
     options:
@@ -456,6 +496,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-044"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "A current of 10.0A flows for 2.00h through an electrolytic cell containing a molten salt of metal X. This results in the decomposition of 0.250mol of metal X at the cathode. The oxidation state of X in the molten salt is: (F = 96,500C)"
     options:
@@ -467,6 +508,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-045"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "The half-life period of a first-order reaction is 15minutes. The amount of substance left after one hour will be"
     options:
@@ -478,6 +520,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-046"
+    topic: "jee/chemistry/inorganic-chemistry/isolation-of-elements"
     difficulty: "medium"
     stem: "The form of iron obtained from blast furnace is:"
     options:
@@ -489,6 +532,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-047"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "The gas evolved on heating CaF2 and SiO2 with concentrated H2SO4, on hydrolysis gives a white gelatinous precipitate. The precipitate is:"
     options:
@@ -500,6 +544,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-048"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "Which of the following is not formed when H2S reacts with acidic K2Cr2O7 solution?"
     options:
@@ -511,6 +556,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-049"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "An octahedral complex of Co3+ is diamagnetic. The hybridisation involved in the formation of the complex is:"
     options:
@@ -522,6 +568,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-050"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "A compound of vanadium chloride has spin only magnetic moment of 1.73 BM. Its formula is:"
     options:
@@ -533,6 +580,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-051"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "The correct statement about the magnetic properties of [Fe(CN)6]3- and [FeF6]3+ is: (Z = 26)."
     options:
@@ -544,6 +592,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-052"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "In a nucleophilic substitution reaction: R - Br + Cl- → DMF R - Cl + Br-, which one of the following undergoes complete inversion of configuration?"
     options:
@@ -555,6 +604,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-053"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "For the compounds CH3Cl, CH3Br, CH3I and CH3F, the correct order of increasing C-halogen bond length is:"
     options:
@@ -566,6 +616,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-054"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "Allyl phenyl ether can be prepared by heating:"
     options:
@@ -577,6 +628,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-055"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "In the hydroboration - oxidation reaction of propene with diborane, H2O2 and NaOH, the organic compound formed is:"
     options:
@@ -588,6 +640,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-056"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "Which one of the following reactions will not result in the formation of carbon-carbon bond?"
     options:
@@ -599,6 +652,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-057"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "Which is the major product formed when acetone is heated with iodine and potassium hydroxide?"
     options:
@@ -610,6 +664,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-059"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "Which one of the following class of compounds is obtained by polymerization of acetylene?"
     options:
@@ -621,6 +676,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-060"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "Structure of some important polymers are given. Which one represents Buna-S?"
     options:
@@ -632,6 +688,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-061"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "If equations $ax^2+bx+c=0, (a,b,c\\in R, a\\neq 0)$ and $2x^2+3x+4=0$ have a common root, then $a:b:c$ equals :"
     options:
@@ -643,6 +700,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-062"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "If $\\frac{1}{\\sqrt{\\alpha}}, \\frac{1}{\\sqrt{\\beta}}$ are the roots of the equation $ax^2+bx+1=0, (a\\neq 0, a,b\\in R)$, then the equation $x(x+b^3)+(a^3-3abx)=0$ has roots:"
     options:
@@ -654,6 +712,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-063"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "Let $w$ $(Im w\\neq 0)$ be a complex number. Then, the set of all complex numbers $z$ satisfying the equation $w-\\bar{w}z=k(1-z)$, for some real number $k$, is"
     options:
@@ -665,6 +724,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-064"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "The sum of the digits in the unit's place of all the $4$ - digit numbers formed by using the numbers 3, 4, 5 and 6, without repetition is :"
     options:
@@ -676,6 +736,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-065"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "If the sum $\\frac{3}{1^2} + \\frac{5}{1^2 + 2^2} + \\frac{7}{1^2 + 2^2 + 3^2} + \\cdots$ up to 20 terms is equal to $\\frac{k}{21}$, then $k$ is equal to"
     options:
@@ -687,6 +748,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-066"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "Given an A.P. whose terms are all positive integers. The sum of its first nine terms is greater than 200 and less than 220. If the second term in it is 12, then its $4^{th}$ term is:"
     options:
@@ -698,6 +760,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-067"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "The number of terms in the expansion of $(1 + x)^{101}(1 - x + x^2)^{100}$ in powers of $x$ is"
     options:
@@ -709,6 +772,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-068"
+    topic: "jee/mathematics/trigonometry/trigonometric-ratio-and-identites"
     difficulty: "medium"
     stem: "If $\\cosec \\theta = \\frac{p + q}{p - q}$ ($p \\neq q$, $p \\neq 0$), then $\\left| \\cot \\left( \\frac{\\pi}{4} + \\frac{\\theta}{2} \\right) \\right|$ is equals to:"
     options:
@@ -720,6 +784,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-069"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "The number of values of $\\alpha$ in $[0,2\\pi]$ for which $2\\sin^3\\alpha - 7\\sin^2\\alpha + 7\\sin\\alpha$ = 2, is:"
     options:
@@ -731,6 +796,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-070"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $\\alpha$ and $\\beta$ be any two numbers satisfying $\\frac{1}{\\alpha^2} + \\frac{1}{\\beta^2} = \\frac{1}{4}.$ Then, the foot of perpendicular from the origin on the variable line $\\frac{x}{\\alpha} + \\frac{y}{\\beta}$ = 1 lies on:"
     options:
@@ -742,6 +808,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-071"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "Given three points P, Q, R with P (5,3) and R lies on the x-axis. If the equation of RQ is x - 2y = 2 and PQ is parallel to the x-axis, then the centroid of $\\Delta$ PQR lies on the line"
     options:
@@ -753,6 +820,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-072"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "If the point (1,4) lies inside the circle $x^2 + y^2$ - 6x + 10y + p = 0 and the circle does not touch or intersect the coordinate axes, then the set of all possible values of p is the interval"
     options:
@@ -764,6 +832,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-073"
+    topic: "jee/mathematics/coordinate-geometry/ellipse"
     difficulty: "medium"
     stem: "If $OB$ is the semi-minor axis of an ellipse, $F_1$ and $F_2$ are its foci and the angle between $F_1B$ and $F_2B$ is a right angle, then the square of the eccentricity of the ellipse is"
     options:
@@ -775,6 +844,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-074"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "If $f(x)$ is continuous and $f\\left(\\frac{9}{2}\\right) = \\frac{2}{9}$, then $\\lim_{x\\to0} f\\left(\\frac{1 - \\cos 3x}{x^2}\\right)$ equals to"
     options:
@@ -786,6 +856,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-075"
+    topic: "jee/mathematics/algebra/statistics"
     difficulty: "medium"
     stem: "The contrapositive of the statement \"I go to school if it does not rain\" is"
     options:
@@ -797,6 +868,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-076"
+    topic: "jee/mathematics/algebra/statistics"
     difficulty: "medium"
     stem: "In a set of $2n$ distinct observations, each of the observation below the median of all the observations is increased by $5$ and each of the remaining observations is decreased by $3$. Then, the mean of the new set of observations:"
     options:
@@ -808,6 +880,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-077"
+    topic: "jee/mathematics/algebra/sets-and-relations"
     difficulty: "medium"
     stem: "Let $P$ be the relation defined on the set of all real numbers such that $P = \\{ (a,b) : \\sec^2 a - \\tan^2 b = 1 \\}$. Then, $P$ is"
     options:
@@ -819,6 +892,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-078"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "If $B$ is a $3 \\times 3$ matrix such that $B^2 = 0$, then $\\det \\left[ (I + B)^{50} - 50B \\right]$ is equal to:"
     options:
@@ -830,6 +904,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-079"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "If $a, b, c$ are non - zero real numbers and if the system of equations\n$(a - 1)x = y + z$\n$(b - 1)y = x + z$\n$(c - 1)z = x + y$\nhas a non - trivial solution, then $ab + bc + ca$ equals:"
     options:
@@ -841,6 +916,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-080"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "If $y = e^{nx}$, then $\\frac{d^2 y}{dx^2} \\cdot \\frac{d^2 x}{dy^2}$ is equal to :"
     options:
@@ -852,6 +928,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-081"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "If the Rolle's theorem holds for the function $f(x) = 2x^3 + ax^2 + bx$ in the interval $[-1, 1]$ for the point $c = \\frac{1}{2}$, then the value of $2a + b$ is:"
     options:
@@ -863,6 +940,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-082"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "If $f(x) = \\left(\\frac{3}{5}\\right)^x + \\left(\\frac{4}{5}\\right)^x - 1, x \\in R$, then the equation $f(x) = 0$ has :"
     options:
@@ -874,6 +952,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-083"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "$\\int \\frac{\\sin^8 x - \\cos^8 x}{(1 - 2\\sin^2 x \\cos^2 x)} dx$ is equal to"
     options:
@@ -885,6 +964,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-085"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "Let $A = \\{(x, y) : y^2 \\leq 4x, y - 2x \\geq -4\\}$. The area of the region $A$ in square units is"
     options:
@@ -896,6 +976,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-086"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "If the differential equation representing the family of all circles touching $x$-axis at the origin is $(x^2 - y^2) \\frac{dy}{dx} = g(x)y$, then $g(x)$ equals"
     options:
@@ -907,6 +988,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-087"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If $|\\vec{a}| = 2$, $|\\vec{b}| = 3$ and $|2\\vec{a} - \\vec{b}| = 5$, then $|2\\vec{a} + \\vec{b}|$ equals:"
     options:
@@ -918,6 +1000,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-088"
+    topic: "jee/mathematics/trigonometry/trigonometric-functions-and-equations"
     difficulty: "medium"
     stem: "A line in the 3-dimensional space makes an angle $\\theta$ ($0 < \\theta \\leq \\frac{\\pi}{2}$) with both the $X$ and $Y$-axes. Then, the set of all values of $\\theta$ is in the interval:"
     options:
@@ -929,6 +1012,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-089"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Equation of the plane which passes through the point of intersection of lines $\\frac{x-1}{3} = \\frac{y-2}{1} = \\frac{z-3}{2}$ and $\\frac{x-3}{1} = \\frac{y-1}{2} = \\frac{z-2}{3}$ and has the largest distance from the origin is:"
     options:
@@ -940,6 +1024,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (9 Apr, Online)."
 
   - slug: "jee-main-2014-04-09-online-090"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "If $A$ and $B$ are two events such that $P(A \\cup B) = P(A \\cap B)$, then the incorrect statement amongst the following statements is:"
     options:

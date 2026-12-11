@@ -2,9 +2,10 @@ slug: "2024-01-29-s1"
 title: "JEE Main 2024 (29 Jan, Shift 1)"
 date: "2024-01-29"
 label: "29 Jan, Shift 1"
-source: "AcadXL PDF of the JEE Main 2024 paper, 29 Jan Shift 1, with its answer key. Left out: Q40 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2024 paper, 29 Jan Shift 1, with its answer key. Left out: Q40 (its picture options could not be separated), Q43 (its formula did not convert cleanly), Q67 (its formula did not convert cleanly), Q74 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2024-01-29-s1-001"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "The resistance $R = \\frac{V}{I}$, where $V = (200 \\pm 5)V$ and $I = (20 \\pm 0.2)A$, the percentage error in the measurement of $R$ is :"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-002"
+    topic: "jee/physics/mechanics/motion-in-a-straight-line"
     difficulty: "medium"
     stem: "A body starts moving from rest with constant acceleration covers displacement $S_1$ in first $(p - 1)$ seconds and $S_2$ in first $p$ seconds. The displacement $S_1 + S_2$ will be made in time :"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-003"
+    topic: "jee/physics/mechanics/circular-motion"
     difficulty: "medium"
     stem: "If the radius of curvature of the path of two particles of same mass are in the ratio 3 : 4, then in order to have constant centripetal force, their velocities will be in the ratio:"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-004"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "The potential energy function (in J) of a particle in a region of space is given as $U = (2x^2 + 3y^3 + 2z)$. Here x, y and z are in meter. The magnitude of x - component of force (in N) acting on the particle at point P(1, 2, 3)m is:"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-005"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "A block of mass 100kg slides over a distance of 10m on a horizontal surface. If the co-efficient of friction between the surfaces is 0.4, then the work done against friction (in J) is:"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-006"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "At what distance above and below the surface of the earth a body will have same weight? (Take radius of earth as R)"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-007"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "Given below are two statements: Statement I : If a capillary tube is immersed first in cold water and then in hot water, the height of capillary rise will be smaller in hot water. Statement II : If a capillary tube is immersed first in cold water and then in hot water, the height of capillary rise will be smaller in cold water."
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-008"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "A thermodynamic system is taken from an original state A to an intermediate state B by a linear process as shown in the figure. Its volume is then reduced to the original value from B to C by an isobaric process. The total work done by the gas from A to B and B to C would be :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-29-s1/p4_q1_1.png)"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-009"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "Two vessels A and B are of the same size and are at same temperature. A contains 1g of hydrogen and B contains 1g of oxygen. $P_A$ and $P_B$ are the pressures of the gases in A and B respectively, then $\\frac{P_A}{P_B}$ is :"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-010"
+    topic: "jee/physics/mechanics/vector-algebra"
     difficulty: "medium"
     stem: "Match List I with List II"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-011"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "Two charges of $5Q$ and $-2Q$ are situated at the points $(3a, 0)$ and $(-5a, 0)$ respectively. The electric flux through a sphere of radius $4a$ having centre at origin is:"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-012"
+    topic: "jee/physics/electricity/alternating-current"
     difficulty: "medium"
     stem: "A capacitor of capacitance $100\\mu F$ is charged to a potential of $12V$ and connected to a $6.4mH$ inductor to produce oscillations. The maximum current in the circuit would be:"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-013"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "The deflection in moving coil galvanometer falls from $25$ divisions to $5$ division when a shunt of $24\\Omega$ is applied. The resistance of galvanometer coil will be:"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-014"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "A galvanometer having coil resistance $10\\Omega$ shows a full scale deflection for a current of $3mA$. For it to measure a current of $8A$, the value of the shunt should be:"
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-015"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "The electric current through a wire varies with time as $I = I_0 + \\beta t$, where $I_0 = 20A$ and $\\beta = 3As^{-1}$. The amount of electric charge crossed through a section of the wire in $20s$ is:"
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-016"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "A biconvex lens of refractive index 1.5 has a focal length of 20cm in air. Its focal length when immersed in a liquid of refractive index 1.6 will be:"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-017"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "A convex mirror of radius of curvature 30cm forms an image that is half the size of the object. The object distance is:"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-018"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "The de-Broglie wavelength of an electron is the same as that of a photon. If velocity of electron is 25 of the velocity of light, then the ratio of K.E. of electron and K.E. of photon will be:"
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-019"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "The explosive in a Hydrogen bomb is a mixture of $H21$, $H31$ and $Li63$ in some condensed form. The chain reaction is given by $Li63 + n10 \\rightarrow He42 + H31$; $H21 + H31 \\rightarrow He42 + n10$. During the explosion the energy released is approximately [Given: $M(Li) = 6.01690amu$, $M(H21) = 2.01471amu$, $M(He42) = 4.00388amu$ and $1amu = 931.5MeV$]"
     options:
@@ -214,6 +233,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-020"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "In the given circuit, the breakdown voltage of the Zener diode is $3.0V$. What is the value of $I_z$?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-29-s1/p8_q2_1.png)"
     options:
@@ -225,66 +245,77 @@ questions:
     explanation: "Answer: (B). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-021"
+    topic: "jee/physics/mechanics/motion-in-a-plane"
     difficulty: "medium"
     stem: "A ball rolls off the top of a stairway with horizontal velocity $u$. The steps are $0.1m$ high and $0.1m$ wide. The minimum velocity $u$ with which that ball just hits the step 5 of the stairway will be $\\sqrt{x}ms^{-1}$, where $x = \\_$ [use $g = 10ms^{-2}$]."
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-022"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A cylinder is rolling down on an inclined plane of inclination 60°. Its acceleration during rolling down will be $\\frac{x}{\\sqrt{3}}ms^{-2}$, where $x = \\_$ (use $g = 10ms^{-2}$)."
     answer: "10"
     explanation: "Answer: 10. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-023"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "In a test experiment on a model aeroplane in wind tunnel, the flow speeds on the upper and lower surfaces of the wings are $70ms^{-1}$ and $65ms^{-1}$ respectively. If the wing area is $2m^2$, the lift of the wing is \\_\\_\\_\\_ N. (Given density of air = $1.2kgm^{-3}$)"
     answer: "810"
     explanation: "Answer: 810. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-024"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "When the displacement of a simple harmonic oscillator is one third of its amplitude, the ratio of total energy to the kinetic energy is $\\frac{x}{8}$, where $x = \\_$."
     answer: "9"
     explanation: "Answer: 9. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-025"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "An electron is moving under the influence of the electric field of a uniformly charged infinite plane sheet $S$ having surface charge density $+\\sigma$. The electron at $t = 0$ is at a distance of $1m$ from $S$ and has a speed of $1ms^{-1}$. The maximum value of $\\sigma$, if the electron strikes $S$ at $t = 1s$ is $\\alpha \\left[\\frac{me_0}{e}\\right] \\frac{C}{m^2}$. The value of $\\alpha$ is \\_\\_\\_\\_."
     answer: "8"
     explanation: "Answer: 8. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-026"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "A $16\\Omega$ wire is bend to form a square loop. A $9V$ battery with internal resistance $1\\Omega$ is connected across one of its sides. If a $4\\mu F$ capacitor is connected across one of its diagonals, the energy stored by the capacitor will be $\\frac{x}{2}\\mu J$, where $x = \\_$."
     answer: "81"
     explanation: "Answer: 81. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-027"
+    topic: "jee/physics/electricity/magnetic-properties-of-matter"
     difficulty: "medium"
     stem: "The magnetic potential due to a magnetic dipole at a point on its axis situated at a distance of 20cm from its center is 1.5 $\\times 10^{-5}Tm.$ The magnetic moment of the dipole is \\_\\_\\_\\_ $Am^{2}.$ (Given: $\\frac{\\mu_0}{4\\pi} = 10^{-7}TmA^{-1})$"
     answer: "6"
     explanation: "Answer: 6. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-028"
+    topic: "jee/physics/electricity/electromagnetic-induction"
     difficulty: "medium"
     stem: "A square loop of side 10cm and resistance $0.7\\Omega$ is placed vertically in the east-west plane. A uniform magnetic field of 0.20T is set up across the plane in the north-east direction. The magnetic field is decreased to zero in 1s at a steady rate. Then, the magnitude of induced emf is $\\sqrt{x} \\times 10^{-3}V.$ The value of x is \\_\\_\\_\\_."
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-029"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "In a double slit experiment shown in figure, when light of wavelength 400nm is used, dark fringe is observed at P. If D = 0.2m, the minimum distance between the slits $S_{1}$ and $S_{2}$ is $\\alpha$ mm. Write the value of $10\\alpha$ to the nearest integer.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-29-s1/p10_q3_1.png)"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-030"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "When a hydrogen atom going from n = 2 to n = 1 emits a photon, its recoil speed is $\\frac{x}{5}ms^{-1}.$ Where x = \\_\\_\\_\\_.(Use: mass of hydrogen atom = 1.6 $\\times 10^{-27}kg,$ charge of electron e = 1.6 $\\times 10^{-19}C)$"
     answer: "17"
     explanation: "Answer: 17. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-031"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "The correct set of four quantum numbers for the valence electron of rubidium atom (Z = 37) is:"
     options:
@@ -296,6 +327,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-032"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R: Assertion A: The first ionisation enthalpy decreases across a period. Reason R: The increasing nuclear charge outweighs the shielding across the period. In the light of the above statements, choose the most appropriate from the options given below:"
     options:
@@ -307,6 +339,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-033"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "Which of the following is not correct?"
     options:
@@ -318,6 +351,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-034"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "$KMnO_4$ decomposes on heating at $513K$ to form $O_2$ along with"
     options:
@@ -329,6 +363,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-035"
+    topic: "jee/chemistry/physical-chemistry/redox-reactions"
     difficulty: "medium"
     stem: "Chlorine undergoes disproportionation in alkaline medium as shown below : $aCl_2(g) + bOH^-(aq) \\rightarrow cClO^-(aq) + dCl^-(aq) + eH_2O(l)$ The values of $a$, $b$, $c$ and $d$ in a balanced redox reaction are respectively :"
     options:
@@ -340,6 +375,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-036"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "Given below are two statements : Statement I : The electronegativity of group 14 elements from $Si$ to $Pb$ gradually decreases. Statement II : Group 14 contains non-metallic, metallic, as well as metalloid elements."
     options:
@@ -351,6 +387,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-037"
+    topic: "jee/chemistry/inorganic-chemistry/salt-analysis"
     difficulty: "medium"
     stem: "Appearance of blood red colour, on treatment of the sodium fusion extract of an organic compound with $FeSO_4$ in presence of concentrated $H_2SO_4$ indicates the presence of element/s"
     options:
@@ -362,6 +399,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-038"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "The difference in energy between the actual structure and the lowest energy resonance structure for the given compound is:"
     options:
@@ -373,6 +411,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-039"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "The interaction between $\\pi$ bond and lone pair of electrons present on an adjacent atom is responsible for"
     options:
@@ -384,6 +423,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-041"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "The arenium ion which is not involved in the bromination of Aniline is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-29-s1/p14_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-29-s1/p14_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-29-s1/p14_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-29-s1/p14_q1_4.png)"
     options:
@@ -395,6 +435,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-042"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "The major product(P) in the following reaction is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-29-s1/p14_q2_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-29-s1/p14_q2_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-29-s1/p14_q2_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-29-s1/p14_q2_4.png)"
     options:
@@ -405,18 +446,8 @@ questions:
     answer: "D"
     explanation: "Answer: (D). From JEE Main 2024 (29 Jan, Shift 1)."
 
-  - slug: "jee-main-2024-01-29-s1-043"
-    difficulty: "medium"
-    stem: "Identify product A and product B\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-29-s1/p15_q1_1.png)"
-    options:
-      A: "A: $\\begin{array}{c} \\text{Cl} \\\\ \\text{Cl} \\\\ \\end{array}\\right. \\quad B: $$\\begin{array}{c} \\text{Cl}$ \\\\ $\\text{Cl}$ \\\\ $\\end{array}\\right.$"
-      B: "A: $\\begin{array}{c} \\text{Cl} \\\\ \\text{Cl} \\\\ \\end{array}\\right. \\quad B: $$\\begin{array}{c} \\text{Cl}$ \\\\ $\\text{Cl}$ \\\\ $\\end{array}\\right.$"
-      C: "A: $\\begin{array}{c} \\text{Cl} \\\\ \\text{Cl} \\\\ \\end{array}\\right. \\quad B: $$\\begin{array}{c} \\text{Cl}$ \\\\ $\\text{Cl}$ \\\\ $\\end{array}\\right.$"
-      D: "A: $\\begin{array}{c} \\text{Cl} \\\\ \\text{Cl} \\\\ \\end{array}\\right. \\quad B: $$\\begin{array}{c} \\text{Cl}$ \\\\ $\\text{Cl}$ \\\\ $\\end{array}\\right.$"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2024 (29 Jan, Shift 1)."
-
   - slug: "jee-main-2024-01-29-s1-044"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "Identify the incorrect pair from the following :"
     options:
@@ -428,6 +459,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-045"
+    topic: "jee/chemistry/physical-chemistry/redox-reactions"
     difficulty: "medium"
     stem: "In alkaline medium. $MnO_4^-$ oxidises $I^-$ to"
     options:
@@ -439,6 +471,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-046"
+    topic: "jee/chemistry/organic-chemistry/practical-organic-chemistry"
     difficulty: "medium"
     stem: "In chromyl chloride test for confirmation of Cl⁻ ion, a yellow solution is obtained. Acidification of the solution and addition of amyl alcohol and 10 turns organic layer blue indicating formation of chromium pentoxide. The oxidation state of chromium in that is"
     options:
@@ -450,6 +483,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-047"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "In which one of the following metal carbonyls, CO forms a bridge between metal atoms?"
     options:
@@ -461,6 +495,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-048"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R: Assertion A: Aryl halides cannot be prepared by replacement of hydroxyl group of phenol by halogen atom. Reason R: Phenols react with halogen acids violently. In the light of the above statements, choose the most appropriate from the options given below:"
     options:
@@ -472,6 +507,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-049"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "Match List I with List I\nList I (Substances)\nA. Ziegler catalyst\nB. Blood Pigment\nC. Wilkinson catalyst\nD. Vitamin B12\nList II (Element Present)\nI. Rhodium\nII. Cobalt\nIII. Iron\nIV. Titanium"
     options:
@@ -483,6 +519,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-050"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "Type of amino acids obtained by hydrolysis of proteins is :"
     options:
@@ -494,66 +531,77 @@ questions:
     explanation: "Answer: (B). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-051"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "The number of species from the following which are paramagnetic and with bond order equal to one is $H_2, He_2^+, O_2^{2-}, N_2^{2-}, O_2^-, F_2, Ne_2^+, B_2$"
     answer: "1"
     explanation: "Answer: 1. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-052"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "Number of compounds with one lone pair of electrons on central atom amongst following is _ $O_3, H_2O, SF_4, ClF_3, NH_3, BrF_5, XeF_4$"
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-053"
+    topic: "jee/chemistry/physical-chemistry/chemical-equilibrium"
     difficulty: "medium"
     stem: "For the reaction $N_2O_4(g) \\rightleftharpoons 2NO_2(g)$, $K_p = 0.492 atm$ at $300 K$. $K_c$ for the reaction at same temperature is \\_\\_\\_\\_ $\\times 10^{-2}$. (Given : $R = 0.082 L atm mol^{-1} K^{-1}$)"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-054"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "Number of compounds among the following which contain sulphur as heteroatom is \\_\\_\\_\\_.Furan,Thiophene, Pyridine, Pyrrole, Cysteine, Tyrosine"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-055"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "$CH_3 \\begin{array}{c} \\phantom{H} \\\\ C=C \\end{array} CH_3$ $\\xrightarrow{(i) O_3 \\quad (ii) Zn/H_2O}$ (P)"
     answer: "1"
     explanation: "Answer: 1. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-056"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "The osmotic pressure of a dilute solution is $7 \\times 10^5 Pa$ at $273 K$. Osmotic pressure of the same solution at $283 K$ is \\_\\_\\_\\_ $\\times 10^4 N m^{-2}$. (Nearest integer)"
     answer: "73"
     explanation: "Answer: 73. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-057"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "A solution of $H_2SO_4$ is $31.4$ by mass and has a density of $1.25 g/mL$. The molarity of the $H_2SO_4$ solution is $M$ (nearest integer) [Given molar mass of $H_2SO_4 = 98 g mol^{-1}$]"
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-058"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "The mass of zinc produced by the electrolysis of zinc sulphate solution with a steady current of 0.015A for 15 minutes is \\_\\_\\_\\_ $\\times 10^{-4}g.$ (Atomic mass of zinc = 65.4amu)"
     answer: "46"
     explanation: "Answer: 46. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-059"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "For a reaction taking place in three steps at same temperature, overall rate constant $K = \\frac{K_1 K_2}{K_3}$. If $Ea_1$, $Ea_2$ and $Ea_3$ are 40, 50 and 60kJ/mol respectively, the overall $Ea$ is \\_\\_\\_\\_ kJ/mol."
     answer: "30"
     explanation: "Answer: 30. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-060"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "From the compounds given below, number of compounds which give positive Fehling's test is Benzaldehyde, Acetaldehyde, Acetone, Acetophenone, Methanal, 4-nitrobenzaldehyde, cyclohexane carbaldehyde."
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-061"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "If $z = \\frac{1}{2} - 2i$, is such that $|z + 1| = \\alpha z + \\beta(1 + i)$, $i = \\sqrt{-1}$ and $\\alpha, \\beta \\in R$, then $\\alpha + \\beta$ is equal to"
     options:
@@ -565,6 +613,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-062"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "If in a G.P. of 64 terms, the sum of all the terms is 7 times the sum of the odd terms of the G.P., then the common ratio of the G.P. is equal to"
     options:
@@ -576,6 +625,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-063"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "In an A.P., the sixth term $a_6 = 2$. If the $a_1 a_4 a_5$ is the greatest, then the common difference of the A.P. is equal to"
     options:
@@ -587,6 +637,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-064"
+    topic: "jee/mathematics/trigonometry/trigonometric-functions-and-equations"
     difficulty: "medium"
     stem: "If $\\alpha, -\\frac{\\pi}{2} < \\alpha < \\frac{\\pi}{2}$ is the solution of $4\\cos\\theta + 5\\sin\\theta = 1$, then the value of $\\tan\\alpha$ is"
     options:
@@ -598,6 +649,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-065"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "In $\\triangle ABC$, suppose $y = x$ is the equation of the bisector of the angle $B$ and the equation of the side $AC$ is $2x - y = 2$. If $2AB = BC$ and the point $A$ and $B$ are respectively $(4, 6)$ and $(\\alpha, \\beta)$, then $\\alpha + 2\\beta$ is equal to"
     options:
@@ -609,6 +661,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-066"
+    topic: "jee/mathematics/trigonometry/properties-of-triangle"
     difficulty: "medium"
     stem: "Let $\\left(5, \\frac{a}{4}\\right)$, be the circumcenter of a triangle with vertices $A(a, -2), B(a, 6)$ and $C\\left(\\frac{a}{4}, -2\\right)$. Let $\\alpha$ denote the circumradius, $\\beta$ denote the area and $\\gamma$ denote the perimeter of the triangle. Then $\\alpha + \\beta + \\gamma$ is"
     options:
@@ -619,18 +672,8 @@ questions:
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2024 (29 Jan, Shift 1)."
 
-  - slug: "jee-main-2024-01-29-s1-067"
-    difficulty: "medium"
-    stem: "$\\lim_{x \\to \\frac{\\pi}{2}} \\left( \\frac{1}{\\left(x - \\frac{\\pi}{2}\\right)^2} \\int_0^{\\left(\\frac{\\pi}{2}\\right)^3} \\cos\\left(\\frac{1}{t^3}\\right)$ dt $\\right)$ is equal to"
-    options:
-      A: "$\\frac{3\\pi}{8}$"
-      B: "$\\frac{3\\pi^2}{4}$"
-      C: "$\\frac{3\\pi^2}{8}$"
-      D: "$\\frac{3\\pi}{4}$"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2024 (29 Jan, Shift 1)."
-
   - slug: "jee-main-2024-01-29-s1-068"
+    topic: "jee/mathematics/algebra/sets-and-relations"
     difficulty: "medium"
     stem: "Let $R$ be a relation on $\\mathbb{Z} \\times \\mathbb{Z}$ defined by $(a, b) R (c, d)$ if and only if $ad - bc$ is divisible by $5$. Then $R$ is"
     options:
@@ -642,6 +685,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-069"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let $A$ be a square matrix such that $AA^T = I$. Then $\\frac{1}{2} A \\left[ (A + A^T)^2 + (A - A^T)^2 \\right]$ is equal to"
     options:
@@ -653,6 +697,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-070"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let $A = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & \\alpha & \\beta \\\\ 0 & \\beta & \\alpha \\end{bmatrix}$ and $|2A|^3 = 2^{21}$ where $\\alpha, \\beta \\in \\mathbb{Z}$, Then a value of $\\alpha$ is"
     options:
@@ -664,6 +709,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-071"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Consider the function $f : \\left[\\frac{1}{2}, 1\\right] \\to \\mathbb{R}$ defined by $f(x) = 4\\sqrt{2}x^3 - 3\\sqrt{2}x - 1$. Consider the statements (I) The curve $y = f(x)$ intersects the $x$-axis exactly at one point (II) The curve $y = f(x)$ intersects the $x$-axis at $x = \\cos \\frac{\\pi}{12}$"
     options:
@@ -675,6 +721,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-072"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "If $f(x) = \\begin{cases} 2 + 2x, & -1 \\le x < 0 \\\\ 1 - \\frac{x}{3}, & 0 \\le x \\le 3 \\end{cases}$; $g(x) = \\begin{cases} -x, & -3 \\le x \\le 0 \\\\ x, & 0 < x \\le 1 \\end{cases}$, then range of $(f \\circ g)(x)$ is"
     options:
@@ -686,6 +733,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-073"
+    topic: "jee/mathematics/calculus/differentiation"
     difficulty: "medium"
     stem: "Suppose $f(x) = \\frac{(2^x + 2^{-x})\\tan x\\sqrt{\\tan^{-1}(x^2 - x + 1)}}{(7x^2 + 3x + 1)^3}$. Then the value of $f'(0)$ is equal to"
     options:
@@ -696,18 +744,8 @@ questions:
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2024 (29 Jan, Shift 1)."
 
-  - slug: "jee-main-2024-01-29-s1-074"
-    difficulty: "medium"
-    stem: "For $x \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$, if $y(x) = \\int \\frac{\\cosecx + \\sin x}{\\cosecx\\sec x + \\tan x\\sin^2 x} dx$ and $\\lim_{x \\to \\left(\\frac{\\pi}{2}\\right)} (\\frac{\\pi}{2} - y(x)) = 0$ then $y\\left(\\frac{\\pi}{4}\\right)$ is equal to"
-    options:
-      A: "$\\tan^{-1}\\left(\\frac{1}{\\sqrt{2}}\\right)$"
-      B: "$\\frac{1}{2}\\tan^{-1}\\left(\\frac{1}{\\sqrt{2}}\\right)$"
-      C: "$-\\frac{1}{\\sqrt{2}}\\tan^{-1}\\left(\\frac{1}{\\sqrt{2}}\\right)$"
-      D: "$\\frac{1}{\\sqrt{2}}\\tan^{-1}\\left(-\\frac{1}{2}\\right)$"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2024 (29 Jan, Shift 1)."
-
   - slug: "jee-main-2024-01-29-s1-075"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "If the value of the integral $\\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}} \\left(\\frac{x^2\\cos x}{1 + \\pi^x} + \\frac{1 + \\sin^2 x}{1 + e^{(\\sin x)^{2023}}}\\right) dx = \\frac{\\pi}{4}(\\pi + a) - 2$, then the value of $a$ is"
     options:
@@ -719,6 +757,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-076"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "A function $y = f(x)$ satisfies $f(x) \\sin 2x + \\sin x - (1 + \\cos^2 x) f'(x) = 0$ with condition $f(0) = 0$. Then $f\\left(\\frac{\\pi}{2}\\right)$ is equal to"
     options:
@@ -730,6 +769,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-077"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $\\vec{a}$, $\\vec{b}$ and $\\vec{c}$ be three non-zero vectors such that $\\vec{b}$ and $\\vec{c}$ are non-collinear if $\\vec{a} + 5\\vec{b}$ is collinear with $\\vec{c}$, $\\vec{b} + 6\\vec{c}$ is collinear with $\\vec{a}$ and $\\vec{a} + \\alpha\\vec{b} + \\beta\\vec{c} = \\vec{0}$, then $\\alpha + \\beta$ is equal to"
     options:
@@ -741,6 +781,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-078"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $PQR$ be a triangle with $R(-1, 4, 2)$. Suppose $M(2, 1, 2)$ is the mid point of $PQ$. The distance of the centroid of $\\Delta PQR$ from the point of intersection of the line $\\frac{x - 2}{0} = \\frac{y}{2} = \\frac{z + 3}{-1}$ and $\\frac{x - 1}{1} = \\frac{y + 3}{-3} = \\frac{z + 1}{1}$ is"
     options:
@@ -752,6 +793,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-079"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $O$ be the origin and the position vector of $A$ and $B$ be $2\\hat{i} + 2\\hat{j} + \\hat{k}$ and $2\\hat{i} + 4\\hat{j} + 4\\hat{k}$ respectively. If the internal bisector of $\\angle AOB$ meets the line $AB$ at $C$, then the length of $OC$ is"
     options:
@@ -763,6 +805,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-080"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "A fair die is thrown until 2 appears. Then the probability, that 2 appears in even number of throws, is"
     options:
@@ -774,60 +817,70 @@ questions:
     explanation: "Answer: (C). From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-081"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "Let $\\alpha, \\beta$ be the roots of the equation $x^2 - x + 2 = 0$ with $Im(\\alpha) > Im(\\beta)$. Then $\\alpha^6 + \\alpha^4 + \\beta^4 - 5\\alpha^2$ is equal to"
     answer: "13"
     explanation: "Answer: 13. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-082"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "All the letters of the word $GTWENTY$ are written in all possible ways with or without meaning and these words are written as in a dictionary. The serial number of the word $GTWENTY$ IS"
     answer: "553"
     explanation: "Answer: 553. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-083"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "If $\\frac{11}{2}C_1 + \\frac{11}{3}C_2 + \\cdots + \\frac{11}{10}C_a = \\frac{n}{m}$ with $gcd(n, m) = 1$, then $n + m$ is equal to"
     answer: "2041"
     explanation: "Answer: 2041. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-084"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "Equations of two diameters of a circle are $2x - 3y = 5$ and $3x - 4y = 7$. The line joining the points $\\left(-\\frac{22}{7}, -4\\right)$ and $\\left(-\\frac{1}{7}, 3\\right)$ intersects the circle at only one point $P(\\alpha, \\beta)$. Then $17\\beta - \\alpha$ is equal to"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-085"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "If the points of intersection of two distinct conics $x^2 + y^2 = 4b$ and $\\frac{x^2}{16} + \\frac{y^2}{b^2} = 1$ lie on the curve $y^2 = 3x^2$, then $3\\sqrt{3}$ times the area of the rectangle formed by the intersection points is \\_\\_\\_\\_."
     answer: "432"
     explanation: "Answer: 432. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-086"
+    topic: "jee/mathematics/algebra/statistics"
     difficulty: "medium"
     stem: "If the mean and variance of the data $65, 68, 58, 44, 48, 45, 60, \\alpha, \\beta, 60$ where $\\alpha > \\beta$ are $56$ and $66.2$ respectively, then $\\alpha^2 + \\beta^2$ is equal to"
     answer: "6344"
     explanation: "Answer: 6344. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-087"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Let $f(x) = 2^x - x^2, x \\in \\mathbb{R}$. If $m$ and $n$ are respectively the number of points at which the curves $y = f(x)$ and $y = f'(x)$ intersects the $x$-axis, then the value of $m + n$ is"
     answer: "5"
     explanation: "Answer: 5. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-088"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "The area (in sq. units) of the part of circle $x^2 + y^2 = 169$ which is below the line $5x - y = 13$ is $\\frac{\\pi \\alpha}{2\\beta} - \\frac{65}{2} + \\frac{\\alpha}{\\beta}\\sin^{-1}\\left(\\frac{12}{13}\\right)$ where $\\alpha, \\beta$ are coprime numbers. Then $\\alpha + \\beta$ is equal to"
     answer: "171"
     explanation: "Answer: 171. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-089"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "If the solution curve $y = y(x)$ of the differential equation $(1 + y^2)(1 + \\log_e x) dx + x dy = 0, x > 0$ passes through the point $(1, 1)$ and $y(e) = \\frac{\\alpha - \\tan(\\frac{3}{2})}{\\beta + \\tan(\\frac{3}{2})}$, then $\\alpha + 2\\beta$ is"
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2024 (29 Jan, Shift 1)."
 
   - slug: "jee-main-2024-01-29-s1-090"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "A line with direction ratio 2, 1, 2 meets the lines $x = y + 2 = z$ and $x + 2 = 2y = 2z$ respectively at the point P and Q. If the length of the perpendicular from the point (1, 2, 12) to the line PQ is l, then $l^2$ is"
     answer: "65"

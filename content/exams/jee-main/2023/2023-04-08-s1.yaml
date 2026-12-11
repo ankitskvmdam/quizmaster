@@ -2,9 +2,10 @@ slug: "2023-04-08-s1"
 title: "JEE Main 2023 (8 Apr, Shift 1)"
 date: "2023-04-08"
 label: "8 Apr, Shift 1"
-source: "AcadXL PDF of the JEE Main 2023 paper, 8 Apr Shift 1, with its answer key. Left out: Q19 (its picture options could not be separated), Q36 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2023 paper, 8 Apr Shift 1, with its answer key. Left out: Q19 (its picture options could not be separated), Q36 (its picture options could not be separated), Q47 (its formula did not convert cleanly), Q69 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2023-04-08-s1-001"
+    topic: "jee/physics/mechanics/vector-algebra"
     difficulty: "medium"
     stem: "Two forces having magnitude $A$ and $\\frac{A}{2}$ are perpendicular to each other. The magnitude of their resultant is:"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-002"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "A cylindrical wire of mass $(0.4 \\pm 0.01)g$ has length $(8 \\pm 0.04)cm$ and radius $(6 \\pm 0.03)mm$. The maximum error in its density will be"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-003"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "Dimension of $\\frac{1}{\\mu_0 \\varepsilon_0}$ should be equal to"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-004"
+    topic: "jee/physics/mechanics/motion-in-a-plane"
     difficulty: "medium"
     stem: "Two projectiles $A$ and $B$ are thrown with initial velocities of $40ms^{-1}$ and $60ms^{-1}$ at angles $30^\\circ$ and $60^\\circ$ with the horizontal respectively. The ratio of their ranges respectively is ($g = 10ms^{-2}$)"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-005"
+    topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
     stem: "At any instant the velocity of a particle of mass $500g$ is $(2t\\hat{i} + 3t^2\\hat{j})ms^{-1}$. If the force acting on the particle at $t = 1s$ is $(\\hat{i} + x\\hat{j})N$. Then the value of $x$ will be:"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-006"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "The weight of a body on the earth is $400N$. Then weight of the body when taken to a depth half of the radius of the earth will be:"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-007"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "Given below are two statements:\nStatement I: If $E$ be the total energy of a satellite moving around the earth, then its potential energy will be $\\frac{E}{2}$.\nStatement II: The kinetic energy of a satellite revolving in an orbit is equal to the half the magnitude of total energy $E$.\nIn the light of the above statements, choose the most appropriate answer from the options given below."
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-008"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "An aluminium rod with Young's modulus $Y = 7.0 \\times 10^{10}\\ Nm^{-2}$ undergoes elastic strain of $0.04$. The energy per unit volume stored in the rod in $SI$ unit"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-009"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "An air bubble of volume $1\\ cm^3$ rises from the bottom of a lake $40\\ m$ deep to the surface at a temperature of $12^\\circ C$. The atmospheric pressure is $1 \\times 10^5\\ Pa$, the density of water is $1000\\ kg m^{-3}$ and $g = 10\\ ms^{-2}$. There is no difference of the temperature of water at the depth of $40\\ m$ and on the surface. The volume of air bubble when it reaches the surface will be"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-010"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "Given below are two statements: Statement I: If heat is added to a system, its temperature must increase. Statement II: If positive work is done by a system in a thermodynamic process, its volume must increase."
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-011"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "The engine of a train moving with speed $10ms^{-1}$ towards a platform sounds a whistle at frequency $400Hz$. The frequency heard by a passenger inside the train is: (Neglect air speed. Speed of sound in air = $330ms^{-1}$)"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-012"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "Graphical variation of electric field due to a uniformly charged insulating solid sphere of radius $R$, with distance $r$ from the centre $O$ is represented by:"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-013"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "In this figure the resistance of the coil of galvanometer G is $2\\Omega.$ The emf of the cell is 4V. The ratio of potential difference across $C_1$ and $C_2$ is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p6_q1_1.png)"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-014"
+    topic: "jee/physics/electricity/electromagnetic-induction"
     difficulty: "medium"
     stem: "Certain galvanometers have a fixed core made of non magnetic metallic material. The function of this metallic material is"
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-015"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "A charge particle moving in magnetic field B, has the components of velocity along B as well as perpendicular to B. The path of the charge particle will be"
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-016"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "In a reflecting telescope, a secondary mirror is used to:"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-017"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "Proton (P) and electron (e) will have same de-Broglie wavelength when the ratio of their momentum is (assume, $m_p = 1849 m_e)$"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-018"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "For a nucleus XZA having mass number A and atomic number Z\nA. The surface energy per nucleon $(b_s) = -a_1 A^{2/3}.$\nB. The Coulomb contribution to the binding energy $b_c = -a_2 \\frac{Z(Z-1)}{A^{4/3}}.$\nC. The volume energy $b_v = a_3$ A\nD. Decrease in the binding energy is proportional to surface area.\nE. While estimating the surface energy, it is assumed that each nucleon interacts with 12 nucleons. $(a_1, a_2$ and $a_3$ are constants)"
     options:
@@ -214,66 +232,77 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-021"
+    topic: "jee/physics/mechanics/center-of-mass"
     difficulty: "medium"
     stem: "The momentum of a body is increased by 50. The percentage increase in the kinetic energy of the body is \\_\\_\\_\\_"
     answer: "125"
     explanation: "Answer: 125. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-022"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "The moment of inertia of a semicircular ring about an axis, passing through the center and perpendicular to the plane of ring, is $\\frac{1}{x}MR^2$, where $R$ is the radius and $M$ is the mass of the semicircular ring. The value of $x$ will be \\_\\_\\_\\_."
     answer: "1"
     explanation: "Answer: 1. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-023"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "An air bubble of diameter $6mm$ rises steadily through a solution of density $1750kgm^{-3}$ at the rate of $0.35cms^{-1}$. The co-efficient of viscosity of the solution (neglect density of air) is \\_\\_\\_\\_ Pas (given, $g = 10ms^{-2}$)."
     answer: "10"
     explanation: "Answer: 10. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-024"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "An organ pipe $40cm$ long is open at both ends. The speed of sound in air is $360ms^{-1}$. The frequency of the second harmonic is \\_\\_\\_\\_ Hz."
     answer: "900"
     explanation: "Answer: 900. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-025"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "An electric dipole of dipole moment is $6.0 \\times 10^{-6}Cm$ placed in a uniform electric field of $1.5 \\times 10^{3}NC^{-1}$ in such a way that dipole moment is along electric field. The work done in rotating dipole by $180^\\circ$ in this field will be \\_\\_\\_\\_ mJ."
     answer: "18"
     explanation: "Answer: 18. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-026"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "A current of $2A$ flows through a wire of cross-sectional area $25.0mm^{2}$. The number of free electrons in a cubic meter are $2.0 \\times 10^{28}$. The drift velocity of the electrons is \\_\\_\\_\\_ $\\times 10^{-6}ms^{-1}$ (given, charge on electron = $1.6 \\times 10^{-19}C$)."
     answer: "25"
     explanation: "Answer: 25. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-027"
+    topic: "jee/physics/electricity/magnetic-properties-of-matter"
     difficulty: "medium"
     stem: "The magnetic intensity at the centre of a long current carrying solenoid is found to be $1.6 \\times 10^3 Am^{-1}$. If the number of turns is 8 per cm, then the current flowing through the solenoid is \\_\\_\\_\\_ A."
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-028"
+    topic: "jee/physics/electricity/alternating-current"
     difficulty: "medium"
     stem: "An oscillating $LC$ circuit consists of a $75mH$ inductor and a $1.2\\mu F$ capacitor. If the maximum charge to the capacitor is $2.7\\mu C$. The maximum current in the circuit will be \\_\\_\\_\\_ mA."
     answer: "9"
     explanation: "Answer: 9. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-029"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "Two vertical parallel mirrors A and B are separated by 10 cm. A point object O is placed at a distance of 2cm from mirror A. The distance of the second nearest image behind mirror A from the mirror A is \\_\\_\\_\\_ cm.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p10_q3_1.png)"
     answer: "18"
     explanation: "Answer: 18. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-030"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "A nucleus with mass number 242 and binding energy per nucleon as $7.6MeV$ breaks into two fragment each with mass number 121. If each fragment nucleus has binding energy per nucleon as $8.1MeV$, the total gain in binding energy is \\_\\_\\_\\_ MeV."
     answer: "121"
     explanation: "Answer: 121. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-031"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "The correct order of electronegativity for given elements is"
     options:
@@ -285,6 +314,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-032"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "Given below are two statements: One is labelled as AssertionA and the other is labelled as ReasonR. AssertionA : Butan-1-ol has higher boiling point than ethoxyethane. ReasonR : Extensive hydrogen bonding leads to stronger association of molecules."
     options:
@@ -296,6 +326,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-033"
+    topic: "jee/chemistry/physical-chemistry/redox-reactions"
     difficulty: "medium"
     stem: "$2IO_3^- + xI^- + 12H^+ \\rightarrow 6I_2 + 6H_2$ What is the value of $x$?"
     options:
@@ -307,6 +338,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-034"
+    topic: "jee/chemistry/inorganic-chemistry/s-block-elements"
     difficulty: "medium"
     stem: "What is the purpose of adding gypsum to cement?"
     options:
@@ -318,6 +350,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-035"
+    topic: "jee/chemistry/inorganic-chemistry/s-block-elements"
     difficulty: "medium"
     stem: "Given below are two statements: Statement I: Lithium and Magnesium do not form superoxide Statement II: The ionic radius of $Li^{+}$ is larger than ionic radius of $Mg^{2+}$ In the light of the above statements, choose the most appropriate answer from the questions given below:"
     options:
@@ -329,6 +362,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-037"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "The reaction occurs in which of the given galvanic cell? $\\frac{1}{2}H_2(g) + AgCl(s) \\rightleftharpoons H^+(aq) + Cl^-(aq) + Ag(s)$"
     options:
@@ -340,6 +374,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-038"
+    topic: "jee/chemistry/physical-chemistry/surface-chemistry"
     difficulty: "medium"
     stem: "Which of the following represents the Freundlich adsorption isotherms?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p13_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p13_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p13_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p13_q1_4.png)"
     options:
@@ -351,6 +386,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-039"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "The water gas on reacting with cobalt as a catalyst forms"
     options:
@@ -362,6 +398,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-040"
+    topic: "jee/chemistry/inorganic-chemistry/isolation-of-elements"
     difficulty: "medium"
     stem: "Which of the following metals can be extracted through alkali leaching technique?"
     options:
@@ -373,6 +410,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-041"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "Which halogen is known to cause the reaction given below?"
     options:
@@ -384,6 +422,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-042"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "In chromyl chloride, the number of d-electrons present on chromium is same as in (Given at no. of Ti : 22, V : 23, Cr : 24, Mn : 25, Fe : 26)"
     options:
@@ -395,6 +434,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-043"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "The correct order of spin only magnetic moments for the following complex ions is"
     options:
@@ -406,6 +446,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-044"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "Which of the following complex is octahedral, diamagnetic and the most stable?"
     options:
@@ -417,6 +458,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-045"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "Choose the halogen which is most reactive towards SN1 reaction in the given compounds (A, B, C & D)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p15_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p15_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p15_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p15_q1_4.png)"
     options:
@@ -428,6 +470,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-046"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "The major product formed in the following reaction is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p15_q2_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p15_q2_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p15_q2_3.png)"
     options:
@@ -438,18 +481,8 @@ questions:
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
 
-  - slug: "jee-main-2023-04-08-s1-047"
-    difficulty: "medium"
-    stem: "Match List I with List II : List I (Reagents used) List II (Compound with Functional group detected) A. Alkaline solution of copper sulphate and sodium citrate I. $HO-\\chemfig{C_12H_9(-[::60]CH_3)-}$ B. Neutral II. $\\chemfig{NH_2}$ C. Alkaline chloroform solution III. $\\chemfig{C_6H_5-CH-CHO}$ D. Potassium iodide and sodium hypochloride IV $\\chemfig{C_6H_5-CH-OH}$"
-    options:
-      A: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p16_q1_1.png)"
-      B: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p16_q1_2.png)"
-      C: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p16_q1_3.png)"
-      D: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p16_q1_4.png)"
-    answer: "B"
-    explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
-
   - slug: "jee-main-2023-04-08-s1-048"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "Match List I with List II: s reacted with reagents in List I to form products in List II products in List II. List I (Reagent) List II (Product)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p17_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p17_q1_2.png)"
     options:
@@ -461,6 +494,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-049"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "Sulphur (S) containing amino acids from the following are:"
     options:
@@ -472,6 +506,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-050"
+    topic: "jee/chemistry/organic-chemistry/chemistry-in-everyday-life"
     difficulty: "medium"
     stem: "List - I (Sweetener) \nA. Saccharin\nB. Aspartame\nC. Alitame\nD. Sucralose\nList - II (Property / Characteristic)\nI. First artificial sweetening agent\nII. Unstable at cooking temperature\nIII. High potency sweetener\nIV. Stable at cooking temperature"
     options:
@@ -483,66 +518,77 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-051"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "0.5g of an organic compound (X) with 60 carbon will produce $\\times 10^{-1}g$ of $CO_2$ on complete combustion."
     answer: "11"
     explanation: "Answer: 11. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-052"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "The number of following statement/s which is/are incorrect is \\_\\_\\_\\_ A) Line emission spectra are used to study the electronic structure\nB) The emission spectra of atoms in the gas phase show a continuous spread of wavelength from red to violet.\nC) An absorption spectrum is like the photographic negative of an emission spectrum\nD) The element helium was discovered in the sun by spectroscopic method"
     answer: "1"
     explanation: "Answer: 1. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-053"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "The number of following factors which affect the percent covalent character of the ionic bond is \\_\\_\\_\\_ A) Polarising power of cation\nB) Extent of distortion of anion\nC) Polarisability of the anion\nD) Polarising power of anion"
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-054"
+    topic: "jee/chemistry/physical-chemistry/gaseous-state"
     difficulty: "medium"
     stem: "Three bulbs are filled with CH4, CO2 and Ne as shown in the picture. The bulbs are connected through pipes of zero volume. When the stopcocks are opened and the temperature is kept constant throughout, the pressure of the system is found to be \\_\\_\\_\\_ atm. (Nearest integer).\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p19_q3_1.png)"
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-055"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "When a $60W$ electric heater is immersed in a gas for $100s$ in a constant volume container with adiabatic walls, the temperature of the gas rises by $5^\\circ C$. The heat capacity of the given gas is \\_\\_\\_\\_ $JK^{-1}$ (Nearest integer)"
     answer: "1200"
     explanation: "Answer: 1200. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-056"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "The titration curve of weak acid vs. strong base with phenolphthalein as indicator is shown below. The $K_{phenolphthalein} = 4 \\times 10^{-10}$ Given: $\\log 2 = 0.3$ The number of following statement/s which is/are correct about phenolphthalein is \\_\\_\\_\\_. A. It can be used as an indicator for the titration of weak acid with weak base. B. It begins to change colour at $pH = 8.4$ C. It is a weak organic base D. It is colourless in acidic medium\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p20_q1_1.png)"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-057"
+    topic: "jee/chemistry/organic-chemistry/hydrocarbons"
     difficulty: "medium"
     stem: "Molar mass of the hydrocarbon (X) which on ozonolysis consumes one mole of $O_3$ per mole of (X) and gives one mole each of ethanal and propanone is \\_\\_\\_\\_ $g\\ mol^{-1}$ (Molar mass of C : $12\\ g\\ mol^{-1}$, H : $1\\ g\\ mol^{-1}$)"
     answer: "70"
     explanation: "Answer: 70. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-058"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "The vapour pressure vs. temperature curve for a solution solvent system is shown below. The boiling point of the solvent is \\_\\_\\_\\_ °C.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-08-s1/p20_q3_1.png)"
     answer: "82"
     explanation: "Answer: 82. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-059"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "The number of given statement/s which is/are correct is \\_\\_\\_\\_ (A) The stronger the temperature dependence of the rate constant, the higher is the activation energy. (B) If a reaction has zero activation energy, its rate is independent of temperature. (C) The stronger the temperature dependence of the rate constant, the smaller is the activation energy. (D) If there is no corelation between the temperature and the rate constant then it means that the reaction has negative activation energy."
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-060"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "$XeF_4$ reacts with $SbF_5$ to form $[XeF_m]^{n+}[SbF_y]^{z-}$. $m+n+y+z=?$."
     answer: "11"
     explanation: "Answer: 11. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-061"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "Let $\\alpha, \\beta, \\gamma$ be the three roots of the equation $x^3 + bx + c = 0$ if $\\beta\\gamma = 1 = -\\alpha$ then $b^3 + 2c^3 - 3\\alpha^3 - 6\\beta^3 - 8\\gamma^3$ is equal to"
     options:
@@ -554,6 +600,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-062"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "If for $z = \\alpha + i\\beta$, $|z+2| = z + 4(1+i)$, then $\\alpha+\\beta$ and $\\alpha\\beta$ are the roots of the equation"
     options:
@@ -565,6 +612,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-063"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "The number of ways, in which 5 girls and 7 boys can be seated at a round table so that no two girls sit together is"
     options:
@@ -576,6 +624,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-064"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "The number of arrangements of the letters of the word \"INDEPENDENCE\" in which all the vowels always occur together is"
     options:
@@ -587,6 +636,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-065"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "Let $S_K = \\frac{1 + 2 + ... + K}{K}$ and $\\sum_{j=1}^{n} S_j^2 = \\frac{n}{A}(Bn^2 + Cn + D)$ where $A, B, C, D \\in \\mathbb{N}$ and $A$ has least value then"
     options:
@@ -598,6 +648,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-066"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "if the coefficients of three consecutive terms in the expansion of $(1 + x)^n$ are the ratio $1 : 5 : 20$ then the coefficient of the fourth term is"
     options:
@@ -609,6 +660,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-067"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "Let $C(\\alpha, \\beta)$ be the circumcentre of the triangle formed by the lines $4x + 3y = 69$, $4y - 3x = 17$, and $x + 7y = 61$. Then $(\\alpha - \\beta)^2 + \\alpha + \\beta$ is equal to"
     options:
@@ -620,6 +672,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-068"
+    topic: "jee/mathematics/coordinate-geometry/parabola"
     difficulty: "medium"
     stem: "Let $R$ be the focus of the parabola $y^2 = 20x$ and the line $y = mx + c$ intersect the parabola at two points $P$ and $Q$. Let the points $G(10, 10)$ be the centroid of the triangle $PQR$. If $c - m = 6$, then $PQ^2$ is"
     options:
@@ -629,17 +682,6 @@ questions:
       D: "346"
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
-
-  - slug: "jee-main-2023-04-08-s1-069"
-    difficulty: "medium"
-    stem: "$\\lim_{x \\to$ 0} $\\left(\\left(\\frac{1 - \\cos^2(3x)}{\\cos^3(4x)}\\right) \\left(\\frac{\\sin^3(4x)}{(\\log_e$ (2x + $1))^5}\\right)\\right)$ is equal to"
-    options:
-      A: "15"
-      B: "9"
-      C: "18"
-      D: "24"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-070"
     difficulty: "medium"
@@ -653,6 +695,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-071"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "Let the number of elements in sets A and B be five and two respectively. Then the number of subsets of A $\\times$ B each having at least 3 and at most 6 elements is"
     options:
@@ -664,6 +707,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-072"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let $P = \\begin{bmatrix} \\frac{\\sqrt{3}}{2} & \\frac{1}{2} \\\\ \\frac{1}{2} & \\frac{\\sqrt{3}}{2} \\\\ -\\frac{1}{2} & \\frac{1}{2} \\end{bmatrix}$, $A = \\begin{bmatrix} 1 & 1 \\\\ 0 & 1 \\end{bmatrix}$ and $Q = PAP^T$. If $P^T Q^{2007} P = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$ then $2a + b - 3c - 4d$ is equal to"
     options:
@@ -675,6 +719,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-073"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let $\\begin{bmatrix} 2 & 1 & 0 \\\\ 1 & 2 & -1 \\\\ 0 & -1 & 2 \\end{bmatrix}$. If $|adj(adj( adj 2A))| = (16)^n$, then $n$ is equal to"
     options:
@@ -686,6 +731,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-074"
+    topic: "jee/mathematics/trigonometry/inverse-trigonometric-functions"
     difficulty: "medium"
     stem: "Let $f(x) = \\frac{\\sin x + \\cos x - \\sqrt{2}}{\\sin x - \\cos x}$, $x \\in [0, \\pi] - \\left\\{ \\frac{\\pi}{4} \\right\\}$, then $f\\left(\\frac{7\\pi}{12}\\right) f''\\left(\\frac{7\\pi}{12}\\right)$ is equal to"
     options:
@@ -697,6 +743,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-075"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "Let $I(x) = \\int_{\\frac{x+1}{x(1+x e^x)^2}} dx, x > 0$. If $\\lim_{x \\to \\infty} I(x) = 0$ then $I(1)$ is equal to"
     options:
@@ -708,6 +755,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-076"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "The area of the region $\\{(x,y) : x^2 \\le y \\le 8 - x^2, y \\le 7\\}$ is"
     options:
@@ -719,6 +767,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-077"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If the points with position vectors $\\alpha \\hat{i} + 10 \\hat{j} + 13 \\hat{k}, 6 \\hat{i} + 11 \\hat{j} + 11 \\hat{k}, \\frac{9}{2} \\hat{i} + \\beta \\hat{j} - 8 \\hat{k}$ are collinear, then $(19\\alpha - 6\\beta)^2$ is equal to"
     options:
@@ -730,6 +779,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-078"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If the equation of the plane containing the line $x + 2y + 3z - 4 = 0 = 2x + y - z + 5$ and perpendicular to the plane $\\vec{r} = (\\hat{i} - \\hat{j}) + \\lambda(\\hat{i} + \\hat{j} + \\hat{k}) + \\mu(\\hat{i} - 2\\hat{j} + 3\\hat{k})$ is $ax + by + cz = 4$ then $(a - b + c)$ is equal to"
     options:
@@ -741,6 +791,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-079"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "The shortest distance between the lines $\\frac{x - 4}{4} = \\frac{y + 2}{5} = \\frac{z + 3}{3}$ and $\\frac{x - 1}{3} = \\frac{y - 3}{4} = \\frac{z - 4}{2}$ is"
     options:
@@ -752,6 +803,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-080"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "In a bolt factory, machines $A$, $B$ and $C$ manufacture respectively 20 and 50 of the total bolts. Of their output, 3, 4 and 2 percent are respectively defective bolts. A bolt is drawn at random from the product. If the bolt drawn is found the defective then the probability that it is manufactured by the machine $C$ is"
     options:
@@ -763,60 +815,70 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-081"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "The largest natural number $n$ such that $3n$ divides $66!$ is \\_\\_\\_\\_"
     answer: "31"
     explanation: "Answer: 31. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-082"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "Let $[t]$ denote the greatest integer $\\leq t$. If the constant term in the expansion of $\\left(3x^2 - \\frac{1}{2x^5}\\right)^7$ is $\\alpha$ then $[\\alpha]$ is equal to \\_\\_\\_\\_"
     answer: "1275"
     explanation: "Answer: 1275. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-083"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "Consider a circle $C_1: x^2 + y^2 - 4x - 2y = \\alpha - 5$. Let its mirror image in the line $y = 2x + 1$ be another circle $C_2: 5x^2 + 5y^2 - 10fx - 10gy + 36 = 0$. Let $r$ be the radius of $C_2$. Then $\\alpha + r$ is equal to \\_\\_\\_\\_"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-084"
+    topic: "jee/mathematics/algebra/statistics"
     difficulty: "medium"
     stem: "Let the mean and variance of 8 numbers $x, y, 10, 12, 6, 12, 4, 8$ be 9 and 9.25 respectively. If $x > y$, then $3x - 2y$ is equal to \\_\\_\\_\\_"
     answer: "25"
     explanation: "Answer: 25. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-085"
+    topic: "jee/mathematics/algebra/sets-and-relations"
     difficulty: "medium"
     stem: "Let $A = \\{0, 3, 4, 6, 7, 8, 9, 10\\}$ and $R$ be the relation defined on $A$ such that $R = \\{(x,y) \\in A \\times A : x - y \\text{ is odd positive integer or } x - y = 2\\}$. The minimum number of elements that must be added to the relation $R$, so that it is a symmetric relation, is equal to \\_\\_\\_\\_"
     answer: "19"
     explanation: "Answer: 19. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-086"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "If $a_\\alpha$ is the greatest term in the sequence $a_n = \\frac{n^3}{n^4 + 147}, n = 1, 2, ..., $, then $\\alpha$ is equal to \\_\\_\\_\\_"
     answer: "5"
     explanation: "Answer: 5. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-087"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "Let $[t]$ denote the greatest integer $\\leq t$. Then $\\frac{2}{\\pi} \\int_{\\frac{\\pi}{6}}^{\\frac{5\\pi}{6}} (8 [\\cosec x] - 5 [\\cot x]) dx$ is equal to \\_\\_\\_\\_"
     answer: "14"
     explanation: "Answer: 14. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-088"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "If the solution curve of the differential equation $(y - 2 \\log_e x) dx + (x \\log_e x^2) dy = 0, x > 1$ passes through the points $\\left(e, \\frac{4}{3}\\right)$ and $\\left(e^4, \\alpha\\right)$, then $\\alpha$ is equal to \\_\\_\\_\\_"
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-089"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $\\vec{a} = 6\\hat{i} + 9\\hat{j} + 12\\hat{k}$, $\\vec{b} = \\alpha\\hat{i} + 11\\hat{j} - 2\\hat{k}$ and $\\vec{c}$ be vectors such that $\\vec{a} \\times \\vec{c} = \\vec{a} \\times \\vec{b}$ if $\\vec{a} \\cdot \\vec{c} = -12$, and $\\vec{c} \\cdot (\\hat{i} - 2\\hat{j} + \\hat{k}) = 5$ then $\\vec{c} \\cdot (\\hat{i} + \\hat{j} + \\hat{k})$ is equal to \\_\\_\\_\\_"
     answer: "11"
     explanation: "Answer: 11. From JEE Main 2023 (8 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-08-s1-090"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $\\lambda_1, \\lambda_2$ be the values of $\\lambda$ for which the points $\\left(\\frac{5}{2}, 1, \\lambda\\right)$ and $(-2, 0, 1)$ are at equal distance from the plane $2x + 3y - 6z + 7$ if $\\lambda_1 > \\lambda_2$ then the distance of the point $(\\lambda_1 - \\lambda_2, \\lambda_2, \\lambda_1)$ from the line $\\frac{x - 5}{1} = \\frac{y - 1}{2} = \\frac{z + 7}{2}$ is \\_\\_\\_\\_"
     answer: "9"

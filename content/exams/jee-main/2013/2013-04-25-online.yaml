@@ -5,6 +5,7 @@ label: "25 Apr, Online"
 source: "AcadXL PDF of the JEE Main 2013 paper, 25 Apr (online), with its answer key. Left out: Q29 (its formula did not convert cleanly), Q55 (its formula did not convert cleanly), Q56 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2013-04-25-online-001"
+    topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
     stem: "A block is placed on a rough horizontal plane. A time dependent horizontal force $F = kt$ acts on the block, where $k$ is a positive constant. The acceleration - time graph of the block is :"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-002"
+    topic: "jee/physics/mechanics/motion-in-a-plane"
     difficulty: "medium"
     stem: "The maximum range of a bullet fired from a toy pistol mounted on a car at rest is $R_0 = 40 \\, \\mathrm{m}$. What will be the acute angle of inclination of the pistol for maximum range when the car is moving in the direction of firing with uniform velocity $v = 20 \\, \\mathrm{m/s}$ on a horizontal surface? ($g = 10 \\, \\mathrm{m/s^2}$)"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-003"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "A wind-powered generator converts wind energy into electrical energy. Assume that the generator converts a fixed fraction of the wind energy intercepted by its blades into electrical energy. For wind speed $v$, the electrical power output will be most likely proportional to"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-004"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A ring of mass $M$ and radius $R$ is rotating about its axis with angular velocity $\\omega$. Two identical bodies each of mass $m$ are now gently attached at the two ends of a diameter of the ring. Because of this, the kinetic energy loss will be :"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-005"
+    topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
     stem: "Two blocks of masses m and M are connected by means of a metal wire of cross-sectional area A passing over a frictionless fixed pulley as shown in the figure. The system is then released. If M = 2m, then the stress produced in the wire is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2013-04-25-online/p3_q1_1.png)"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-006"
+    topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
     stem: "In an experiment, a small steel ball falls through a liquid at a constant speed of 10 cm/s. If the steel ball is pulled upward with a force equal to twice its effective weight, how fast will it move upward?"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-007"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "A mass of 50 g of water in a closed vessel, with surroundings at a constant temperature takes 2 minutes to cool from 30°C to 25°C. A mass of 100 g of another liquid in an identical vessel with identical surroundings takes the same time to cool from 30°C to 25°C. The specific heat of the liquid is: (The water equivalent of the vessel is 30 g.)"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-008"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "A sample of gas expands from $V_1$ to $V_2$. In which of the following, the work done will be greatest?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2013-04-25-online/p4_q2_1.png)"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-009"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "In the isothermal expansion of 10 g of gas from volume $V$ to $2V$ the work done by the gas is 575 J. What is the root mean square speed of the molecules of the gas at that temperature?"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-010"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "A uniform cylinder of length L and mass M having cross-sectional area A is suspended, with its length vertical, from a fixed point by a massless spring, such that it is half submerged in a liquid of density σ at equilibrium position. When the cylinder is given a downward push and released, it starts oscillating vertically with a small amplitude. The time period T of the oscillations of the cylinder will be:"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-011"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "In a transverse wave the distance between a crest and neighbouring trough at the same instant is 4.0 cm and the distance between a crest and trough at the same place is 1.0 cm. The next crest appears at the same place after a time interval of 0.4 s. The maximum speed of the vibrating particles in the medium is:"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-012"
+    topic: "jee/physics/mechanics/vector-algebra"
     difficulty: "medium"
     stem: "The gravitational field in a region is given by: $\\vec{E} = (5N/kg)\\hat{i} + (12N/kg)\\hat{j}$ If the potential at the origin is taken to be zero, then the ratio of the potential at the points (12 m,0) and (0, 5 m) is:"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-013"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "The surface charge density of a thin charged disc of radius R is $\\sigma.$ The value of the electric field at the centre of the disc is $\\frac{\\sigma}{2\\varepsilon_0}.$ With respect to the field at the centre, the electric field along the axis at a distance R from the centre of the disc:"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-014"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "This question has Statement-1 and Statement-2. Of the four choices given after the Statements, choose the one that best describes the two Statements.\nStatement 1: No work is required to be done to move a test charge between any two points on an equipotential surface.\nStatement 2 : Electric lines of force at the equipotential surfaces are mutually perpendicular to each other."
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-015"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "A parallel plate capacitor having a separation between the plates d, plate area A and material with dielectric constant K has capacitance $C_0.$ Now one-third of the material is replaced by another material with dielectric constant 2K, so that effectively there are two capacitors one with area $\\frac{1}{3}A,$ dielectric constant 2K and another with area $\\frac{2}{3}A$ and dielectric constant K. If the capacitance of this new capacitor is C then $\\frac{C}{C_0}$ is"
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-016"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "Six equal resistances are connected between points P, Q and R as shown in figure. Then net resistance will be maximum between :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2013-04-25-online/p7_q1_1.png)"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-017"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "The earth's magnetic field lines resemble that of a dipole at the centre of the earth. If the magnetic moment of this dipole is close to $8 \\times 10^{22} \\mathrm{Am^2}$, the value of earth's magnetic field near the equator is close to (radius of the earth = $6.4 \\times 10^6$ m)"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-018"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "One of the two small circular coils, (none of them having any self - inductance) is suspended with a V-shaped copper wire, with plane horizontal. The other coil is placed just below the first one with plane horizontal. Both the coils are connected in series with a dc supply. The coils are found to attract each other with a force. Which one of the following statements is incorrect?"
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-019"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "A metal sample carrying a current along X-axis with density $J_x$ is subjected to a magnetic field $B_z$ (along z-axis). The electric field $E_y$ developed along Y-axis is directly proportional to $J_x$ as well as $B_z.$ The constant of proportionality has SI unit."
     options:
@@ -214,6 +233,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-020"
+    topic: "jee/physics/electricity/alternating-current"
     difficulty: "medium"
     stem: "A series LR circuit is connected to an ac source of frequency $\\omega$ and the inductive reactance is equal to 2R. A capacitance of capacitive reactance equal to R is added in series with L and R. The ratio of the new power factor to the old one is:"
     options:
@@ -225,6 +245,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-021"
+    topic: "jee/physics/electricity/alternating-current"
     difficulty: "medium"
     stem: "When resonance is produced in a series LCR circuit, then which of the following is not correct?"
     options:
@@ -236,6 +257,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-022"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "A printed page is pressed by a glass of water. The refractive index of the glass and water is 1.5 and 1.33, respectively. If the thickness of the bottom of glass is 1 cm and depth of water is 5 cm, how much the page will appear to be shifted if viewed from the top?"
     options:
@@ -247,6 +269,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-023"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "This question has Statement-1 and Statements2. Of the four choices given after the Statements, choose the one that best describes the two Statements.\nStatement-1: Out of radio waves and microwaves, the radio waves undergo more diffraction.\nStatement-2 : Radio waves have greater frequency compared to microwaves."
     options:
@@ -258,6 +281,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-024"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "The source that illuminates the double - slit in 'double - slit interference experiment' emits two distinct monochromatic waves of wavelength 500 nm and 600 nm, each of them producing its own pattern on the screen. At the central point of the pattern when path difference is zero, maxima of both the patterns coincide and the resulting interference pattern is most distinct at the region of zero path difference. But as one moves out of this central region, the two fringe systems are gradually out of step such that maximum due to on wavelength coincides with the minimum due to the other and the combined fringe system becomes completely indistinct. This may happen when path difference in nm is:"
     options:
@@ -269,6 +293,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-025"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "A thin glass plate of thickness is $\\frac{2500}{3}\\lambda (\\lambda$ is wavelength of light used) and refractive index $\\mu$ = 1.5 is inserted between one of the slits and the screen in Young's double slit experiment. At a point on the screen equidistant from the slits, the ratio of the intensities before and after the introduction of the glass plate is:"
     options:
@@ -280,6 +305,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-026"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "A copper ball of radius 1 cm and work function 4.47 eV is irradiated with ultraviolet radiation of wavelength 2500 $\\AA.$ The effect of irradiation results in the emission of electrons from the ball. Further the ball will acquire charge and due to this there will be a finite value of the potential on the ball. The charge acquired by the ball is:"
     options:
@@ -291,6 +317,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-027"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "In an experiment on photoelectric effect, a student plots stopping potential $V_0$ against reciprocal of the wavelength $\\lambda$ of the incident light for two different metals A and B. These are shown in the figure.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2013-04-25-online/p11_q1_1.png)"
     options:
@@ -302,6 +329,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-028"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "A $12.5\\mathrm{eV}$ electron beam is used to bombard gaseous hydrogen at room temperature. It will emit:"
     options:
@@ -324,6 +352,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-031"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "10 mL of 2(M) NaOH solution is added to 200 mL of 0.5 (M) of NaOH solution. What is the final concentration?"
     options:
@@ -335,6 +364,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-032"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "How many grams of methyl alcohol should be added to 10 litre tank of water to prevent its freezing at 268 K ? $(K_f$ for water is 1.86 K kg $mol^{-1})$"
     options:
@@ -346,6 +376,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-033"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "6 litres of an alkene require 27 litres of oxygen at constant temperature and pressure for complete combustion. The alkene is:"
     options:
@@ -357,6 +388,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-034"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "Given\n(A) n = 5, $m_\\ell$ = +1\n(B) n = 2, $\\ell$ = 1, $m_\\ell$ = -1, $m_s$ = -1/2\nThe maximum number of electron(s) in an atom that can have the quantum numbers as given in (A) and (B) are respectively:"
     options:
@@ -368,6 +400,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-035"
+    topic: "jee/chemistry/physical-chemistry/redox-reactions"
     difficulty: "medium"
     stem: "Which one of the following cannot function as an oxidising agent?"
     options:
@@ -379,6 +412,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-036"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "The catenation tendency of C, Si and Ge is in the order Ge < Si < C. The bond energies (in kJ $mol^{-1})$ of C - C, Si - Si and Ge - Ge bonds are respectively;"
     options:
@@ -390,6 +424,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-037"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "The structure of which of the following chloro species can be explained on the basis of $dsp^{2}$ hybridization?"
     options:
@@ -401,6 +436,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-038"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "The internuclear distances in O - O bonds for $O_{2}^{+}, O_{2}, O_{2}^{-}$ and $O_{2}^{2-}$ respectively are:"
     options:
@@ -412,6 +448,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-039"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "In which of the following sets, all the given species are isostuctural?"
     options:
@@ -423,6 +460,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-040"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "Which one of the following is the wrong assumption of kinetic theory of gases ?"
     options:
@@ -434,6 +472,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-041"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "Given that:\n(i) $\\Delta_fH^\\circ$ of $N_2O$ is $82\\ kJ\\ mol^{-1}$\n(ii) Bond energies of $N\\equiv N$, $N=N$, $O=O$ and $N=O$ are $946, 418, 498$ and $607\\ kJ\\ mol^{-1}$ respectively,\nThe resonance energy of $N_2O$ is :"
     options:
@@ -445,6 +484,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-042"
+    topic: "jee/chemistry/inorganic-chemistry/s-block-elements"
     difficulty: "medium"
     stem: "In which of the following exothermic reactions, the heat liberated per mole is the highest ?"
     options:
@@ -456,6 +496,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-043"
+    topic: "jee/chemistry/physical-chemistry/chemical-equilibrium"
     difficulty: "medium"
     stem: "The ratio $\\frac{K_p}{K_c}$ for the reaction $CO(g) + \\frac{1}{2}O_2(g) \\rightleftharpoons CO_2(g)$ is:"
     options:
@@ -467,6 +508,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-044"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "Which one of the following arrangements represents the correct order of the proton affinity of the given species:"
     options:
@@ -478,6 +520,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-045"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "What would be the pH of a solution obtained by mixing 5 g of acetic acid and 7.5 g of sodium acetate and making the volume equal to 500 mL?"
     options:
@@ -489,6 +532,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-046"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "Given\n(A)\n(B)\n(C)\n(D)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2013-04-25-online/p16_q3_1.png)"
     options:
@@ -500,6 +544,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-047"
+    topic: "jee/chemistry/physical-chemistry/solid-state"
     difficulty: "medium"
     stem: "Copper crystallises in fcc with a unit length of 361 pm. What is the radius of copper atom?"
     options:
@@ -511,6 +556,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-048"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "A solution of copper sulphate $(CuSO_4)$ is electrolysed for 10 minutes with a current of 1.5 amperes. The mass of copper deposited at the cathode (at. mass of Cu = 63u) is:"
     options:
@@ -522,6 +568,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-049"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "The Gibbs energy for the decomposition of $Al_2O_3$ at 500 C is as follows: $\\frac{2}{3}Al_2O_3 \\rightarrow \\frac{4}{3}Al + O_2, \\Delta_rG$ = +940 kJ $mol^{-1}.$ The potential difference needed for the electrolytic reduction of aluminium oxide at $500^\\circ$ C should be at least:"
     options:
@@ -533,6 +580,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-050"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "A radioactive isotope having a half - life period of 3 days was received after 12 days. If 3 g of the isotope is left in the container, what would be the initial mass of the isotope?"
     options:
@@ -544,6 +592,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-051"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "In which of the following octahedral complex species the magnitude of $\\Delta_0$ will be maximum?"
     options:
@@ -555,6 +604,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-052"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "In nucleophilic substitution reaction, order of halogens as incoming (attacking) nucleophile is: $I^- > Br^- > Cl^-.$ The order of halogens as departing nucleophile should be:"
     options:
@@ -566,6 +616,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-053"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "Which of the following reagent(s) used for the conversion?"
     options:
@@ -577,6 +628,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-054"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "Phenol on heating with $CHCl_3$ and NaOH gives salicylaldehyde. The reaction is called:"
     options:
@@ -588,6 +640,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-057"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "Carbylamine forms from aliphatic or aromatic primary amine via which of the following intermediates?"
     options:
@@ -599,6 +652,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-058"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "Among the following vitamins the one whose deficiency causes rickets (bone deficiency) is:"
     options:
@@ -610,6 +664,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-059"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "Bakelite is obtained from phenol by reacting with:"
     options:
@@ -621,6 +676,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-060"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "Which of the following statement is not correct?"
     options:
@@ -632,6 +688,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-061"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "If $p$ and $q$ are non-zero real numbers and $\\alpha^3 + \\beta^3 = -p, \\alpha\\beta = q$, then a quadratic equation whose roots are $\\frac{\\alpha^2}{\\beta}, \\frac{\\beta^2}{\\alpha}$ is:"
     options:
@@ -643,6 +700,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-062"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "Let $z$ satisfy $|z| = 1$ and $z = 1 - \\bar{z}$."
     options:
@@ -654,6 +712,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-063"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "5 - digit numbers are to be formed using $2,3,5,7,9$ without repeating the digits. If $p$ be the number of such numbers that exceed $20000$ and $q$ be the number of those that lie between $30000$ and $90000$, then $p : q$ is:"
     options:
@@ -665,6 +724,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-064"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "The value of $1^2 + 3^2 + 5^2 + \\cdots + 25^2$ is:"
     options:
@@ -676,6 +736,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-065"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "Given a sequence of 4 numbers, first three of which are in G.P. and the last three are in A.P. with common difference six. If first and last terms of this sequence are equal, then the last term is:"
     options:
@@ -687,6 +748,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-066"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "If for positive integers $r > 1$, $n > 2$, the coefficients of the $(3r)^{th}$ and $(r + 2)^{th}$ powers of $x$ in the expansion of $(1 + x)^{2n}$ are equal, then $n$ is equal to:"
     options:
@@ -698,6 +760,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-067"
+    topic: "jee/mathematics/algebra/sets-and-relations"
     difficulty: "medium"
     stem: "Let $A = \\{\\theta : \\sin(\\theta) = \\tan(\\theta)\\}$ and $B = \\{\\theta : \\cos(\\theta) = 1\\}$ be two sets. Then:"
     options:
@@ -709,6 +772,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-068"
+    topic: "jee/mathematics/trigonometry/inverse-trigonometric-functions"
     difficulty: "medium"
     stem: "Let $x \\in (0,1)$. The set of all $x$ such that $\\sin^{-1} x > \\cos^{-1} x$, is the interval:"
     options:
@@ -720,6 +784,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-069"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If the image of point P(2,3) in a line L is Q(4,5), then the image of point R(0,0) in the same line is:"
     options:
@@ -731,6 +796,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-070"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "If a circle of unit radius is divided into two parts by an arc of another circle subtending an angle 60° on the circumference of the first circle, then the radius of the arc is:"
     options:
@@ -742,6 +808,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-071"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Statement 1: The only circle having radius $\\sqrt{10}$ and a diameter along line $2x + y = 5$ is $x^2 + y^2 - 6x + 2y = 0$.\nStatement 2 : $2x + y = 5$ is a normal to the circle $x^2 + y^2 - 6x + 2y = 0$."
     options:
@@ -753,6 +820,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-072"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "A point on the ellipse, $4x^2 + 9y^2 = 36$, where the normal is parallel to the line, $4x - 2y - 5 = 0$, is:"
     options:
@@ -764,6 +832,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-073"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Consider the system of equations : $x + ay = 0, y + az = 0$ and $z + ax = 0$. Then the set of all real values of ' $a$ ' for which the system has a unique solution is:"
     options:
@@ -786,6 +855,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-075"
+    topic: "jee/mathematics/algebra/statistics"
     difficulty: "medium"
     stem: "In a set of $2n$ observations, half of them are equal to ' $a$ ' and the remaining half are equal to ' $-a$ '. If the standard deviation of all the observations is 2 ; then the value of $|a|$ is :"
     options:
@@ -797,6 +867,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-076"
+    topic: "jee/mathematics/coordinate-geometry/parabola"
     difficulty: "medium"
     stem: "A common tangent to the conics $x^2 = 6y$ and $2x^2 - 4y^2 = 9$ is:"
     options:
@@ -808,6 +879,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-077"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let $S = \\left\\{ \\begin{pmatrix} a_{11} & a_{12} \\\\ a_{21} & a_{22} \\end{pmatrix} : a_{ij} \\in \\{0,1,2\\}, a_{11} = a_{22}\\right\\}$ Then the number of non-singular matrices in the set $S$ is:"
     options:
@@ -819,6 +891,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-078"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Consider the function: $f(x) = \\lfloor x \\rfloor + |1 - x|, -1 \\leq x \\leq 3$ where $\\lfloor x \\rfloor$ is the greatest integer function. Statement 1: $f$ is not continuous at $x = 0, 1, 2$ and $3$"
     options:
@@ -830,6 +903,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-079"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "If an equation of a tangent to the curve $y = \\cos(x + y), -\\pi - 1 \\leq x \\leq 1 + \\pi$, is $x + 2y = k$, then $k$ is equal to:"
     options:
@@ -841,6 +915,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-080"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "Let $f(1) = -2$ and $f'(x) \\geq 4.2$ for $1 \\leq x \\leq 6$. The possible value of $f(6)$ lies in the interval:"
     options:
@@ -852,6 +927,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-081"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "A spherical balloon is being inflated at the rate of $35\\,\\mathrm{cc}/\\mathrm{min}$. The rate of increase in the surface area (in $\\mathrm{cm}^2/\\mathrm{min}$.) of the balloon when its diameter is $14\\ \\mathrm{cm}$, is:"
     options:
@@ -863,6 +939,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-082"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "If the integral $\\int \\frac{\\cos 8x + 1}{\\cot 2x - \\tan 2x}\\,dx = A \\cos 8x + k$ where $k$ is an arbitrary constant, then $A$ is equal to:"
     options:
@@ -874,6 +951,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-083"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "For $0 \\leq x \\leq \\frac{\\pi}{2}$, the value of $\\int_0^{\\sin^2 x} \\sin^{-1}(\\sqrt{t})\\,dt + \\int_0^{\\cos^2 x} \\cos^{-1}(\\sqrt{t})\\,dt$ equals:"
     options:
@@ -885,6 +963,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-084"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "Let $f: [-2,3] \\to [0,\\infty)$ be a continuous function such that $f(1 - x) = f(x)$ for all $x \\in [-2,3]$. If $R_1$ is the numerical value of the area of the region bounded by $y = f(x), x = -2, x = 3$ and the axis of $x$ and $R_2 = \\int_{-2}^{3} x f(x) dx$, then:"
     options:
@@ -896,6 +975,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-085"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "The equation of the curve passing through the origin and satisfying the differential equation $(1 + x^2) \\frac{dy}{dx} + 2xy = 4x^2$ is"
     options:
@@ -907,6 +987,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-086"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $\\vec{a} = 2\\hat{i} + \\hat{j} - 2\\hat{k}, \\vec{b} = \\hat{i} + \\hat{j}$. If $\\vec{c}$ is a vector such that $\\vec{a} \\cdot \\vec{c} = |\\vec{c}|, |\\vec{c} - \\vec{a}| = 2\\sqrt{2}$ and the angle between $\\vec{a} \\times \\vec{b}$ and $\\vec{c}$ is $30^\\circ$, then $|(\\vec{a} \\times \\vec{b}) \\times \\vec{c}|$ equals:"
     options:
@@ -918,6 +999,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-087"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "The equation of a plane through the line of intersection of the planes $x + 2y = 3, y - 2z + 1 = 0$, and perpendicular to the first plane is:"
     options:
@@ -929,6 +1011,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-088"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let $ABC$ be a triangle with vertices at points $A(2,3,5)$, $B(-1,3,2)$ and $C(\\lambda,5,\\mu)$ in three dimensional space. If the median through $A$ is equally inclined with the axes, then $(\\lambda,\\mu)$ is equal to:"
     options:
@@ -940,6 +1023,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-089"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "Let $A(-3,2)$ and $B(-2,1)$ be the vertices of a triangle $ABC$. If the centroid of this triangle lies on the line $3x+4y+2=0$, then the vertex $C$ lies on the line :"
     options:
@@ -951,6 +1035,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2013 (25 Apr, Online)."
 
   - slug: "jee-main-2013-04-25-online-090"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "If the events $A$ and $B$ are mutually exclusive events such that $P(A)=\\frac{3x+1}{3}$ and $P(B)=\\frac{1-x}{4}$, then the set of possible values of $x$ lies in the interval :"
     options:

@@ -5,6 +5,7 @@ label: "2 Sep, Shift 1"
 source: "AcadXL PDF of the JEE Main 2020 paper, 2 Sep Shift 1, with its answer key. Left out: Q14 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2020-09-02-s1-001"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "If speed $V$, area $A$ and force $F$ are chosen as fundamental units, then the dimension of Young's modulus will be:"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-002"
+    topic: "jee/physics/mechanics/motion-in-a-straight-line"
     difficulty: "medium"
     stem: "Train $A$ and train $B$ are running on parallel tracks in the opposite directions with speed of $36kmhour^{-1}$ and $72kmhour^{-1}$, respectively. A person is walking in train $A$ in the direction opposite to its motion with a speed of $1.8kmhour^{-1}$. Speed ($inms^{-1}$) of this person as observed from train $B$ will be close to: (take the distance between the tracks as negligible)"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-003"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A uniform cylinder of mass M and radius R is to be pulled over a step of height a (a < R) by applying a force F at its centre 'O' perpendicular to the plane through the axes of the cylinder on the edge of the step (see figure). The minimum value of F required is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-02-s1/p2_q1_1.png)"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-004"
+    topic: "jee/physics/mechanics/circular-motion"
     difficulty: "medium"
     stem: "A bead of mass m stays at point P (a, b) on a wire bent in the shape of a parabola $y = 4Cx^2$ and rotating with angular speed $\\omega$ (see figure). The value of $\\omega$ is (neglect friction)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-02-s1/p2_q2_1.png)"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-005"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "In a reactor, 2kg of U23592 fuel is fully used up in 30 days. The energy released fission is 200MeV. Given that the Avogadro number, N = 6.023 $\\times 10^{26}$ per kilo mole and 1eV = 1.6 $\\times 10^{-19}J.$ The power output of the reactor is close to:"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-006"
+    topic: "jee/physics/mechanics/center-of-mass"
     difficulty: "medium"
     stem: "A particle of mass m with an initial velocity $\\vec{u}$ collides perfectly elastically with a mass 3m at rest. It moves with a velocity $\\vec{v}$ after collision, then, v is given by"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-007"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "A cylindrical vessel containing a liquid is rotated about its axis so that the liquid rises at its sides as shown in the figure. The radius of vessel is $5cm$ and the angular speed of rotation is $\\omega rad s^{-1}$. The difference in the height, $h (in cm)$ of liquid at the Centre of vessel and at the sides of the vessel will be:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-02-s1/p4_q1_1.png)"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-008"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "Shown in the figure is rigid and uniform one meter long rod AB held in horizontal position by two strings tied to its ends and attached to the ceiling. The rod is off mass 'm' and has another weight of mass 2m hung at a distance of 75cm from A. The tension in the string at A is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-02-s1/p5_q1_1.png)"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-009"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "The mass density of a spherical galaxy varies as $\\frac{K}{r}$ over a large distance r from its center. In that region, a small star is in a circular orbit of radius R. Then the period of revolution,T depends on R as:"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-010"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "A gas mixture consists of 3 moles of oxygen and 5 moles of argon at temperature T. Assuming the gases to be ideal and the oxygen bond to be rigid, the total internal energy (in units of RT) of the mixture is:"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-011"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "Two identical strings X and Z made of same material have tension $T_X$ and $T_Z$ in then if their fundamental frequencies are 450Hz and 300Hz, respectively, then the ratio $T_X/T_Z$ is:"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-012"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "Consider four conducting materials copper, tungsten, mercury and aluminium with resistivity $\\rho_C, \\rho_T, \\rho_M$ and $\\rho_A$ respectively. Then:"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-013"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "A charged particle (mass m and charge q) moves along X axis with velocity $V_0.$ When it passes through the origin it enters a region having uniform electric field $\\vec{E} = -E\\hat{j}$ which extends upto x = d.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-02-s1/p7_q1_1.png)"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-015"
+    topic: "jee/physics/electricity/magnetic-properties-of-matter"
     difficulty: "medium"
     stem: "Magnetic materials used for making permanent magnets (P) and magnets in a transformer (T) have different properties of the following, which property best matches for the type of magnet required?"
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-016"
+    topic: "jee/physics/electricity/electromagnetic-waves"
     difficulty: "medium"
     stem: "A plane electromagnetic wave, has frequency of $2.0 \\times 10^{10}Hz$ and its energy density is $1.02 \\times 10^{-8}Jm^{-3}$ in vacuum. The amplitude of the magnetic field of the wave is close to $\\left(\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9 Nm^2C^{-2}\\right)$ and speed of light = $3 \\times 10^8 ms^{-1}$."
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-017"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "A spherical mirror is obtained as shown in the figure from a hollow glass sphere, if an object is positioned in front of the mirror, what will be the nature and magnification of the image of the object? (Figure down as schematic and not to scale)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-02-s1/p8_q3_1.png)"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-018"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "Interference fringes are observed on a screen by illuminating two thin slits 1mm apart with a light source $(\\lambda$ = 632.8nm). The distance between the screen and the slits is 100cm. If a bright fringe is observed on a screen at distance of 1.27mm from the central bright fringe, then the path difference between the waves, which are reaching this point from the slits is close to:"
     options:
@@ -203,6 +220,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-020"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "The least count of the main scale of a vernier calipers is 1mm. Its vernier scale is divided into 10 divisions and coincide with 9 divisions of the main scale. When jaws are touching each other, the 7th division of the vernier scale coincides with a division of the main scale and the zero of vernier scale is lying right side of the zero of the main scale. When this vernier is used to measure the length of the cylinder the zero of the vernier scale between 3.1cm and 3.2cm and 4th VSD coincides with the main scale division. The length of the cylinder is (VSD is vernier scale division)"
     options:
@@ -214,36 +232,42 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-021"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "A small block starts slipping down from a point B on an inclined plane AB, which is making an angle $\\theta$ with the horizontal section BC is smooth and the remaining section CA is rough with a coefficient of friction $\\mu.$ It is found that the block comes to rest as it reaches the bottom (point A) of the inclined plane. If BC = 2AC, the coefficient of friction is given by $\\mu = k\\tan\\theta.$ The value of k is ......\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-02-s1/p10_q1_1.png)"
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-022"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "An engine takes in 5 moles of air at $20\\degree$ C and 1atm, and compresses it adiabatically to $1/10^{th}$ of the original volume. Assuming air to be a diatomic ideal gas made up of rigid molecules, the change in its internal energy during this process comes out to be XkJ. The value of X to the nearest integer is:"
     answer: "46"
     explanation: "Answer: 46. From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-023"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "A $5\\mu$ F capacitor is charged fully by a 220V supply. It is then disconnected from the supply and is connected in series to another uncharged $2.5\\mu$ F capacitor. If the energy change during the charge redistribution is $\\frac{X}{100}$ J then value of X to the nearest integer is:"
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-024"
+    topic: "jee/physics/electricity/electromagnetic-induction"
     difficulty: "medium"
     stem: "A circular coil of radius 10cm is placed in a uniform magnetic field of 3.0 $\\times 10^{-5}$ T with its plane perpendicular to the field initially. It is rotated at constant angular speed about an axis along the diameter of coil and perpendicular to magnetic field so that it undergoes half of rotation in 0.2s. The maximum value of EMF induced (in $\\mu$ V) in the coil will be close to the integer...."
     answer: "15"
     explanation: "Answer: 15. From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-025"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "When radiation of wavelength $\\lambda$ is used to illuminate a metallic surface, the stopping potential is $V$. When the same surface is illuminated with radiation of wavelength $3\\lambda$, the stopping potential is $\\frac{V}{4}$. If the threshold wavelength for the metallic surface is $n\\lambda$ then value of $n$ will be :"
     answer: "9"
     explanation: "Answer: 9. From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-026"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "The figure that is not a direct manifestation of the quantum nature of atom is :"
     options:
@@ -255,6 +279,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-027"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "In general, the property (magnitudes only) that shows an opposite trend in comparison to other properties across a period is :"
     options:
@@ -266,6 +291,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-028"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "If $AB_4$ molecule is a polar molecule, a possible geometry of $AB_4$ is:"
     options:
@@ -277,6 +303,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-029"
+    topic: "jee/chemistry/physical-chemistry/gaseous-state"
     difficulty: "medium"
     stem: "Which one of the following graphs is not correct for ideal gas? $d = Density, P = Pressure, T = Temperature$\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-02-s1/p12_q2_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-02-s1/p12_q2_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-02-s1/p12_q2_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-02-s1/p12_q2_4.png)"
     options:
@@ -288,6 +315,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-030"
+    topic: "jee/chemistry/physical-chemistry/chemical-equilibrium"
     difficulty: "medium"
     stem: "An open beaker of water in equilibrium with water vapour is in a sealed container. When a few grams of glucose are added to the beaker of water, the rate at which water molecules:"
     options:
@@ -299,6 +327,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-031"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "For the following Assertion and Reason, the correct option is\nAssertion (A) : When $Cu^{2+}$ and sulphide ions are mixed, they react together extremely quickly to give a solid.\nReason (R) : The equilibrium constant of $Cu^{2+} (aq) + S^{2-} (aq) \\rightleftharpoons CuS (s)$ is high because the solubility product is low."
     options:
@@ -310,6 +339,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-032"
+    topic: "jee/chemistry/physical-chemistry/redox-reactions"
     difficulty: "medium"
     stem: "While titration dilute $HCl$ solution with aqueous $NaOH$, which of the following will not be required?"
     options:
@@ -321,6 +351,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-033"
+    topic: "jee/chemistry/inorganic-chemistry/s-block-elements"
     difficulty: "medium"
     stem: "The metal mainly used in devising photoelectric cells is:"
     options:
@@ -332,6 +363,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-034"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "On heating compound (A) gives a gas (B) which is constituent of air. This gas when treated with $H_2$ in the presence of a catalyst gives another gas (C) which is basic in nature. (A) should not be:"
     options:
@@ -343,6 +375,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-035"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "The IUPAC name for the following compound is :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-02-s1/p14_q1_1.png)"
     options:
@@ -354,6 +387,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-036"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "The increasing order of the following compounds towards HCN addition is :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-02-s1/p14_q2_1.png)"
     options:
@@ -365,6 +399,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-037"
+    topic: "jee/chemistry/organic-chemistry/practical-organic-chemistry"
     difficulty: "medium"
     stem: "In Carius method of estimation of halogen, 0.172g of an organic compound showed presence of 0.08g of bromine. Which of these is the correct structure of the compound?"
     options:
@@ -376,6 +411,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-038"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "The major product in the following reaction is :"
     options:
@@ -387,6 +423,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-039"
+    topic: "jee/chemistry/inorganic-chemistry/environmental-chemistry"
     difficulty: "medium"
     stem: "The statement that is not true about ozone is:"
     options:
@@ -398,6 +435,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-040"
+    topic: "jee/chemistry/physical-chemistry/surface-chemistry"
     difficulty: "medium"
     stem: "Which of the following is used for the preparation of colloids?"
     options:
@@ -409,6 +447,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-041"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "For octahedral $Mn(II)$ and tetrahedral $Ni(II)$ complexes, consider the following statements : (I) both the complexes can be high spin. (II) $Ni(II)$ complex can very rarely be of low spin. (III) with strong field ligands, $Mn(II)$ complexes can be low spin. (IV) aqueous solution of $Mn(II)$ ions is yellow in color."
     options:
@@ -420,6 +459,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-042"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "Consider that $d^6$ metal ion ($M^{2+}$) forms a complex with aqua ligands, and the spin only magnetic moment of the complex is 4.90 BM. The geometry and the crystal field stabilization energy of the complex is:"
     options:
@@ -431,6 +471,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-043"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "Which of the following compounds will show retention in configuration on nucleophile substitution by $OH^-$ ion?"
     options:
@@ -442,6 +483,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-044"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "The major aromatic product C in the following reaction sequence will be :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-02-s1/p18_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-02-s1/p18_q1_2.png)"
     options:
@@ -453,6 +495,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-045"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "Consider the following reactions : (i) Glucose + ROH $\\rightarrow_{dry HCl}$ Acetal $\\xrightarrow{z eq. of \\ (CH_3CO)_2O}$ acetyl derivative (ii) Glucose $\\xrightarrow{Ni/H_2}$ A $\\xrightarrow{y eq. of \\ (CH_3CO)_2O}$ acetyl derivative (iii) Glucose $\\xrightarrow{z eq. of \\ (CH_3CO)_2O}$ acetyl derivative 'x', 'y' and 'z' in these reactions are respectively."
     options:
@@ -464,36 +507,42 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-046"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "The internal energy change (in J) when 90g of water undergoes complete evaporation at 100°C is ............ (Given: $\\Delta H_{vap}$ for water at 373K = 41kJ/mol, R = 8.314JK$^{-1}$mol$^{-1}$)"
     answer: "189494"
     explanation: "Answer: 189494. From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-047"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "The Gibbs energy change (in J) for the given reaction at $[Cu^{2+}] = [Sn^{2+}] = 1M$ and 298K is: $Cu(s) + Sn^{2+}(aq.) \\rightarrow Cu^{2+}(aq.) + Sn(s)$; ($E^0_{Sn^{2+}|Sn} = -0.16V, E^0_{Cu^{2+}|Cu} = 0.34V, Take F = 96500Cmol^{-1}$)"
     answer: "96500"
     explanation: "Answer: 96500. From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-048"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "The number of chiral carbons present in the molecule given below is............\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-09-02-s1/p19_q2_1.png)"
     answer: "5"
     explanation: "Answer: 5. From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-049"
+    topic: "jee/chemistry/physical-chemistry/surface-chemistry"
     difficulty: "medium"
     stem: "The mass of gas adsorbed, $x$, per unit mass of adsorbate, $m$, was measured at various pressures, $p$. A graph between $\\log \\frac{x}{m}$ and $\\log p$ gives a straight line with slope equal to 2 and the intercept equal to 0.4771. The value of $\\frac{x}{m}$ at a pressure of 4atm is: (Given $\\log 3 = 0.4771$)"
     answer: "48"
     explanation: "Answer: 48. From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-050"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "The oxidation states of iron atoms in compounds (A), (B) and (C), respectively, are $x$, $y$ and $z$. Then sum of $x$, $y$ and $z$ is ............ $Na_4[Fe(CN)_5(NOS)]_{(A)} Na_4[FeO_4]_{(B)} [Fe_2(CO)_9]_{(C)}$"
     answer: "6"
     explanation: "Answer: 6. From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-051"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "Let $\\alpha$ and $\\beta$ be the roots of the equation, $5x^2 + 6x - 2 = 0$. If $S_n = \\alpha^n + \\beta^n$, $n = 1, 2, 3, \\ldots$, then"
     options:
@@ -505,6 +554,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-052"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "The value of $\\left(\\frac{1+\\sin \\frac{2\\pi}{9} + i\\cos \\frac{2\\pi}{9}}{1+\\sin \\frac{2\\pi}{9} - i\\cos \\frac{2\\pi}{9}}\\right)^3$ is"
     options:
@@ -516,6 +566,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-053"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "If $|x| < 1$, $|y| < 1$ and $x \\ne 1$, then the sum to infinity of the following series $(x + y) + (x^2 + xy + y^2) + (x^3 + x^2y + xy^2 + y^3) + \\ldots$ is"
     options:
@@ -527,6 +578,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-054"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "The sum of the first three terms of $G.P$ is $S$ and their products is 27. Then all such $S$ lie in"
     options:
@@ -538,6 +590,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-055"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "Let $\\alpha > 0$, $\\beta > 0$ be such that $\\alpha^3 + \\beta^2 = 4$. If the maximum value of the term independent of $x$ in the binomial expansion of $\\left(\\alpha x^{\\frac{1}{9}} + \\beta x^{-\\frac{1}{6}}\\right)^{10}$ is $10k$, then $k$ is equal to"
     options:
@@ -549,6 +602,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-056"
+    topic: "jee/mathematics/coordinate-geometry/hyperbola"
     difficulty: "medium"
     stem: "A line parallel to the straight line $2x - y = 0$ is tangent to the hyperbola $\\frac{x^2}{4} - \\frac{y^2}{2} = 1$ at the point $(x_1, y_1)$. Then $x_1^2 + 5y_1^2$ is equal to"
     options:
@@ -560,6 +614,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-057"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "The contrapositive of the statement \"If I reach the station in time, then I will catch the train\" is"
     options:
@@ -571,6 +626,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-058"
+    topic: "jee/mathematics/algebra/statistics"
     difficulty: "medium"
     stem: "Let $X = \\{x \\in N : 1 \\le x \\le 17\\}$ and $Y = \\{ax + b : x \\in X \\text{ and } a, b \\in R, a > 0\\}$. If mean and variance of elements of $Y$ are 17 and 216 respectively then $a + b$ is equal to"
     options:
@@ -582,6 +638,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-059"
+    topic: "jee/mathematics/algebra/sets-and-relations"
     difficulty: "medium"
     stem: "If $R = \\{ (x,y) : x,y \\in Z, x^2 + 3y^2 \\leq 8 \\}$ is a relation on the set of integers $Z$, then the domain of $R^{-1}$ is"
     options:
@@ -593,6 +650,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-060"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let $A$ be a $2 \\times 2$ real matrix with entries from $\\{0,1\\}$ and $|A| \\neq 0$. Consider the following two statements; (P) If $A \\neq I_2$, then $|A| = -1$ (Q) If $|A| = 1$, then $tr(A) = 2$. Where $I_2$ denotes $2 \\times 2$ identity matrix and $tr(A)$ denotes the sum of the diagonal entries of $A$. Then"
     options:
@@ -604,6 +662,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-061"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let $S$ be the set of all $\\lambda \\in R$ for which the system of linear equations\n$2x - y + 2z = 2$\n$x - 2y + \\lambda z = -4$\n$x + \\lambda y + z = 4$.\nhas no solution. Then the set $S$"
     options:
@@ -615,6 +674,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-062"
+    topic: "jee/mathematics/trigonometry/inverse-trigonometric-functions"
     difficulty: "medium"
     stem: "The domain of the function $f(x) = \\sin^{-1} \\left( \\frac{|x| + 5}{x^2 + 1} \\right)$ is $(-\\infty, -a] \\cup [a, \\infty)$, then $a$ is equal to"
     options:
@@ -626,6 +686,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-063"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "If a function $f(x)$ defined by $f(x) = \\begin{cases} ae^x + be^{-x}, & -1 \\le x < 1 \\\\ cx^2, & 1 \\le x \\le 3 \\\\ ax^2 + 2cx, & 3 < x \\le 4 \\end{cases}$ be continuous for some $a, b, c \\in \\mathbb{R}$ and $f'(0) + f'(2) = e$, then the value of $a$ is"
     options:
@@ -637,6 +698,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-064"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Let $P(h, k)$ be a point on the curve $y = x^2 + 7x + 2$, nearest to the line, $y = 3x - 3$. Then the equation of the normal to the curve at $P$ is"
     options:
@@ -648,6 +710,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-065"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "If $p(x)$ be a polynomial of degree three that has a local maximum value 8 at $x = 1$ and a local minimum value 4 at $x = 2$ then $p(0)$ is equal to"
     options:
@@ -659,6 +722,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-066"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "If the tangent to the curve $y = x + \\sin y$ at a point $(a,b)$ is parallel to the line joining $\\left(0, \\frac{3}{2}\\right)$ and $\\left(\\frac{1}{2}, 2\\right)$, then"
     options:
@@ -670,6 +734,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-067"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "Area (in sq. units) of the region outside $\\frac{|x|}{2} + \\frac{|y|}{3} = 1$ and inside the ellipse $\\frac{x^2}{4} + \\frac{y^2}{9} = 1$ is"
     options:
@@ -681,6 +746,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-068"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "Let $y = y(x)$ be the solution of the differential equation, $\\frac{2+\\sin x}{y+1} \\cdot \\frac{dy}{dx} = -\\cos x$, $y > 0$, $y(0) = 1$. If $y(\\pi) = a$ and $\\frac{dy}{dx}$ at $x = \\pi$ is $b$, then the ordered pair $(a,b)$ is equal to"
     options:
@@ -692,6 +758,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-069"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "The plane passing through the points $(1,2,1)$, $(2,1,2)$ and parallel to the line, $2x = 3y$, $z = 1$ also passes through the point"
     options:
@@ -703,6 +770,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-070"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "Box 1 contains 30 cards numbered 1 to 30 and Box 2 contains 20 cards numbered 31 to 50. A box is selected at random and a card is drawn from it. The number on the card is found to be a non-prime number. The probability that the card was drawn from Box 1 is"
     options:
@@ -714,30 +782,35 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-071"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "If the letters of the word 'MOTHER' be permuted and all the words so formed (with or without meaning) be listed as in a dictionary, then the position of the word 'MOTHER' is....."
     answer: "309"
     explanation: "Answer: 309. From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-072"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "The numbers of integral values of $k$ for which the line, $3x + 4y = k$ intersects the circle, $x^2 + y^2 - 2x - 4y + 4 = 0$ at two distinct points is...."
     answer: "9"
     explanation: "Answer: 9. From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-073"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "If $\\lim_{x \\to 1} \\frac{x + x^2 + x^3 + ... + x^n - n}{x - 1} = 820, (n \\in N)$ then the value of $n$ is equal to...."
     answer: "40"
     explanation: "Answer: 40. From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-074"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "The integral $\\int_0^2 ||x - 1| - x| \\, dx$ is equal to"
     answer: "1.5"
     explanation: "Answer: 1.5. From JEE Main 2020 (2 Sep, Shift 1)."
 
   - slug: "jee-main-2020-09-02-s1-075"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $\\vec{a}, \\vec{b}$ and $\\vec{c}$ be three unit vectors such that $|\\vec{a} - \\vec{b}|^2 + |\\vec{a} - \\vec{c}|^2 = 8$. Then $|\\vec{a} + 2\\vec{b}|^2 + |\\vec{a} + 2\\vec{c}|^2$ is equal to"
     answer: "2"

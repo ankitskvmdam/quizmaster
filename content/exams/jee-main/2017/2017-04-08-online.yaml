@@ -5,6 +5,7 @@ label: "8 Apr, Online"
 source: "AcadXL PDF of the JEE Main 2017 paper, 8 Apr (online), with its answer key. Left out: Q45 (its formula did not convert cleanly), Q56 (its picture options could not be separated), Q57 (its formula did not convert cleanly), Q65 (its formula did not convert cleanly), Q82 (its formula did not convert cleanly), Q83 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2017-04-08-online-001"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "Time (T), velocity (C) and angular momentum (h) are chosen as fundamental quantities instead of mass, length and time. In terms of these, the dimensions of mass would be:"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-002"
+    topic: "jee/physics/mechanics/motion-in-a-straight-line"
     difficulty: "medium"
     stem: "Which graph corresponds to an object moving with a constant negative acceleration and a positive velocity?"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-003"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "An object is dropped from a height $h$ from the ground. Every time it hits the ground it loses 50 of its kinetic energy. The total distance covered as $t \\to \\infty$ is:"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-004"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "In a physical balance working on the principle of moments, when $5mg$ weight is placed on the left pan, the beam becomes horizontal. Both the empty pans of the balance are of equal mass. Which of the following statements is correct?"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-005"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "Moment of inertia of an equilateral triangular lamina $ABC$, about the axis passing through its centre $O$ and perpendicular to its plane is $I_0$ as shown in the figure. A cavity $DEF$ is cut out from the lamina, where $D, E, F$ are the mid points of the sides. Moment of inertia of the remaining part of lamina about the same axis is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p3_q1_1.png)"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-006"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A uniform disc of radius R and mass M is free to rotate only about its axis. A string is wrapped over its rim and a body of mass m is tied to the free end of the string as shown in the figure. The body is released from rest. Then the acceleration of the body is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p4_q1_1.png)"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-007"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "If the Earth has no rotational motion, the weight of a person on the equator is W. Determine the speed with which the earth would have to rotate about its axis so that the person at the equator will weigh $\\frac{3}{4}W.$ The radius of the Earth is 6400km and g = $10ms^{-2}$"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-008"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "In an experiment, a sphere of aluminium of mass 0.20kg is heated up to 150°C . Immediately, it is put into water of volume 150ccat 27°C kept in a calorimeter of water equivalent to0.025kg . The final temperature of the system is 40°C . The specific heat of the aluminium is(take 4.2Joule = 1calorie )"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-009"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "A compressive force, F is applied at the two ends of a long thin steel rod. It is heated, simultaneously, such that its temperature increases by ΔT . The net change in its length is zero. Let l be the length of the rod, A its area of cross-section, Y its Young's modulus, and α its coefficient of linear expansion."
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-010"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "An engine operates by taking $n$ moles of an ideal gas through the cycle $ABCD A$ shown in figure. The thermal efficiency of the engine is: (Take $C_v = 1.5 R$, where $R$ is gas constant)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p6_q1_1.png)"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-011"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "An ideal gas has molecules with 5 degrees of freedom. The ratio of specific heats at constant pressure ($C_p$) and at constant volume ($C_V$) is:"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-012"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "A $1kg$ block attached to a spring vibrates with a frequency of $1Hz$ on a frictionless horizontal table. Two springs identical to the original spring are attached in parallel to an $8kg$ block placed on the same table. So, the frequency of vibration of the $8kg$ block is"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-013"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "The ratio of maximum acceleration to maximum velocity in a simple harmonic motion is $10s^{-1}$. At, $t = 0$ the displacement is $5m$. What is the maximum acceleration? The initial phase is $\\frac{\\pi}{4}$."
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-014"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "Two wires $W_1$ and $W_2$ have the same radius $r$ and respective, densities $\\rho_1$ and $\\rho_2$, such that $\\rho_2 = 4\\rho_1$. They are joined together at the point $O$, as shown in the figure. The combination is used as a sonometer wire and kept under tension $T$. The point $O$ is midway between the two bridges. When a stationary wave is set up in the composite wire, the joint is found to be a node. The ratio of the number of antinodes formed in $W_1$ to $W_2$ is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p7_q3_1.png)"
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-015"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "The energy stored in the electric field produced by a metal sphere is 4.5J. If the sphere contains $4\\mu$ C charge, its radius will be: [Take : $\\frac{1}{4\\pi\\epsilon_0} = 9 \\times 10^9 Nm^2C^{-2}]$"
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-016"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "There is a uniform electrostatic field in a region. The potential at various points on a small sphere centred at P, in the region, is found to vary between the limits 589.0V to 589.8V. What is the potential at a point on the sphere whose radius vector makes an angle of $60\\degree$ with the direction of the field?"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-017"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "A potentiometer PQ is set up to compare two resistances, as shown in the figure. The ammeter A in the circuit reads 1.0A when the two-way key K3 is open. The balance point is at a length l1cm from P when the two-way key K3 is plugged in between 2 and 1, while the balance point is at a length l2cm from P when the key K3 is plugged in between 3 and 1. The ratio of two resistances R1/R2, is found to be\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p9_q1_1.png)"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-018"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "A 9V battery with an internal resistance of $0.5\\Omega$ is connected across an infinite network, as shown in the figure. All ammeters $A_1, A_2, A_3$ and voltmeter V are ideal. Choose the correct statement.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p10_q1_1.png)"
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-019"
+    topic: "jee/physics/mechanics/vector-algebra"
     difficulty: "medium"
     stem: "In a certain region static electric and magnetic fields exist. The magnetic field is given by $\\vec{B} = B_0 (\\hat{i} + 2\\hat{j} - 4\\hat{k}).$ If a test charge moving with a velocity $\\vec{v} = v_0 (3\\hat{i} - \\hat{j} + 2\\hat{k})$ experiences no force in that region, then the electric field in the region, in SI units, is:"
     options:
@@ -214,6 +233,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-020"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "A magnetic dipole in a uniform magnetic field has: (Take zero potential energy when magnetic dipole is perpendicular to magnetic field)"
     options:
@@ -225,6 +245,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-021"
+    topic: "jee/physics/electricity/electromagnetic-induction"
     difficulty: "medium"
     stem: "A small circular loop of wire of radius $a$ is located at the centre of a much larger circular wire loop of radius $b$. The two loops are in the same plane. The outer loop of radius $b$ carries an alternating current $I = I_0 \\cos(\\omega t)$. The emf induced in the smaller inner loop is nearly:"
     options:
@@ -236,6 +257,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-022"
+    topic: "jee/physics/electricity/electromagnetic-waves"
     difficulty: "medium"
     stem: "Magnetic field in a plane electromagnetic wave is given by, $\\vec{B} = B_0 \\sin(kx + \\omega t) \\hat{j} T$. Expression for corresponding electric field will be: (Where $c$ is speed of light)"
     options:
@@ -247,6 +269,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-023"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "Let the refractive index of a denser medium with respect to rarer medium be $n_{12}$ and its critical angle be $\\theta_C$. At an angle of incidence $A$ when light is travelling from denser medium to rarer medium, a part of the light is reflected and the rest is refracted and the angle between reflected and refracted rays is $90^\\circ$. Angle $A$ is given by"
     options:
@@ -258,6 +281,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-024"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "A single slit of width b is illuminated by a coherent monochromatic light of wavelength $\\lambda.$ If the second and fourth minima in the diffraction pattern at a distance 1cm from the slit are at 3cm and 6cm respectively from the central maximum, what is the width of the central maximum? (i.e. distance between first minimum on either side of the central maximum)"
     options:
@@ -269,6 +293,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-025"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "The maximum velocity of the photoelectrons emitted from the surface is v when light of frequency n falls on a metal surface. If the incident frequency is increased to 3n, the maximum velocity of the ejected photoelectrons will be:"
     options:
@@ -280,6 +305,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-026"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "According to Bohr's theory, the time averaged magnetic field at the centre (i.e., nucleus) of a hydrogen atom due to the motion of electrons in the $n^{th}$ orbit is proportional to: (n = principal quantum number)"
     options:
@@ -291,6 +317,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-027"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "Two deuterons undergo nuclear fusion to form a Helium nucleus. The energy released in this process is (given binding energy per nucleon for deuteron=1.1MeV and for helium=7.0MeV)"
     options:
@@ -302,6 +329,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-028"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "The conductivity of a semiconductor sample having electron concentration of $5 \\times 10^{18}electrons m^{-3}$, hole concentration of $5 \\times 10^{19}holes m^{-3}$, electron mobility of $2.0m^2 V^{-1} s^{-1}$ and hole mobility of $0.01m^2 V^{-1} s^{-1}$ is"
     options:
@@ -313,6 +341,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-029"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "The $V - I$ characteristic of a diode is shown in the figure. The ratio of forward to reverse bias resistance is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p13_q2_1.png)"
     options:
@@ -335,6 +364,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-031"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "Excess of $NaOH(aq)$ was added to $100mL$ of $FeCl_3(aq)$ resulting into $2.14g$ of $Fe(OH)_3$. The molarity of $FeCl_3(aq)$ is:"
     options:
@@ -346,6 +376,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-032"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "If the shortest wavelength in Lyman series of hydrogen atom is $A$, then the longest wavelength in Paschen series of $He^+$ is"
     options:
@@ -357,6 +388,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-033"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "$sp^3d^2$ hybridization is not displayed by"
     options:
@@ -368,6 +400,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-034"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "Which of the following is paramagnetic?"
     options:
@@ -379,6 +412,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-035"
+    topic: "jee/chemistry/physical-chemistry/gaseous-state"
     difficulty: "medium"
     stem: "Among the following, the incorrect statement is:"
     options:
@@ -390,6 +424,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-036"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "For a reaction, A(g) $\\rightarrow$ A(l); $\\Delta$ H = -3RT. The correct statement for the reaction is"
     options:
@@ -401,6 +436,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-037"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "The enthalpy change on freezing of 1mol of water at 5°C to ice at −5°C is: (Given $\\Delta f_{us}H = 6kJmol^{-1}$ at 0°C, $C_p(H_2O,l) = 75.3Jmol^{-1}K^{-1}$, $C_p(H_2O,s) = 36.8Jmol^{-1}K^{-1}$)"
     options:
@@ -412,6 +448,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-038"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "Addition of sodium hydroxide solution to a weak acid (HA) results in a buffer of pH 6. If ionization constant of HA is $10^{-5}$, the ratio of salt to acid concentration in the buffer solution will be:"
     options:
@@ -423,6 +460,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-039"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "The pair of compounds having metals in their highest oxidation state is:"
     options:
@@ -434,6 +472,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-040"
+    topic: "jee/chemistry/inorganic-chemistry/hydrogen"
     difficulty: "medium"
     stem: "In which of the following reactions, hydrogen peroxide acts as an oxidizing agent?"
     options:
@@ -445,6 +484,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-041"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "Consider the following ionization enthalpies of two elements 'A' and 'B'."
     options:
@@ -456,6 +496,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-042"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "A metal M reacts with nitrogen gas to afford M$_{3}$N, M$_{3}$N on heating at high temperature gives back M and on reaction with water produces a gas B. Gas B reacts with an aqueous solution of CuSO$_{4}$ to form a deep blue compound. M and B respectively are"
     options:
@@ -467,6 +508,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-043"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "The IUPAC name of the following compound is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p18_q1_1.png)"
     options:
@@ -478,6 +520,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-044"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "Which of the following statements is not true about partition chromatography?"
     options:
@@ -489,6 +532,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-046"
+    topic: "jee/chemistry/inorganic-chemistry/environmental-chemistry"
     difficulty: "medium"
     stem: "Identify the pollutant gases largely responsible for the discoloured and lustreless nature of marble of the Taj Mahal."
     options:
@@ -500,6 +544,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-047"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "5g of $Na_2SO_4$ was dissolved in x g of $H_2O$ . The change in freezing point was found to be $3.82^\\circ$ C . If $Na_2SO_4$ is 81.5 ionised, the value of x ( $K_f$ for water = $1.86^\\circ Ckgmol^{-1}$ ) is approximately: (molar mass of S = $32gmol^{-1}$ and that of Na = $23gmol^{-1}$ )"
     options:
@@ -511,6 +556,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-048"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "What is the standard reduction potential $(E^o)$ for $Fe^{3+} \\rightarrow$ Fe?"
     options:
@@ -522,6 +568,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-049"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "Consider the following standard electrode potentials ($E^o$ in volts) in aqueous solution:\nElement | $M^{3+}/M$ | $M^+/M$\nAl | $-1.66$ | $+0.55$\nTl | $+1.26$ | $-0.34$\nBased on these data, which of the following statements is correct?"
     options:
@@ -533,6 +580,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-050"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "The rate of a reaction A doubles on increasing the temperature from $300\\ K$ to $310\\ K$. By how much, the temperature of reaction B should be increased from $300\\ K$ so that rate doubles if activation energy of the reaction B is twice to that of reaction A."
     options:
@@ -544,6 +592,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-051"
+    topic: "jee/chemistry/physical-chemistry/surface-chemistry"
     difficulty: "medium"
     stem: "Among the following, the correct statement is:"
     options:
@@ -555,6 +604,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-052"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "The number of $S = O$ and $S - OH$ bonds present in peroxodisulphuric acid and pyrosulphuric acid respectively are:"
     options:
@@ -566,6 +616,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-053"
+    topic: "jee/chemistry/inorganic-chemistry/salt-analysis"
     difficulty: "medium"
     stem: "A solution containing a period−IV cation gives a precipitate on passing $H_2S$. A solution of this precipitate in dil. $HCl$ produces a white precipitate with $NaOH$ solution and bluish-white precipitate with basic potassium ferrocyanide. The cation is:"
     options:
@@ -577,6 +628,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-054"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "The major product of the following reaction is:"
     options:
@@ -588,6 +640,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-055"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "The major product of the following reaction is: $\\ce{CH3CH(CH2)CH(CH2)CH2CH3} \\xrightarrow[KOH, CH3OH]{Heat} $\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p22_q1_1.png)"
     options:
@@ -599,6 +652,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-058"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "A mixture containing the following four compounds is extracted with 1MHCl. The compound that goes to aqueous layer is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p24_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p24_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p24_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-08-online/p24_q1_4.png)"
     options:
@@ -610,6 +664,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-059"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "Among the following, the essential amino acid is:"
     options:
@@ -621,6 +676,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-060"
+    topic: "jee/chemistry/organic-chemistry/chemistry-in-everyday-life"
     difficulty: "medium"
     stem: "The reason for \"drug induced poisoning\" is:"
     options:
@@ -632,6 +688,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-061"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "Let $p(x)$ be a quadratic polynomial such that $p(0) = 1$. If $p(x)$ leaves remainder 4 when divided by $x - 1$ and it leaves remainder 6 when divided by $x + 1$ then:"
     options:
@@ -643,6 +700,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-062"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "Let $z \\in C$, the set of complex numbers. Then the equation, $2 |z + 3i| - |z - i| = 0$ represents:"
     options:
@@ -654,6 +712,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-063"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "If all the words, with or without meaning, are written using the letters of the word QUEEN and are arranged as in English dictionary, then the position of the word QUEEN is:"
     options:
@@ -665,6 +724,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-064"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "If the sum of the first $n$ terms of the series $\\sqrt{3} + \\sqrt{75} + \\sqrt{243} + \\sqrt{507} + \\ldots$ is $435\\sqrt{3}$, then $n$ equals:"
     options:
@@ -676,6 +736,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-066"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "If $ (27)^{999} $ is divided by 7, then the remainder is"
     options:
@@ -687,6 +748,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-067"
+    topic: "jee/mathematics/coordinate-geometry/hyperbola"
     difficulty: "medium"
     stem: "The locus of the point of intersection of the straight lines, $tx - 2y - 3t = 0$ and $x - 2ty + 3 = 0$ ($t \\in R$), is:"
     options:
@@ -698,6 +760,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-068"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "If a point $P(0, -2)$ and $Q$ is any point on the circle, $x^2 + y^2 - 5x - y + 5 = 0$, then the maximum value of $(PQ)^2$ is"
     options:
@@ -709,6 +772,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-069"
+    topic: "jee/mathematics/coordinate-geometry/parabola"
     difficulty: "medium"
     stem: "If the common tangents to the parabola, $x^2 = 4y$ and the circle, $x^2 + y^2 = 4$ intersect at the point $P$, then the distance of $P$ from the origin (units), is:"
     options:
@@ -720,6 +784,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-070"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "If two parallel chords of a circle, having diameter 4 units, lie on the opposite sides of the center and subtend angles $\\cos^{-1}\\left(\\frac{1}{7}\\right)$ and $\\sec^{-1}(7)$ at the center respectively, then the distance between these chords is:"
     options:
@@ -731,6 +796,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-071"
+    topic: "jee/mathematics/coordinate-geometry/ellipse"
     difficulty: "medium"
     stem: "Consider an ellipse, whose center is at the origin and its major axis is along the x-axis. If its eccentricity is $\\frac{3}{5}$ and the distance between its foci is 6, then the area (in sq. units) of the quadrilateral inscribed in the ellipse, with the vertices as the vertices of the ellipse, is:"
     options:
@@ -742,6 +808,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-072"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "$\\lim_{x \\to 3} \\frac{\\sqrt{3x - 3}}{\\sqrt{2x - 4} - \\sqrt{2}}$ is equal to"
     options:
@@ -764,6 +831,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-074"
+    topic: "jee/mathematics/algebra/statistics"
     difficulty: "medium"
     stem: "The mean age of 25 teachers in a school is 40 years. A teacher retires at the age of 60 years and a new teacher is appointed in his place. If the mean age of the teachers in this school now is 39 years, then the age (in years) of the newly appointed teacher is"
     options:
@@ -775,6 +843,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-075"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let $A$ be any $3 \\times 3$ invertible matrix. Then which one of the following is not always true?"
     options:
@@ -786,6 +855,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-076"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "If $S = \\left\\{ x \\in [0, 2\\pi] : \\begin{bmatrix} 0 & \\cos x & -\\sin x \\\\ \\sin x & 0 & \\cos x \\\\ \\cos x & \\sin x & 0 \\end{bmatrix} = 0 \\right\\}$, then $\\sum_{x \\in S} \\tan\\left(\\frac{\\pi}{3} + x\\right)$ is equal to:"
     options:
@@ -797,6 +867,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-077"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "The number of real values of $\\lambda$ for which the system of linear equations, $2x + 4y - \\lambda z = 0$, $4x + \\lambda y + 2z = 0$ and $\\lambda x + 2y + 2z = 0$, has infinitely many solutions, is:"
     options:
@@ -808,6 +879,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-078"
+    topic: "jee/mathematics/trigonometry/inverse-trigonometric-functions"
     difficulty: "medium"
     stem: "The value of $\\tan^{-1} \\left[ \\frac{\\sqrt{1+x^2} + \\sqrt{1-x^2}}{\\sqrt{1+x^2} - \\sqrt{1-x^2}} \\right]$, $|x| < \\frac{1}{2}$, $x \\ne 0$, is equal to:"
     options:
@@ -819,6 +891,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-079"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "Let $f(x) = 2^{10}x + 1$ and $g(x) = 3^{10}x - 1$. If $(f \\circ g)(x) = x$, then $x$ is equal to:"
     options:
@@ -830,6 +903,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-080"
+    topic: "jee/mathematics/calculus/differentiation"
     difficulty: "medium"
     stem: "If $y = \\left[x + \\sqrt{x^2 - 1}\\right]^{15} + \\left[x - \\sqrt{x^2 - 1}\\right]^{15}$, then $\\left(x^2 - 1\\right)\\frac{d^2y}{dx^2} + x\\frac{dy}{dx}$ is equal to"
     options:
@@ -841,6 +915,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-081"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "The tangent at the point $(2, -2)$ to the curve, $x^2y^2 - 2x = 4(1 - y)$ does not pass through the point:"
     options:
@@ -852,6 +927,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-084"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "The area (in sq. units) of the smaller portion enclosed between the curves, $x^2 + y^2 = 4$ and $y^2 = 3x$, is:"
     options:
@@ -863,6 +939,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-085"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "The curve satisfying the differential equation, $ydx - (x + 3y^2)dy = 0$ and passing through the point (1, 1) also passes through the point"
     options:
@@ -874,6 +951,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-086"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "The area (in sq. units) of the parallelogram whose diagonals are along the vectors $8\\hat{i} - 6\\hat{j}$ and $3\\hat{i} + 4\\hat{j} - 12\\hat{k}$, is:"
     options:
@@ -885,6 +963,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-087"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "The line of intersection of the planes $\\vec{r} \\cdot (3\\hat{i} - \\hat{j} + \\hat{k}) = 1$ and $\\vec{r} \\cdot (\\hat{i} + 4\\hat{j} - 2\\hat{k}) = 2$, is,"
     options:
@@ -896,6 +975,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-088"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "The coordinates of the foot of the perpendicular from the point (1, −2, 1) on the plane containing the lines $\\frac{x + 1}{6} = \\frac{y - 1}{7} = \\frac{z - 3}{8}$ and $\\frac{x - 1}{3} = \\frac{y - 2}{5} = \\frac{z - 3}{7}$, is:"
     options:
@@ -907,6 +987,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-089"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "Three persons P, Q and R independently try to hit a target. If the probabilities of their hitting the target are $\\frac{3}{4}$, $\\frac{1}{2}$ and $\\frac{5}{8}$ respectively, then the probability that the target is hit by P or Q but not by R is:"
     options:
@@ -918,6 +999,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (8 Apr, Online)."
 
   - slug: "jee-main-2017-04-08-online-090"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "An unbiased coin is tossed eight times. The probability of obtaining at least one head and at least one tail is:"
     options:

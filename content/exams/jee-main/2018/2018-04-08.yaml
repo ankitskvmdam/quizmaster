@@ -5,6 +5,7 @@ label: "8 Apr"
 source: "AcadXL PDF of the JEE Main 2018 paper, 8 Apr, with its answer key. Left out: Q54 (its picture options could not be separated)."
 questions:
   - slug: "jee-main-2018-04-08-001"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "The density of a material, in the shape of a cube, is determined by measuring three sides of the cube and its mass. If the relative errors in measuring the mass and length are 1.5 and 1, respectively, the maximum error in determining the density is:"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-002"
+    topic: "jee/physics/mechanics/motion-in-a-straight-line"
     difficulty: "medium"
     stem: "All the graphs below are intended to represent the same motion. One of them does it incorrectly. Pick it up.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p2_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p2_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p2_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p2_q1_4.png)"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-003"
+    topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
     stem: "Two masses $m_1 = 5kg$ and $m_2 = 10kg$, connected by an inextensible string over a frictionless pulley, are moving as shown in the figure. The coefficient of friction of horizontal surface is 0.15. The minimum weight m that should be put on top of $m_2$ to stop the motion is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p3_q1_1.png)"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-004"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "A particle is moving in a circular path of radius $a$ under the action of an attractive potential $U = -\\frac{k}{2r^2}$."
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-005"
+    topic: "jee/physics/mechanics/center-of-mass"
     difficulty: "medium"
     stem: "The mass of a hydrogen molecule is $3.32 \\times 10^{-27}kg$. If $10^{23}$ hydrogen molecules strike, per second, a fixed wall of the area $2cm^2$ at an angle of $45^\\circ$ to the normal, and rebound elastically with a speed of $10^3ms^{-1}$, then the pressure on the wall is nearly:"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-006"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "It is found that if a neutron suffers an elastic collinear collision with a deuterium at rest, the fractional loss of its energy is $P_d$, while for its similar collision with a carbon nucleus at rest, the fractional loss of energy is $P_c$. The values of $P_d$ and $P_c$ are respectively"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-007"
+    topic: "jee/physics/mechanics/center-of-mass"
     difficulty: "medium"
     stem: "In a collinear collision, a particle with an initial speed $v_0$ strikes a stationary particle of the same mass. If the final total kinetic energy is 50 greater than the original kinetic energy, the magnitude of the relative velocity between the two particles, after the collision, is"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-008"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "From a uniform circular disc of radius R and mass 9M, a small disc of radius $\\frac{R}{3}$ is removed as shown in the figure. The moment of inertia of the remaining disc about an axis perpendicular to the plane of the disc and passing through centre of disc is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p5_q1_1.png)"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-009"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "Seven identical circular planar disks, each of mass M and radius R are welded symmetrically as shown. The moment of inertia of the arrangement about the axis normal to the plane and passing through the point P is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p5_q2_1.png)"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-010"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "A particle is moving with a uniform speed in a circular orbit of radius R in a central force inversely proportional to the $n^{th}$ power of R. If the period of rotation of the particle is T, then:"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-011"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "A solid sphere of radius r made of a soft material of bulk modulus K is surrounded by a liquid in a cylindrical container. A massless piston of area a floats on the surface of the liquid, covering entire cross-section of cylindrical container. When a mass m is placed on the surface of the piston to compress the liquid, the fractional decrement in the radius of the sphere $\\left( \\frac{dr}{r} \\right)$, is:"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-012"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "Two moles of an ideal monoatomic gas occupies a volume V at $27^\\circ C$. The gas expands adiabatically to a volume $2V$. Calculate (a) the final temperature of the gas and (b) change in its internal energy."
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-013"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "A silver atom in a solid oscillates in simple harmonic motion in some direction with a frequency of $10^{12}s^{-1}$. What is the force constant of the bonds connecting one atom with the other? (Mole wt. of silver, = $108gmol^{-1}$ and Avogadro number = $6.02 \\times 10^{23}$)"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-014"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "A granite rod of $60cm$ length is clamped at its middle point and is set into longitudinal vibrations. The density of granite is $2.7 \\times 10^{3}kgm^{-3}$ and its Young's modulus is $9.27 \\times 10^{10}Pa$. What will be the fundamental frequency of the longitudinal vibrations?"
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-015"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "Three concentric metal shells $A,B$ and $C$ of respective radii $a,b$ and $c(a < b < c)$ have surface charge densities $+\\sigma,-\\sigma$ and $+\\sigma$ respectively. The potential of shell $B$ is:"
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-016"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "A parallel plate capacitor of capacitance $90pF$ is connected to a battery of EMF $20V$. If a dielectric material of dielectric constant $K = \\frac{5}{3}$ is inserted between the plates, the magnitude of the induced charge will be:"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-017"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "In a potentiometer experiment, it is found that no current passes through the galvanometer when the terminals of the cell are connected across $52\\ cm$ of the potentiometer wire. If the cell is shunted by a resistance of $5\\Omega$, a balance is found when the cell is connected across $40\\ cm$ of the wire. Find the internal resistance of the cell."
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-018"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "On interchanging the resistances, the balance point of a meter bridge shifts to the left by $10cm$. The resistance of their series combination is $1k\\Omega$. How much was the resistance on the left slot before interchanging the resistances?"
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-019"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "Two batteries with e.m.f. 12V and 13V are connected in parallel across a load resistor of $10\\Omega.$ The internal resistance of the two batteries are $1\\Omega$ and $2\\Omega$ respectively. The voltage across the load lies between,"
     options:
@@ -214,6 +233,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-020"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "An electron, a proton and an alpha particle having the same kinetic energy are moving in circular orbits of radii $r_e$, $r_p$, $r_\\alpha$ respectively in a uniform magnetic field B. The relation between $r_e$, $r_p$, $r_\\alpha$ is:"
     options:
@@ -225,6 +245,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-021"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "The dipole moment of a circular loop carrying a current I, is m and the magnetic field at the centre of the loop is $B_1$. When the dipole moment is doubled by keeping the current constant, the magnetic field at the centre of the loop is $B_2$. The ratio $\\frac{B_1}{B_2}$ is:"
     options:
@@ -236,6 +257,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-022"
+    topic: "jee/physics/electricity/alternating-current"
     difficulty: "medium"
     stem: "In an A.C. circuit, the instantaneous e.m.f. and current are given by, $E = 100 \\sin 30t$, $I = 20 \\sin \\left( 30t - \\frac{\\pi}{4} \\right)$. In one cycle of A.C., the average power consumed by the circuit (in watt) and the watt-less current (in ampere) are, respectively:"
     options:
@@ -247,6 +269,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-023"
+    topic: "jee/physics/electricity/alternating-current"
     difficulty: "medium"
     stem: "For an RLC circuit driven with voltage of amplitude $v_m$ and frequency $\\omega_0 = \\frac{1}{\\sqrt{LC}}$ the current exhibits resonance. The quality factor, $Q$ is given by"
     options:
@@ -258,6 +281,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-024"
+    topic: "jee/physics/electricity/electromagnetic-waves"
     difficulty: "medium"
     stem: "An EM wave from air enters a medium. The electric fields are $\\vec{E}_1 = E_{01} \\hat{x} \\cos \\left[ 2\\pi v \\left( \\frac{z}{c} - t \\right) \\right]$ in air and $\\vec{E}_2 = E_{02} \\hat{x} \\cos \\left[ k (2z - ct) \\right]$ in medium, where the wave number k and frequency v refer to their values in the air. The medium is non-magnetic. If $\\varepsilon_{r1}$ and $\\varepsilon_{r2}$ refer to relative permittivities of air and medium respectively, which of the following options, is correct?"
     options:
@@ -269,6 +293,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-025"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "The angular width of the central maximum in a single slit diffraction pattern is 60°. The width of the slit is 1μm. The slit is illuminated by monochromatic plane waves. If another slit of the same width is made near it, Young's fringes can be observed on a screen placed at a distance 50cm from the slits. If the observed fringe width is 1cm, what is slit separation distance? (i.e., the distance between the centres of each slit.)"
     options:
@@ -280,6 +305,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-026"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "Unpolarized light of intensity I passes through an ideal polariser A. Another identical polariser B is placed behind A. The intensity of light beyond B is found to be I/2. Now another identical polariser C is placed between A and B. The intensity beyond B is now found to be I/8. The angle between polariser A and C is"
     options:
@@ -291,6 +317,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-027"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "If the series limit frequency of the Lyman series is $V_L,$ then the series limit frequency of the Pfund series is:"
     options:
@@ -302,6 +329,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-028"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "An electron from various excited states of hydrogen atom emit radiation to come to the ground state. Let $\\lambda_n$, $\\lambda_g$ be the de Broglie wavelength of the electron in the $n^{th}$ state and the ground state respectively. Let $\\lambda_n$ be the wavelength of the emitted photon in the transition from the $n^{th}$ state to the ground state. For large n, (A, B are constants)"
     options:
@@ -313,6 +341,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-029"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "The reading of the ammeter for a silicon diode in the given circuit is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p12_q2_1.png)"
     options:
@@ -335,6 +364,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-031"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "The ratio of mass percent of $C$ and $H$ of an organic compound ($C_XH_YO_Z$) is 6 : 1. If one molecule of the above compound ($C_XH_YO_Z$) contains half as much oxygen as required to burn one molecule of compound $C_XH_Y$ completely to $CO_2$ and $H_2O$. The empirical formula of the compound $C_XH_YO_Z$ is"
     options:
@@ -346,6 +376,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-032"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "Total number of lone pair of electrons in $I_3^-$ ion is:"
     options:
@@ -357,6 +388,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-033"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "Which of the following compounds contain(s) no covalent bond(s)?\n$KCl, PH_3, O_2, B_2H_6, H_2SO_4$"
     options:
@@ -368,6 +400,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-034"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "According to molecular orbital theory, which of the following molecule will not be available?"
     options:
@@ -379,6 +412,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-035"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "The combustion of benzene (l) gives CO2 (g) and H2O (l). Given that heat of combustion of benzene at constant volume is $-3263.9kJmol^{-1}$ at 25°C; the heat of combustion $(inkJmol^{-1})$ of benzene at constant pressure will be (R = $8.314JK^{-1}mol^{-1}).$"
     options:
@@ -390,6 +424,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-036"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "An aqueous solution contains 0.10MH2S and 0.20M HCl. If the equilibrium constant for the formation of $HS^-$ from H2S is 1.0 × $10^{-7}$ and that of $S^{2-}$ from $HS^-$ ions is 1.2 × $10^{-13},$ then, the concentration of $S^{2-}$ ions in the aqueous solution is:"
     options:
@@ -401,6 +436,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-037"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "Which of the following lines correctly show the temperature dependence of equilibrium constant K, for an exothermic reaction?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p15_q1_1.png)"
     options:
@@ -412,6 +448,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-038"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "Which of the following salts is the most basic in aqueous solution?"
     options:
@@ -423,6 +460,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-039"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "Which of the following are Lewis acids?"
     options:
@@ -434,6 +472,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-040"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "An aqueous solution contains an unknown concentration of $Ba^{2+}$. When 50mL of a 1M solution of $Na_2SO_4$ is added, $BaSO_4$ just begins to precipitate. The final volume is 500mL. The solubility product of $BaSO_4$ is $1 \\times 10^{-10}$. What is the original concentration of $Ba^{2+}$?"
     options:
@@ -445,6 +484,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-041"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "An alkali is titrated against acid with methyl orange as an indicator, which of the following is a correct combination?"
     options:
@@ -456,6 +496,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-042"
+    topic: "jee/chemistry/inorganic-chemistry/hydrogen"
     difficulty: "medium"
     stem: "Hydrogen peroxide oxidises $[Fe(CN)_6]^{4-}$ to $[Fe(CN)_6]^{3-}$ in acidic medium, but reduces $[Fe(CN)_6]^{3-}$ to $[Fe(CN)_6]^{4-}$ in alkaline medium. The other products formed are, respectively"
     options:
@@ -467,6 +508,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-043"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "When metal M is treated with NaOH, a white gelatinous precipitate X is obtained, which is soluble in excess of NaOH. Compound X when heated strongly gives an oxide which is used in chromatography as an adsorbent. The metal M is"
     options:
@@ -478,6 +520,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-044"
+    topic: "jee/chemistry/organic-chemistry/practical-organic-chemistry"
     difficulty: "medium"
     stem: "Which of the following compounds will be suitable for Kjeldahl's method for nitrogen estimation?"
     options:
@@ -489,6 +532,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-045"
+    topic: "jee/chemistry/organic-chemistry/hydrocarbons"
     difficulty: "medium"
     stem: "The trans-alkenes are formed by the reduction of alkynes with"
     options:
@@ -500,6 +544,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-046"
+    topic: "jee/chemistry/inorganic-chemistry/environmental-chemistry"
     difficulty: "medium"
     stem: "The recommended concentration of fluoride ion in drinking water is up to 1 ppm as fluoride ion is required to make teeth enamel harder by converting $[3Ca_3(PO_4)_2.Ca(OH)_2]$ to:"
     options:
@@ -511,6 +556,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-047"
+    topic: "jee/chemistry/physical-chemistry/solid-state"
     difficulty: "medium"
     stem: "Which type of 'defect' has the presence of cations in the interstitial sites?"
     options:
@@ -522,6 +568,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-048"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "For 1 molal aqueous solution of the following compounds, which one will show the highest freezing point?"
     options:
@@ -533,6 +580,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-049"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "How long (approximate) should water be electrolysed by passing through 100 amperes current so that the oxygen released can completely burn 27.66 g of diborane? (Atomic weight of B = 10.8 u)"
     options:
@@ -544,6 +592,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-050"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "At 518°C, the rate of decomposition of a sample of gaseous acetaldehyde, initially at a pressure of 363Torr was 1.00Torr $s^{-1}$ when 5 had reacted and 0.50Torr $s^{-1}$ when 33% had reacted. The order of the reaction is:"
     options:
@@ -555,6 +604,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-051"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "The compound that does not produce nitrogen gas by thermal decomposition is:"
     options:
@@ -566,6 +616,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-052"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "The oxidation states of Cr in $[Cr(H_2O)_6]Cl_3, [Cr(C_6H_6)]$ and $K_2[Cr(CN)_2(O_2)(O_2)(NH_3)],$ respectively, are:"
     options:
@@ -577,6 +628,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-053"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "Consider the following reaction and statements: $[Co(NH_3)_4Br_2]^+ + Br^- \\rightarrow [Co(NH_3)_3Br_3] + NH_3$ (i) Two isomers are produced if the reactant complex ion is a cis-isomer. (ii) Two isomers are produced if the reactant complex ion is a trans-isomer. (iii) Only one isomer is produced if the reactant complex ion is a trans-isomer. (iv) Only one isomer is produced if the reactant complex ion is a cis-isomer."
     options:
@@ -588,6 +640,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-055"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "Phenol on treatment with CO2 in the presence of NaOH followed by acidification produces compound X as the major product. X on treatment with (CH3CO)2O in the presence of catalytic amount of H2SO4 produces:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p21_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p21_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p21_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p21_q1_4.png)"
     options:
@@ -599,6 +652,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-056"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "The major product formed in the following reaction is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p21_q2_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p21_q2_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p21_q2_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p21_q2_4.png)"
     options:
@@ -610,6 +664,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-057"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "Phenol reacts with methyl chloroformate in the presence of NaOH to form product A. A reacts with Br2 to form product B. A and B are respectively\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p22_q1_1.png)"
     options:
@@ -621,6 +676,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-058"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "The increasing order of basicity of the following compounds is :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p22_q2_1.png)"
     options:
@@ -632,6 +688,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-059"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "The predominant form of histamine present in human blood is $(pK_a,Histidine$ = 60)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p23_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p23_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p23_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2018-04-08/p23_q1_4.png)"
     options:
@@ -643,6 +700,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-060"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "Glucose on prolonged heating with HI gives"
     options:
@@ -654,6 +712,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-061"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "Let $S = \\{x \\in R : x \\geq 0\\&2|\\sqrt{x} - 3| + \\sqrt{x}(\\sqrt{x} - 6) + 6 = 0\\}$ . Then S:"
     options:
@@ -665,6 +724,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-062"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "If $\\alpha, \\beta \\in C$ are the distinct roots of the equation $x^2 - x + 1 = 0$, then $\\alpha^{101} + \\beta^{107}$ is equal to"
     options:
@@ -676,6 +736,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-063"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "From 6 different novels and 3 different dictionaries, 4 novels and 1 dictionary are to be selected and arranged in a row on a shelf so that the dictionary is always in the middle. The number of such arrangements is:"
     options:
@@ -687,6 +748,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-064"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "Let $a_1, a_2, a_3, \\ldots, a_{49}$ be in A.P. such that $\\sum_{k=0}^{12} a_{4k+1} = 416$ and $a_9 + a_{43} = 66$. If $a_1^2 + a_2^2 + \\ldots + a_{17}^2 = 140m$, then $m$ is equal to:"
     options:
@@ -698,6 +760,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-065"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "Let $A$ be the sum of the first 20 terms and $B$ be the sum of the first 40 terms of the series $1^2 + 2 \\cdot 2^2 + 3^2 + 2 \\cdot 4^2 + 5^2 + 2 \\cdot 6^2 + \\ldots$. If $B - 2A = 100\\lambda$, then $\\lambda$ is equal to:"
     options:
@@ -709,6 +772,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-066"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "The sum of the co-efficient of all odd degree terms in the expansion of $(x + \\sqrt{x^3 - 1})^5 + (x - \\sqrt{x^3 - 1})^5, (x > 1)$ is"
     options:
@@ -720,6 +784,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-067"
+    topic: "jee/mathematics/trigonometry/trigonometric-functions-and-equations"
     difficulty: "medium"
     stem: "If sum of all the solutions of the equation $8 \\cos x \\cdot (\\cos (\\frac{\\pi}{6} + x) \\cdot \\cos (\\frac{\\pi}{6} - x) - \\frac{1}{2}) = 1$ in $[0, \\pi]$ is $k\\pi$, then $k$ is equal to:"
     options:
@@ -731,6 +796,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-068"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "A straight line through a fixed point (2, 3) intersects the coordinate axes at distinct points $P$ and $Q$. If $O$ is the origin and the rectangle $OPRQ$ is completed, then the locus of $R$ is:"
     options:
@@ -742,6 +808,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-069"
+    topic: "jee/mathematics/coordinate-geometry/parabola"
     difficulty: "medium"
     stem: "Tangent and normal are drawn at $P (16, 16)$ on the parabola $y^2 = 16x$, which intersect the axis of the parabola at $A\\&B$, respectively. If $C$ is the center of the circle through the points $P, A\\&B$ and $\\angle CPB = \\theta$, then a value of $\\tan \\theta$ is:"
     options:
@@ -753,6 +820,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-070"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "If the tangent at (1, 7) to the curve $x^2 = y - 6$ touch the circle $x^2 + y^2 + 16x + 12y + c = 0$ then the value of $c$ is:"
     options:
@@ -764,6 +832,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-071"
+    topic: "jee/mathematics/algebra/sets-and-relations"
     difficulty: "medium"
     stem: "Two sets $A$ and $B$ are as under: $A = \\{(a, b) \\in R \\times R : |a - 5| < 1\\text{ and }|b - 5| < 1\\}$; $B = \\{(a, b) \\in R \\times R : 4(a - 6)^2 + 9(b - 5)^2 \\leq 36\\}$. Then:"
     options:
@@ -775,6 +844,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-072"
+    topic: "jee/mathematics/coordinate-geometry/hyperbola"
     difficulty: "medium"
     stem: "Tangents are drawn to the hyperbola $4x^2 - y^2 = 36$ at the points $P$ and $Q$. If these tangents intersect at the point $T(0, 3)$ then the area (in sq. units) of $\\triangle PTQ$ is:"
     options:
@@ -786,6 +856,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-073"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "For each $t \\in R$, let $[t]$ be the greatest integer less than or equal to $t$. Then $\\lim_{x \\to 0^+} x \\left(\\left\\lfloor \\frac{1}{x} \\right\\rfloor + \\left\\lfloor \\frac{2}{x} \\right\\rfloor + \\cdots + \\left\\lfloor \\frac{15}{x} \\right\\rfloor \\right)$"
     options:
@@ -808,6 +879,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-075"
+    topic: "jee/mathematics/algebra/statistics"
     difficulty: "medium"
     stem: "If $\\sum_{i=1}^{9} (x_i - 5) = 9$ and $\\sum_{i=1}^{9} (x_i - 5)^2 = 45$, then the standard deviation of the 9 items $x_1, x_2, \\ldots, x_9$ is"
     options:
@@ -830,6 +902,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-077"
+    topic: "jee/mathematics/trigonometry/properties-of-triangle"
     difficulty: "medium"
     stem: "Let the orthocentre and centroid of a triangle be $A(-3,5)$ and $B(3,3)$ respectively. If $C$ is the circumcentre of this triangle, then the radius of the circle having line segment $AC$ as diameter, is:"
     options:
@@ -841,6 +914,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-078"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "If $\\left| \\begin{array}{ccc} x-4 & 2x & 2x \\\\ 2x & x-4 & 2x \\\\ 2x & 2x & x-4 \\end{array} \\right| = (A + Bx)(x - A)^2$, then the ordered pair $(A,B)$ is equal to"
     options:
@@ -852,6 +926,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-079"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "If the system of linear equations $x + ky + 3z = 0$, $3x + ky - 2z = 0$, $2x + 4y - 3z = 0$ has a non-zero solution $(x,y,z)$, then $\\frac{xz}{y^2}$ is equal to:"
     options:
@@ -863,6 +938,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-080"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "Let $S = \\{ t \\in R : f(x) = |x - \\pi| \\cdot (e^{|x|} - 1)\\sin|x| \\text{ is not differentiable at } t \\}$ . Then, the set $S$ is equal to:"
     options:
@@ -874,6 +950,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-081"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Let $f(x) = x^2 + \\frac{1}{x^2}$ and $g(x) = x - \\frac{1}{x}, x \\in R \\setminus \\{-1,0,1\\}$. If $h(x) = \\frac{f(x)}{g(x)}$, then the local minimum value of $h(x)$ is:"
     options:
@@ -885,6 +962,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-082"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "If the curves $y^2 = 6x, 9x^2 + by^2 = 16$ intersect each other at right angles, then the value of $b$ is:"
     options:
@@ -896,6 +974,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-083"
+    topic: "jee/mathematics/calculus/indefinite-integrals"
     difficulty: "medium"
     stem: "The integral $\\int \\frac{\\sin^2 x \\cos^2 x}{(\\sin^5 x + \\cos^3 x \\sin^2 x + \\sin^3 x \\cos^2 x + \\cos^5 x)^2} dx$, is equal to (where $C$ is the constant of integration)."
     options:
@@ -907,6 +986,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-084"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "The values of $\\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}} \\frac{\\sin^2 x}{1 + 2^x} dx$ is"
     options:
@@ -918,6 +998,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-085"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "Let $g(x) = \\cos x^2$, $f(x) = \\sqrt{x}$, and $\\alpha, \\beta$ ($\\alpha < \\beta$) be the roots of the quadratic equation $18x^2 - 9\\pi x + \\pi^2 = 0$. Then the area (in sq. units) bounded by the curve $y = (g \\circ f)(x)$ and the lines $x = \\alpha$, $x = \\beta$ and $y = 0$, is"
     options:
@@ -929,6 +1010,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-086"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "Let $y = y(x)$ be the solution of the differential equation $\\sin x \\frac{dy}{dx} + y \\cos x = 4x$, $x \\in (0, \\pi)$. If $y\\left(\\frac{\\pi}{2}\\right) = 0$, then $y\\left(\\frac{\\pi}{6}\\right)$ is equal to"
     options:
@@ -940,6 +1022,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-087"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $\\vec{u}$ be a vector coplanar with the vectors $\\vec{a} = 2\\hat{i} + 3\\hat{j} - \\hat{k}$ and $\\vec{b} = \\hat{j} + \\hat{k}$. If $\\vec{u}$ is perpendicular to $\\vec{a}$ and $\\vec{u} \\cdot \\vec{b} = 24$, then $|\\vec{u}|^2$ is equal to:"
     options:
@@ -951,6 +1034,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-088"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "The length of the projection of the line segment joining the points $(5, -1, 4)$ and $(4, -1, 3)$ on the plane, $x + y + z = 7$ is"
     options:
@@ -962,6 +1046,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-089"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If $L_1$ is the line of intersection of the planes $2x - 2y + 3z - 2 = 0, x - y + z + 1 = 0$ and $L_2$ is the line of intersection of the planes $x + 2y - z - 3 = 0, 3x - y + 2z - 1 = 0$, then the distance of the origin from the plane, containing the lines $L_1$ and $L_2$ is"
     options:
@@ -973,6 +1058,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2018 (8 Apr)."
 
   - slug: "jee-main-2018-04-08-090"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "A bag contains 4 red and 6 black balls. A ball is drawn at random from the bag, its color is observed and this ball along with two additional balls of the same color are returned to the bag. If now a ball is drawn at random from the bag, then the probability that this drawn ball is red, is:"
     options:

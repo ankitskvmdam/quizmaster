@@ -5,6 +5,7 @@ label: "10 Apr, Online"
 source: "AcadXL PDF of the JEE Main 2016 paper, 10 Apr (online), with its answer key. Left out: Q28 (its picture options could not be separated), Q42 (its picture options could not be separated), Q50 (its picture options could not be separated), Q53 (its picture options could not be separated)."
 questions:
   - slug: "jee-main-2016-04-10-online-001"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "A thin 1m long rod has a radius of 5mm. A force of 50π×10³ N is applied at one end to determine its Young's modulus. Assume that the force is exactly known. If the least count in the measurement of all lengths is 0.01mm, which of the following statements is false?"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-002"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "A, B, C, and D are four different physical quantities having different dimensions. None of them is dimensionless. But we know that the equation AD = Cln(BD) holds true. Then which of the combination is not a meaningful quantity?"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-003"
+    topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
     stem: "A particle of mass $m$ is acted upon by a force $F = \\frac{R}{t^2} v(t)$. If this law is to be tested experimentally by observing the motion starting from rest, the best way is to plot"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-004"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "A particle of mass $M$ is moving in a circle of fixed radius $R$ in such a way that its centripetal acceleration at time $t$ is given by $n^2 R t^2$, where $n$ is a constant. The power delivered to the particle by the force acting on it, is:"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-005"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "The velocity-time graph of a particle of mass 10kg is shown in the figure. The net work done on the particle in the first two seconds of the motion is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2016-04-10-online/p3_q1_1.png)"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-006"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "Concrete mixture is made by mixing cement, stone and sand in a rotating cylindrical drum. If the drum rotates too fast, the ingredients remain stuck to the wall of the drum and proper mixing of ingredients does not take place. The maximum rotational speed of the drum in revolutions per minute (rpm) to ensure proper mixing is close to:"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-007"
+    topic: "jee/physics/mechanics/center-of-mass"
     difficulty: "medium"
     stem: "In the figure shown $ABC$ is a uniform wire. If the center of mass of the wire lies vertically below point $A$, then $\\frac{BC}{AB}$ is close to\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2016-04-10-online/p4_q1_1.png)"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-008"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "An astronaut of mass $m$ is working on a satellite orbiting the earth at a distance $h$ from the earth's surface. The radius of the earth is $R$, while its mass is $M$. The gravitational pull $F_G$ on the astronaut is"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-009"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "A bottle has an opening of radius $a$ and length $b$. A cork of length $b$ and radius $(a + \\Delta a)$ where ($\\Delta a \\ll a$), is compressed to fit into the opening completely (see figure). If the bulk modulus of cork is $B$ and the coefficient of friction between the bottle and cork is $\\mu$, then the force needed to push the cork into the bottle is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2016-04-10-online/p5_q1_1.png)"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-010"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "A Carnot freezer takes heat from water at $0^\\circ C$ inside it and rejects it to the room at a temperature of $27^\\circ C$. The latent heat of ice is $336 \\times 10^3 Jkg^{-1}$. If 5kg of water at $0^\\circ C$ is converted into ice at $0^\\circ C$ by the freezer, then the energy consumed by the freezer is close to:"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-011"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "Which of the following shows the correct relationship between the pressure and density $\\rho$ of an ideal gas at constant temperature?"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-012"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "In an engine the piston undergoes vertical simple harmonic motion with amplitude 7cm. A washer rests on top of the piston and moves with it. The motor speed is slowly increased. The frequency of the piston at which the washer no longer stays in contact with the piston, is close to:"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-013"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "A toy-car, blowing its horn, is moving with a steady speed of $5\\ ms^{-1}$, away from a wall. An observer, towards whom the toy car is moving, is able to hear 5 beats per second. If the velocity of sound in air is $340\\ ms^{-1}$ the frequency of the horn of the toy car is close to"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-014"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "Within a spherical charge distribution of charge density $\\rho(r)$, N equipotential surfaces of potential $V_0, V_0+\\Delta V, V_0+2\\Delta V, \\ldots V_0+N\\Delta V$ ($\\Delta V>0$), are drawn and have increasing radii $r_0, r_1, r_2, \\ldots r_N$, respectively. If the difference in the radii of the surfaces is constant for all values of $V_0$ and $\\Delta V$ then :"
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-015"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "Figure shows a network of capacitors where the number indicates capacitances in micro Farad. The value of capacitance C if the equivalent capacitance between point A and B is to be $1\\mu$ F is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2016-04-10-online/p8_q1_1.png)"
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-016"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "The resistance of an electrical toaster has a temperature dependence given by $R(T) = R_0[1 + \\alpha (T - T_0)]$ in its range of operation. At $T_0 = 300K, R = 100\\Omega$ and at $T = 500K, R = 120\\Omega$. The toaster is connected to a voltage source at 200V and its temperature is raised at a constant rate from 300 to 500 K in 30 s. The total work done in raising the temperature is:"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-017"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "A galvanometer has a 50 division scale. Battery has no internal resistance. It is found that there is deflection of 40 divisions when R.B. = 2400Ω. Deflection becomes 20 divisions when resistance taken from resistance box is 4900 Ω. Then we can conclude :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2016-04-10-online/p9_q1_1.png)"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-018"
+    topic: "jee/physics/electricity/magnetic-properties-of-matter"
     difficulty: "medium"
     stem: "A fighter plane of length 20 m, wing span (distance from tip of one wing to the tip of the other wing) of 15 m and height 5 m is flying towards east over Delhi. Its speed is $240ms^{-1}.$ The earth's magnetic field over Delhi is 5 $\\times 10^{-5}T$ with the declination angle $0^\\circ$ and dip of $\\theta$ such that $\\sin \\theta = \\frac{2}{3}.$ If the voltage developed is $V_B$ between the lower and upper side of the plane and $V_W$ between the tips of the wings then $V_B$ and $V_W$ are close to :"
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-019"
+    topic: "jee/physics/electricity/electromagnetic-induction"
     difficulty: "medium"
     stem: "Consider a thin metallic sheet perpendicular to the plane of the paper moving with speed v in a uniform magnetic field B going into the plane of the paper (see figure). If charge densities $\\sigma_1$ and $\\sigma_2$ are induced on the left and right surfaces respectively of the sheet, then (ignore fringe effects)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2016-04-10-online/p10_q1_1.png)"
     options:
@@ -214,6 +233,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-020"
+    topic: "jee/physics/electricity/electromagnetic-induction"
     difficulty: "medium"
     stem: "A conducting metal circular-wire-loop of radius r is placed perpendicular to a magnetic field which varies with time as $B = B_0 e^{-t/\\tau}$, where $B_0$ and $\\tau$ are constants at time $t=0$. If the resistance of the loop is $R$, then the heat generated in the loop after a long time ($t \\to \\infty$) is"
     options:
@@ -225,6 +245,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-021"
+    topic: "jee/physics/electricity/electromagnetic-waves"
     difficulty: "medium"
     stem: "Consider an electromagnetic wave propagating in vacuum. Choose the correct statement:"
     options:
@@ -236,6 +257,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-022"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "A hemispherical glass body of radius 10 cm and refractive index 1.5 is silvered on its curved surface. A small air bubble is 6 cm below the flat surface inside it along the axis. The position of the image of the air bubble made by the mirror is seen :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2016-04-10-online/p11_q2_1.png)"
     options:
@@ -247,6 +269,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-023"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "To determine refractive index of glass slab using a travelling microscope, minimum number of readings required are :"
     options:
@@ -258,6 +281,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-024"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "Two stars are 10 light years away from the earth. They are seen through a telescope of objective diameter 30 cm. The wavelength of light is 600nm. To see the stars just resolved by the telescope, the minimum distance between them should be (1lightyear = 9.46 × $10^15$ m) of the order of :"
     options:
@@ -269,6 +293,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-025"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "A photoelectric surface is illuminated successively by monochromatic light of wavelengths $\\lambda$ and $\\frac{\\lambda}{2}$. If the maximum kinetic energy of the emitted photoelectrons in the second case is 3 times that in the first case, the work function of the surface is :"
     options:
@@ -280,6 +305,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-026"
+    topic: "jee/physics/mechanics/center-of-mass"
     difficulty: "medium"
     stem: "A neutron moving with a speed 'v' makes a head on collision with a stationary hydrogen atom in ground state. The minimum kinetic energy of the neutron for which perfectly inelastic collision will take place is :"
     options:
@@ -291,6 +317,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-027"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "A realistic graph depicting the variation of the reciprocal of input resistance in an input characteristics measurement in a common emitter transistor configuration is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2016-04-10-online/p13_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2016-04-10-online/p13_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2016-04-10-online/p13_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2016-04-10-online/p13_q1_4.png)"
     options:
@@ -302,6 +329,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-029"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "The ratio (R) of output resistance $r_0$, and the input resistance $r_i$ in measurements of input and output characteristics of a transistor is typically in the range:"
     options:
@@ -313,6 +341,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-030"
+    topic: "jee/physics/electricity/alternating-current"
     difficulty: "medium"
     stem: "A modulated signal $C_m(t)$ has the form $C_m(t) = 30 \\sin 300\\pi t + 10 (\\cos 200\\pi t - \\cos 400\\pi t)$ . The carrier frequency $f_c$, the modulating frequency (message frequency) $f_m$, and the modulation index $\\mu$ are respectively given by:"
     options:
@@ -324,6 +353,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-031"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "Aqueous solution of which of the following salts will not contain ions with the electronic configuration $1s^2 2s^2 2p^6 3s^2 3p^6$ ?"
     options:
@@ -335,6 +365,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-032"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "The following statements concern elements in the periodic table. Which of the following is true?"
     options:
@@ -346,6 +377,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-033"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "The bond angle H-X-H is the greatest in the compound:"
     options:
@@ -357,6 +389,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-034"
+    topic: "jee/chemistry/physical-chemistry/gaseous-state"
     difficulty: "medium"
     stem: "Initially, the root-mean-square (RMS) velocity of $N_2$ molecules at certain temperature is $u$. If this temperature is doubled and all the nitrogen molecules dissociate into nitrogen atoms, then the new RMS velocity will be:"
     options:
@@ -368,6 +401,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-035"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "If100mole of $H_2O_2$ decompose at 1bar and 300K, the work is done (kJ) by one mole of $O_2(g)$ as it expands against 1bar pressure is:"
     options:
@@ -379,6 +413,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-036"
+    topic: "jee/chemistry/physical-chemistry/chemical-equilibrium"
     difficulty: "medium"
     stem: "A solid $XY$ kept in an evacuated sealed container undergoes decomposition to form a mixture of gases $X$ and $Y$ at temperature $T$. The equilibrium pressure is 10bar in this vessel. $K_p$ for this reaction is:"
     options:
@@ -390,6 +425,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-037"
+    topic: "jee/chemistry/physical-chemistry/redox-reactions"
     difficulty: "medium"
     stem: "The volume of 0.1 M strong dibasic acid sufficient to neutralize 1g of a base that furnishes 0.04 mole of $OH^-$ in aqueous solution is:"
     options:
@@ -401,6 +437,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-038"
+    topic: "jee/chemistry/inorganic-chemistry/s-block-elements"
     difficulty: "medium"
     stem: "What is the commercial name for calcium oxide?"
     options:
@@ -412,6 +449,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-039"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "Assertion: Among the carbon allotropes, diamond is an insulator, whereas, graphite is a good conductor of electricity. Reason: Hybridization of carbon in diamond and graphite are $sp^3$ and $sp^2$ respectively."
     options:
@@ -423,6 +461,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-040"
+    topic: "jee/chemistry/inorganic-chemistry/hydrogen"
     difficulty: "medium"
     stem: "Identify the reaction which does not liberate hydrogen"
     options:
@@ -434,6 +473,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-041"
+    topic: "jee/chemistry/organic-chemistry/practical-organic-chemistry"
     difficulty: "medium"
     stem: "Sodium extract is heated with concentrated $HNO_3$ before testing for halogens because :"
     options:
@@ -445,6 +485,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-043"
+    topic: "jee/chemistry/inorganic-chemistry/environmental-chemistry"
     difficulty: "medium"
     stem: "Which one of the following substances used in dry cleaning is a better strategy to control environmental pollution?"
     options:
@@ -456,6 +497,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-044"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "An aqueous solution of a salt $MX_2$ at certain temperature has a Van't Hoff factor of 2. What is the degree of dissociation for this solution of the salt?"
     options:
@@ -467,6 +509,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-045"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "Identify the correct statement:"
     options:
@@ -478,6 +521,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-046"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "Oxidation of succinate ion produces ethylene and carbon dioxide gases. On passing 0.2 Faraday electricity through an aqueous solution of potassium succinate, what is the total volume of gases (at both cathode and anode) at STP ($1 atm$ and $273 K$)?"
     options:
@@ -489,6 +533,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-047"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "The rate law for the reaction below is given by the expression $k [A] [B]$.\n$A + B \\rightarrow Product$\nIf the concentration of $B$ is increased from $0.1\\,to\\,0.3\\,mol$, keeping the value of $A$ at $0.1\\,mol$, the rate constant will be:"
     options:
@@ -500,6 +545,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-048"
+    topic: "jee/chemistry/physical-chemistry/surface-chemistry"
     difficulty: "medium"
     stem: "Gold numbers of some colloids are Gelatin: $0.005 - 0.01$, Gum Arabic: $0.15 - 0.25$, Oleate: $0.04 - 1.0$, Starch: $15 - 25$. Which among the following is a better protective colloid?"
     options:
@@ -511,6 +557,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-049"
+    topic: "jee/chemistry/inorganic-chemistry/isolation-of-elements"
     difficulty: "medium"
     stem: "Extraction of copper by smelting uses silica as an additive to remove."
     options:
@@ -522,6 +569,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-051"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "Which of the following are the transition metal ions responsible for colour in ruby and emerald respectively?"
     options:
@@ -533,6 +581,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-052"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "Which of the following is an example of homoleptic complex?"
     options:
@@ -544,6 +593,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-054"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "Which one of the following reagents is not suitable for the elimination reaction? $\\mathrm{Br} \\rightarrow \\mathrm{C=C}$"
     options:
@@ -555,6 +605,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-055"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "Fluorination of an aromatic ring is easily accomplished by treating a diazonium salt with $HBF_4$. Which of the following conditions is correct about this reaction?"
     options:
@@ -566,6 +617,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-056"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "The correct statement about the synthesis of erythritol $(C(CH_2OH)_4)$ used in the preparation of PETN is"
     options:
@@ -577,6 +629,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-057"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "The $N$ which contribute least to the basicity of the compound is :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2016-04-10-online/p23_q1_1.png)"
     options:
@@ -588,6 +641,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-058"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "Observation of \"Rhumann's purple\" is a confirmatory test for the presence of:"
     options:
@@ -599,6 +653,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-059"
+    topic: "jee/chemistry/organic-chemistry/polymers"
     difficulty: "medium"
     stem: "Which of the following polymers is synthesized using a free radical polymerization technique?"
     options:
@@ -610,6 +665,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-060"
+    topic: "jee/chemistry/organic-chemistry/chemistry-in-everyday-life"
     difficulty: "medium"
     stem: "Which of the following is a bactericidal antibiotic?"
     options:
@@ -621,6 +677,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-061"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "If $x$ is a solution of the equation $\\sqrt{2x + 1} - \\sqrt{2x - 1} = 1$, ($x \\geq \\frac{1}{2}$), then $\\sqrt{4x^2 - 1}$ is equal to:"
     options:
@@ -632,6 +689,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-062"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "Let $z = 1 + ai$, be a complex number, $a > 0$, such that $z^3$ is a real number. Then, the sum $1 + z + z^2 + \\ldots + z^{11}$ is equal to:"
     options:
@@ -643,6 +701,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-063"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "If $\\frac{n+2}{n-2}C_6 = 11$, then $n$ satisfies the equation:"
     options:
@@ -654,6 +713,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-064"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "Let $a_1, a_2, a_3, \\ldots, a_n, \\ldots$, be in A.P. If $a_3 + a_7 + a_{11} + a_{15} = 72$, then the sum of its first 17 terms is equal to:"
     options:
@@ -665,6 +725,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-065"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "If the coefficients of $x^{-2}$ and $x^{-4}$, in the expansion of $\\left(x^{\\frac{1}{3}} + \\frac{1}{2x^{\\frac{1}{3}}}\\right)^{18}$, $(x > 0)$, are $m$ and $n$ respectively, then $\\frac{m}{n}$ is equal to"
     options:
@@ -676,6 +737,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-066"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "The sum $\\sum_{r=1}^{10} (r^2 + 1) \\times (r!)$, is equal to:"
     options:
@@ -687,6 +749,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-067"
+    topic: "jee/mathematics/trigonometry/inverse-trigonometric-functions"
     difficulty: "medium"
     stem: "If $A > 0, B > 0$ and $A + B = \\frac{\\pi}{6}$, then the minimum positive value of $(\\tan A + \\tan B)$ is:"
     options:
@@ -698,6 +761,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-068"
+    topic: "jee/mathematics/algebra/sets-and-relations"
     difficulty: "medium"
     stem: "Let $P = \\{\\theta : \\sin \\theta - \\cos \\theta = \\sqrt{2} \\cos \\theta\\}$ and $Q = \\{\\theta : \\sin \\theta + \\cos \\theta = \\sqrt{2} \\sin \\theta\\}$, be two sets. Then"
     options:
@@ -709,6 +773,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-069"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "A ray of light is incident along a line which meets another line $7x - y + 1 = 0$ at the point $(0,1)$. The ray is then reflected from this point along the line $y + 2x = 1$. Then the equation of the line of incidence of the ray of light is:"
     options:
@@ -720,6 +785,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-070"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "A straight line through origin $O$ meets the lines $3y = 10 - 4x$ and $8x + 6y + 5 = 0$ at points $A$ and $B$ respectively. Then, $O$ divides the segment $AB$ in the ratio"
     options:
@@ -731,6 +797,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-071"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "Equation of the tangent to the circle, at the point $(1, -1)$, whose center, is the point of intersection of the straight lines $x - y = 1$ and $2x + y = 3$ is:"
     options:
@@ -742,6 +809,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-072"
+    topic: "jee/mathematics/coordinate-geometry/parabola"
     difficulty: "medium"
     stem: "P and Q are two distinct points on the parabola, $y^2 = 4x$, with parameters $t$ and $t_1$, respectively. If the normal at P passes through Q, then the minimum value of $t_1^2$, is"
     options:
@@ -753,6 +821,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-073"
+    topic: "jee/mathematics/coordinate-geometry/hyperbola"
     difficulty: "medium"
     stem: "A hyperbola whose transverse axis is along the major axis of the conic $\\frac{x^2}{3} + \\frac{y^2}{4} = 4$ and has vertices at the foci of the conic. If the eccentricity of the hyperbola is $\\frac{3}{2}$, then which of the following points does not lie on the hyperbola?"
     options:
@@ -764,6 +833,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-074"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "$\\lim_{x \\to 0} \\frac{(1 - \\cos 2x)^2}{2x \\tan x - x \\tan 2x}$ is"
     options:
@@ -775,6 +845,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-075"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "The contrapositive of the following statement, \"If the side of a square doubles, then its area increases four times\", is"
     options:
@@ -786,6 +857,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-076"
+    topic: "jee/mathematics/algebra/statistics"
     difficulty: "medium"
     stem: "The mean of 5 observations is 5 and their variance is 12.4. If three of the observations are 1,2&6; then the value of the remaining two is:"
     options:
@@ -808,6 +880,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-078"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "If $A = \\begin{bmatrix} -4 & -1 \\\\ 3 & 1 \\end{bmatrix}$, then the determinant of the matrix ($A^{2016} - 2A^{2015} - A^{2014}$) is:"
     options:
@@ -819,6 +892,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-079"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let $A$, be a $3 \\times 3$ matrix, such that $A^2 - 5A + 7I = O$. Statement - I : $A^{-1} = \\frac{1}{7}(5I - A)$. Statement - II : The polynomial $A^3 - 2A^2 - 3A + I$, can be reduced to $5(A - 4I)$. Then:"
     options:
@@ -830,6 +904,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-080"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "Let $a,b \\in R$, ($a \\neq 0$). If the function $f$, defined as $f(x) = \\begin{cases} \\frac{2x^2}{a}, & 0 \\le x < 1 \\\\ a, & 1 \\le x < \\sqrt{2} \\\\ \\frac{2b^2 - 4b}{x^3}, & \\sqrt{2} \\le x < 8 \\end{cases}$, is continuous in the interval $[0,\\infty)$, then an ordered pair $(a,b)$ can be"
     options:
@@ -841,6 +916,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-081"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Let $f(x) = \\sin^4 x + \\cos^4 x$. Then, $f$ is an increasing function in the interval:"
     options:
@@ -852,6 +928,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-082"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Let $C$ be a curve given by $y(x) = 1 + \\sqrt{4x - 3}, x > \\frac{3}{4}$. If $P$ is a point on $C$, such that the tangent at $P$ has slope $\\frac{2}{3}$, then a point through which the normal at $P$ passes, is:"
     options:
@@ -863,6 +940,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-083"
+    topic: "jee/mathematics/calculus/indefinite-integrals"
     difficulty: "medium"
     stem: "The integral $\\int\\frac{dx}{(1+\\sqrt{x})\\sqrt{x-x^2}}$ is equal to"
     options:
@@ -874,6 +952,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-084"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "The value of the integral $\\int_4^{10} \\frac{[x^2]}{[x^2-28x+196]+[x^2]}$ dx, where [x] denotes the greatest integer less than or equal to x, is"
     options:
@@ -885,6 +964,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-085"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "For $x \\in R$, $x \\neq 0$, if $y(x)$ is a differentiable function such that $x\\int_1^x y(t) dt = (x+1)\\int_1^x t y(t) dt$"
     options:
@@ -896,6 +976,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-086"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "The solution of the differential equation $\\frac{dy}{dx} + \\frac{y}{2}\\sec x = \\frac{\\tan x}{2y}$, where $0 \\le x < \\frac{\\pi}{2}$ and $y(0) = 1$, is given by"
     options:
@@ -907,6 +988,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-087"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "The number of distinct real values of $\\lambda$, for which the lines $\\frac{x-1}{1} = \\frac{y-2}{2} = \\frac{z+3}{\\lambda^2}$ and $\\frac{x-3}{1} = \\frac{y-2}{\\lambda^2} = \\frac{z-1}{2}$, are coplanar is"
     options:
@@ -918,6 +1000,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-088"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $ABC$ be a triangle whose circumcentre is at $P$. If the position vectors $A, B, C$ and $P$ are $\\vec{a}, \\vec{b}, \\vec{c}$ and $\\frac{\\vec{a}+\\vec{b}+\\vec{c}}{4}$ respectively, then the position vector of the orthocentre of this triangle, is :"
     options:
@@ -929,6 +1012,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-089"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "ABC is a triangle in a plane with vertices A (2,3,5), B (-1,3,2) and C $(\\lambda,5,\\mu).$ If the median through A is equally inclined to the coordinate axes, then the value of $(\\lambda^3 + \\mu^3$ + 5) is"
     options:
@@ -940,6 +1024,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2016 (10 Apr, Online)."
 
   - slug: "jee-main-2016-04-10-online-090"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "An experiment succeeds twice as often as it fails. The probability of at least 5 successes in the six trials of this experiment is"
     options:

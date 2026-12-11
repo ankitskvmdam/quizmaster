@@ -5,6 +5,7 @@ label: "17 Mar, Shift 1"
 source: "AcadXL PDF of the JEE Main 2021 paper, 17 Mar Shift 1, with its answer key. Left out: Q48 (its formula did not convert cleanly), Q49 (its formula did not convert cleanly), Q70 (its picture options could not be separated)."
 questions:
   - slug: "jee-main-2021-03-17-s1-001"
+    topic: "jee/physics/mechanics/motion-in-a-straight-line"
     difficulty: "medium"
     stem: "A car accelerates from rest at a constant rate $\\alpha$ for some time after which it decelerates at a constant rate $\\beta$ to come to rest. If the total time elapsed is $t$ seconds, the total distance travelled is:"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-002"
+    topic: "jee/physics/mechanics/circular-motion"
     difficulty: "medium"
     stem: "A modern grand-prix racing car of mass m is travelling on a flat track in a circular arc of radius R with a speed v. If the coefficient of static friction between the tyres and the track is $\\mu_s,$ then the magnitude of negative lift $F_L$ acting downwards on the car is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-17-s1/p2_q1_1.png)"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-003"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "A boy is rolling a 0.5kg ball on the frictionless floor with the speed of $20ms^{-1}.$ The ball gets deflected by an obstacle on the way. After deflection it moves with 5 of its initial kinetic energy. What is the speed of the ball now?"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-004"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A mass $M$ hangs on a massless rod of length $l$ which rotates at a constant angular frequency. The mass $M$ moves with steady speed in a circular path of constant radius. Assume that the system is in steady circular motion with constant angular velocity $\\omega$. The angular momentum of $M$ about point $A$ is $L_A$ which lies in the positive $z$ direction and the angular momentum of $M$ about $B$ is $L_B$. The correct statement for this system is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-17-s1/p3_q1_1.png)"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-005"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A triangular plate is shown. A force $\\vec{F} = 4\\hat{i} - 3\\hat{j}$ is applied at point P. The torque at point P with respect to point O and Q are:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-17-s1/p4_q1_1.png)"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-006"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "When two soap bubbles of radii $a$ and $b (b > a)$ coalesce, the radius of curvature of common surface is:"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-007"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "Two identical metal wires of thermal conductivities $K_1$ and $K_2$ respectively are connected in series. The effective thermal conductivity of the combination is:"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-008"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "A Carnot's engine working between 400K and 800K has a work output of 1200J per cycle. The amount of heat energy supplied to the engine from the source in each cycle is:"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-009"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "Two ideal polyatomic gases at temperatures $T_1$ and $T_2$ are mixed so that there is no loss of energy. If $F_1$ and $F_2, m_1$ and $m_2, n_1$ and $n_2$ be the degrees of freedom, masses, number of molecules of the first and second gas respectively, the temperature of mixture of these two gases is:"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-010"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "A polyatomic ideal gas has 24 vibrational modes. What is the value of $\\gamma?$"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-011"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "For what value of displacement the kinetic energy and potential energy of a simple harmonic oscillation become equal?"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-012"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "A current of $10A$ exists in a wire of cross-sectional area of $5mm^2$ with a drift velocity of $2 \\times 10^{-3}ms^{-1}$. The number of free electrons in each cubic meter of the wire is"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-013"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "A solenoid of $1000$ turns per metre has a core with relative permeability $500$. Insulated windings of the solenoid carry an electric current of $5A$. The magnetic flux density produced by the solenoid is: (Permeability of free space=$4\\pi \\times 10^{-7}Hm^{-1}$)"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-014"
+    topic: "jee/physics/electricity/alternating-current"
     difficulty: "medium"
     stem: "An $AC$ current is given by $I = I_1 \\sin\\omega t + I_2 \\cos\\omega t$. A hot wire ammeter will give a reading:"
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-015"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "The thickness at the centre of a plano convex lens is 3mm and the diameter is 6cm. If the speed of light in the material of the lens is 2 $\\times 10^8 ms^{-1}.$ The focal length of the lens is \\_\\_\\_\\_."
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-016"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "An electron of mass $m$ and a photon have same energy $E$. The ratio of wavelength of electron to that of photon is: ($c$ being the velocity of light)"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-017"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "Which level of the single ionized carbon has the same energy as the ground state energy of hydrogen atom?"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-018"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "If an electron is moving in the $n^{th}$ orbit of the hydrogen atom, then its velocity ($v_n$) for the $n^{th}$ orbit is given as:"
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-019"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "The output of the given combination gates represents:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-17-s1/p8_q2_1.png)"
     options:
@@ -214,6 +233,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-020"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "The vernier scale used for measurement has a positive zero error of $0.2mm$. If while taking a measurement it was noted that $0$ on the vernier scale lies between $8.5cm$ and $8.6cm$. Vernier coincidence is $6$, then the correct value of measurement is $cm$. (least count = $0.01cm$)"
     options:
@@ -225,54 +245,63 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-021"
+    topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
     stem: "Two blocks ($m = 0.5\\,kg$ and $M = 4.5\\,kg$) are arranged on a horizontal frictionless table as shown in the figure. The coefficient of static friction between the two blocks is $\\frac{3}{7}$. Then the maximum horizontal force that can be applied on the larger block so that the blocks move together is \\_\\_\\_\\_ $N$. (Round off to the Nearest Integer) [Take $g$ as $9.8\\,ms^{-2}$]\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-17-s1/p9_q1_1.png)"
     answer: "21"
     explanation: "Answer: 21. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-022"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "The following bodies, (1) a ring (2) a disc (3) a solid cylinder (4) a solid sphere, of same mass $m$ and radius $R$ are allowed to roll down without slipping simultaneously from the top of the inclined plane. The body which will reach first at the bottom of the inclined plane is [Mark the body as per their respective numbering given in the question]\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-17-s1/p9_q2_1.png)"
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-023"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "The angular speed of truck wheel is increased from $900\\,rpm$ to $2460\\,rpm$ in 26 seconds. The number of revolutions by the truck engine during this time is \\_\\_\\_\\_. (Assuming the acceleration to be uniform)."
     answer: "728"
     explanation: "Answer: 728. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-024"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "The radius in kilometer to which the present radius of earth (R = 6400km) to be compressed so that the escape velocity is increased 10 time is \\_\\_\\_\\_."
     answer: "64"
     explanation: "Answer: 64. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-025"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "Consider two identical springs each of spring constant k and negligible mass compared to the mass M as shown. Fig. 1 shows one of them and Fig. 2 shows their series combination. The ratios of time period of oscillation of the two SHM is $\\frac{T_b}{T_a} = \\sqrt{x}$, where value of x is \\_\\_\\_\\_.(Round off to the Nearest Integer)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-17-s1/p10_q2_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-17-s1/p10_q2_2.png)"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-026"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "A parallel plate capacitor whose capacitance C is 14pF is charged by a battery to a potential difference V = 12V between its plates. The charging battery is now disconnected and a porcelain plate with k = 7 is inserted between the plates, then the plate would oscillate back and forth between the plates with a constant mechanical energy of \\_\\_\\_\\_ pJ.(Assume no friction)"
     answer: "864"
     explanation: "Answer: 864. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-027"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "Four identical rectangular plates with length, $l = 2cm$ and breadth, $b = \\frac{3}{2}cm$ are arranged as shown in figure. The equivalent capacitance between $A$ and $C$ is $\\frac{x\\epsilon_0}{d}$. The value of $x$ is \\_\\_\\_\\_. (Round off to the Nearest Integer)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-17-s1/p11_q1_1.png)"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-028"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "The equivalent resistance of series combination of two resistors is $s$. When they are connected in parallel, the equivalent resistance is $p$. If $s = np$, then the minimum value for $n$ is \\_\\_\\_\\_. (Round off to the Nearest Integer)"
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-029"
+    topic: "jee/physics/electricity/electromagnetic-waves"
     difficulty: "medium"
     stem: "If $2.5 \\times 10^{-6}N$ average force is exerted by a light wave on a non-reflecting surface of $30cm^2$ area during $40\\ min$ of time span, the energy flux of light just before it falls on the surface is \\_\\_\\_\\_ $Wcm^{-2}$. (Round off to the Nearest Integer), (Assume complete absorption and normal incidence conditions are there)"
     answer: "25"
@@ -285,6 +314,7 @@ questions:
     explanation: "Answer: 1206. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-031"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "The absolute value of the electron gain enthalpy of halogens satisfies:"
     options:
@@ -296,6 +326,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-032"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "A central atom in a molecule has two lone pairs of electrons and forms three single bonds. The shape of this molecule is"
     options:
@@ -307,6 +338,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-033"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "Which of the following compound CANNOT act as a Lewis base?"
     options:
@@ -318,6 +350,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-034"
+    topic: "jee/chemistry/inorganic-chemistry/hydrogen"
     difficulty: "medium"
     stem: "The INCORRECT statement(s) about heavy water is (are)\n(A) used as a moderator in nuclear reactor\n(B) obtained as a by-product in fertilizer industry.\n(C) used for the study of reaction mechanism\n(D) has a higher dielectric constant than water\nChoose the correct answer from the options given below:"
     options:
@@ -329,6 +362,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-035"
+    topic: "jee/chemistry/inorganic-chemistry/s-block-elements"
     difficulty: "medium"
     stem: "The correct order of conductivity of ions in water is:"
     options:
@@ -340,6 +374,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-036"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "Given below are two statements:\nStatement-I: Retardation factor $(R_f)$ can be measured in meter/centimetre.\nStatement-II: $R_f$ value of a compound remains constant in all solvents.\nChoose the most appropriate answer from the options given below:"
     options:
@@ -351,6 +386,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-037"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "Mesityl oxide is a common name of:"
     options:
@@ -362,6 +398,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-038"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "Which of the following is an aromatic compound?"
     options:
@@ -373,6 +410,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-039"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "The major product A is formed when the given compound (a cyclohexane ring bearing a vinyl group and a $CH_3$ on the same carbon) reacts with $HBr/CCl_4$.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-17-s1/p14_q2_1.png)"
     options:
@@ -384,6 +422,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-040"
+    topic: "jee/chemistry/inorganic-chemistry/environmental-chemistry"
     difficulty: "medium"
     stem: "Reducing smog is a mixture of:"
     options:
@@ -395,6 +434,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-041"
+    topic: "jee/chemistry/physical-chemistry/surface-chemistry"
     difficulty: "medium"
     stem: "A colloidal system consisting of a gas dispersed in a solid is called a/an:"
     options:
@@ -406,6 +446,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-042"
+    topic: "jee/chemistry/inorganic-chemistry/isolation-of-elements"
     difficulty: "medium"
     stem: "The point of intersection and sudden increase in the slope, in the diagram given below, respectively, indicates:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-17-s1/p15_q3_1.png)"
     options:
@@ -417,6 +458,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-043"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "Given below are two statements: Statement I: Potassium permanganate on heating at 573K forms potassium manganate. Statement II: Both potassium permanganate and potassium manganate are tetrahedral and paramagnetic in nature."
     options:
@@ -428,6 +470,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-044"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "What is the spin-only magnetic moment value (B.M.) of a divalent metal ion with atomic number 25, in its aqueous solution?"
     options:
@@ -439,6 +482,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-045"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "The above reaction requires which of the following reaction conditions?"
     options:
@@ -450,6 +494,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-046"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "The product \"A\" in the above reaction is:"
     options:
@@ -461,6 +506,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-047"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "Which of the following reaction is an example of ammonolysis?"
     options:
@@ -472,6 +518,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-050"
+    topic: "jee/chemistry/organic-chemistry/chemistry-in-everyday-life"
     difficulty: "medium"
     stem: "With respect to drug-enzyme interaction, identify the wrong statement:"
     options:
@@ -483,66 +530,77 @@ questions:
     explanation: "Answer: (C). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-051"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "The mole fraction of a solute in a 100 molal aqueous solution \\_\\_\\_\\_ $\\times 10^{-2}.$ (Round off to the Nearest Integer). [Given: Atomic masses: H : 1.0u, O : 16.0u]"
     answer: "64"
     explanation: "Answer: 64. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-052"
+    topic: "jee/chemistry/organic-chemistry/practical-organic-chemistry"
     difficulty: "medium"
     stem: "In the above reaction, 3.9g of benzene on nitration gives 4.92g of nitrobenzene. The percentage yield of nitrobenzene in the above reaction is \\_\\_\\_\\_. (Round off to the Nearest Integer). (Given atomic mass: C : 12.0u, H : 1.0u O : 16.0u, N : 14.0u)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-17-s1/p19_q3_1.png)"
     answer: "80"
     explanation: "Answer: 80. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-053"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "A certain orbital has $n = 4$ and $m_l = -3$. The number of radial nodes in this orbital is \\_\\_\\_\\_. (Round off to the Nearest Integer)."
     answer: "0"
     explanation: "Answer: 0. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-054"
+    topic: "jee/chemistry/physical-chemistry/gaseous-state"
     difficulty: "medium"
     stem: "The pressure exerted by a non-reactive gaseous mixture of 6.4g of methane and 8.8g of carbon dioxide in a 10L vessel at 27°C is \\_\\_\\_\\_ kPa. (Round off to the Nearest Integer). [Assume gases are ideal, R = $8.314Jmol^{-1}K^{-1}.$ Atomic masses: C : 12.0u, H : 1.0u, O : 16.0u]"
     answer: "150"
     explanation: "Answer: 150. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-055"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "The standard enthalpies of formation of $Al_2O_3$ and CaO are $-1675kJmol^{-1}$ and $-635kJmol^{-1}$ respectively. For the reaction 3CaO + 2Al $\\rightarrow$ 3Ca + $Al_2O_3$ the standard reaction enthalpy $\\Delta_rH^0$ = \\_\\_\\_\\_ kJ. (Round off to the Nearest Integer)."
     answer: "230"
     explanation: "Answer: 230. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-056"
+    topic: "jee/chemistry/physical-chemistry/chemical-equilibrium"
     difficulty: "medium"
     stem: "0.01 moles of a weak acid HA $(K_a = 2.0 \\times 10^{-6})$ is dissolved in 1.0L of 0.1MHCl solution. The degree of dissociation of HA is \\_\\_\\_\\_ $\\times 10^{-5}$ (Round off to the Nearest Integer). [Neglect volume change on adding HA and assume degree of dissociation << 1]"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-057"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "15mL of aqueous solution of $Fe^{2+}$ in acidic medium completely reacted with 20mL of 0.03M aqueous $Cr_2O_7^{2-}.$ The molarity of the $Fe^{2+}$ solution is \\_\\_\\_\\_ $\\times 10^{-2}M$ (Round off to the Nearest Integer)."
     answer: "24"
     explanation: "Answer: 24. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-058"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "The oxygen dissolved in water exerts a partial pressure of $20\\ kPa$ in the vapour above water. The molar solubility of oxygen in water is \\_\\_\\_\\_ $\\times 10^{-5}\\ mol\\,dm^{-3}$. (Round off to the Nearest Integer). [Given : Henry's law constant $= K_H = 8.0 \\times 10^4\\ kPa$ for $O_2$. Density of water with dissolved oxygen $= 1.0\\ kg\\,dm^{-3}$]"
     answer: "1389"
     explanation: "Answer: 1389. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-059"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "For a certain first order reaction $32$ of the reactant is left after $570\\ s$. The rate constant of this reaction is \\_\\_\\_\\_ $\\times 10^{-3}\\ s^{-1}$. (Round off to the Nearest Integer). [Given: $\\log_{10}2 = 0.301, \\ln 10 = 2.303$]"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-060"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "The reaction of white phosphorus on boiling with alkali in inert atmosphere resulted in the formation of product $A$. The reaction $1\\ mol$ of $A$ with excess of $AgNO_3$ in aqueous medium gives \\_\\_\\_\\_ mole(s) of $Ag$. (Round off to the Nearest Integer)."
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-061"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "The value of $4+\\cfrac{1}{5+\\cfrac{1}{4+\\cfrac{1}{5+\\cfrac{1}{4+\\cdots\\infty}}}}$ is:"
     options:
@@ -554,6 +612,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-062"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "The area of the triangle with vertices $P(z), Q(iz)$ and $R(z + iz)$ is"
     options:
@@ -565,6 +624,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-063"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "Team $A\"$ consists of 7 boys and $n$ girls and Team $B\"$ has 4 boys and 6 girls. If a total of 52 single matches can be arranged between these two teams when a boy plays against a boy and a girl plays against a girl, then $n$ is equal to:"
     options:
@@ -576,6 +636,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-064"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "If the fourth term in the expansion of $\\left(x + x^{\\log_2x}\\right)^7$ is 4480, then the value of $x$ where $x \\in \\mathbb{N}$ is equal to:"
     options:
@@ -587,6 +648,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-065"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "In a triangle $PQR$, the co-ordinates of the points $P$ and $Q$ are $(-2,4)$ and $(4,-2)$ respectively. If the equation of the perpendicular bisector of $PR$ is $2x - y + 2 = 0$, then the centre of the circumcircle of the $\\Delta PQR$ is:"
     options:
@@ -598,6 +660,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-066"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "Choose the incorrect statement about the two circles whose equations are given below: $x^2 + y^2 - 10x - 10y + 41 = 0$ and $x^2 + y^2 - 16x - 10y + 80 = 0$"
     options:
@@ -609,6 +672,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-067"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "The line $2x - y + 1 = 0$ is a tangent to the circle at the point $(2,5)$ and the centre of the circle lies on $x - 2y = 4$. Then, the radius of the circle is:"
     options:
@@ -620,6 +684,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-068"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "The value of $\\lim_{x \\to 0^+} \\frac{\\cos^{-1}(x - [x]^2) \\cdot \\sin^{-1}(x - [x]^2)}{x - x^3}$, where $[x]$ denotes the greatest integer $\\leq x$ is:"
     options:
@@ -642,6 +707,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-071"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "If $A = \\begin{bmatrix} 0 & \\sin\\alpha \\\\ \\sin\\alpha & 0 \\end{bmatrix}$ and $\\det\\left(A^2 - \\frac{1}{2}I\\right) = 0$, then a possible value of $\\alpha$ is"
     options:
@@ -653,6 +719,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-072"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "The system of equations $kx + y + z = 1, x + ky + z = k$ and $x + y + zk = k^2$ has no solution if $k$ is equal to:"
     options:
@@ -664,6 +731,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-073"
+    topic: "jee/mathematics/trigonometry/inverse-trigonometric-functions"
     difficulty: "medium"
     stem: "The sum of possible values of $x$ for $\\tan^{-1}(x + 1) + \\cot^{-1}\\left(\\frac{1}{x - 1}\\right) = \\tan^{-1}\\left(\\frac{8}{31}\\right)$ is:"
     options:
@@ -675,6 +743,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-074"
+    topic: "jee/mathematics/trigonometry/inverse-trigonometric-functions"
     difficulty: "medium"
     stem: "If $\\cot^{-1}(\\alpha) = \\cot^{-1}2 + \\cot^{-1}8 + \\cot^{-1}18 + \\cot^{-1}32 + \\ldots$ up to 100 terms, then $\\alpha$ is:"
     options:
@@ -686,6 +755,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-075"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "The inverse of $y = 5^{\\log x}$ is:"
     options:
@@ -697,6 +767,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-076"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "Which of the following statement is correct for the function $g(\\alpha)$ for $\\alpha \\in R$ such that $g(\\alpha) = \\int_{\\pi/6}^{\\pi/3} \\frac{\\sin^{\\alpha} x}{\\cos^{\\alpha} x + \\sin^{\\alpha} x} dx$"
     options:
@@ -708,6 +779,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-077"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "Which of the following is true for $y(x)$ that satisfies the differential equation $\\frac{dy}{dx} = xy - 1 + x - y;\\ y(0) = 0$"
     options:
@@ -719,6 +791,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-078"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $\\vec{a} = 2\\hat{i} - 3\\hat{j} + 4\\hat{k}$ and $\\vec{b} = 7\\hat{i} + \\hat{j} - 6\\hat{k}$. If $\\vec{r} \\times \\vec{a} = \\vec{r} \\times \\vec{b}, \\vec{r} \\cdot (\\hat{i} + 2\\hat{j} + \\hat{k}) = -3$, then $\\vec{r} \\cdot (2\\hat{i} - 3\\hat{j} + \\hat{k})$ is equal to:"
     options:
@@ -730,6 +803,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-079"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "The equation of the plane which contains the $y$-axis and passes through the point $(1,2,3)$ is:"
     options:
@@ -741,6 +815,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-080"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "Two dice are rolled. If both dices have six faces numbered $1,2,3,5,7$ and $11$, then the probability that the sum of the numbers on the top faces is less than or equal to $8$ is:"
     options:
@@ -752,60 +827,70 @@ questions:
     explanation: "Answer: (B). From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-081"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "If $(2021)^{3762}$ is divided by $17$, then the remainder is \\_\\_\\_\\_."
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-082"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "The minimum distance between any two points $P_1$ and $P_2$ while considering point $P_1$ on one circle and point $P_2$ on the other circle for the given circles' equations $x^2 + y^2 - 10x - 10y + 41 = 0$ $x^2 + y^2 - 24x - 10y + 160 = 0$ is \\_\\_\\_\\_."
     answer: "1"
     explanation: "Answer: 1. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-083"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "If $A = \\begin{bmatrix} 2 & 3 \\\\ 0 & -1 \\end{bmatrix}$, then the value of $det(A^4) + det(A^{10} - (Adj(2A))^{10})$ is equal to \\_\\_\\_\\_."
     answer: "16"
     explanation: "Answer: 16. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-084"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "If the function $f(x) = \\frac{\\cos(\\sin x) - \\cos x}{x^4}$ is continuous at each point in its domain and $f(0) = \\frac{1}{k}$, then $k$ is \\_\\_\\_\\_."
     answer: "6"
     explanation: "Answer: 6. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-085"
+    topic: "jee/mathematics/calculus/differentiation"
     difficulty: "medium"
     stem: "If $f(x) = \\sin\\left(\\cos^{-1}\\left(\\frac{1 - 2x}{1 + 2x}\\right)\\right)$ and its first derivative with respect to $x$ is $-\\frac{b}{a} \\log_e 2$ when $x = 1$, where $a$ and $b$ are integers, then the minimum value of $|a^2 - b^2|$ is \\_\\_\\_\\_."
     answer: "481"
     explanation: "Answer: 481. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-086"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "The maximum value of $z$ in the following equation $z = 6xy + y^2$, where $3x + 4y \\leq 100$ and $4x + 3y \\leq 75$ for $x \\geq 0$ and $y \\geq 0$ is"
     answer: "904"
     explanation: "Answer: 904. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-087"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "If $[\\cdot]$ represents the greatest integer function, then the value of $\\left| \\int_0^{\\sqrt{\\frac{\\pi}{2}}} \\left( [x^2] - \\cos x \\right) dx \\right|$ is \\_\\_\\_\\_."
     answer: "1"
     explanation: "Answer: 1. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-088"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If $\\vec{a} = \\alpha \\hat{i} + \\beta \\hat{j} + 3 \\hat{k}$, $\\vec{b} = -\\beta \\hat{i} - \\alpha \\hat{j} - \\hat{k}$ and $\\vec{c} = \\hat{i} - 2 \\hat{j} - \\hat{k}$ such that $\\vec{a} \\cdot \\vec{b} = 1$ and $\\vec{b} \\cdot \\vec{c} = -3$, then $\\frac{1}{3} ( (\\vec{a} \\times \\vec{b}) \\cdot \\vec{c} )$ is equal to \\_\\_\\_\\_."
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-089"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If the equation of the plane passing through the line of intersection of the planes $2x - 7y + 4z - 3 = 0$, $3x - 5y + 4z + 11 = 0$ and the point $(-2, 1, 3)$ is $ax + by + cz - 7 = 0$, then the value of $2a + b + c - 7$ is \\_\\_\\_\\_."
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2021 (17 Mar, Shift 1)."
 
   - slug: "jee-main-2021-03-17-s1-090"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "Let there be three independent events $E_1$, $E_2$ and $E_3$. The probability that only $E_1$ occurs is $\\alpha$ only $E_2$ occurs is $\\beta$ and only $E_3$ occurs is $\\gamma$. Let $p$ denote the probability of none of events occurs that satisfies the equations $(\\alpha - 2\\beta)p = \\alpha\\beta$ and $(\\beta - 3\\gamma)p = 2\\beta\\gamma$. All the given probabilities are assumed to lie in the interval $(0,1)$. Then, $\\frac{\\text{Probability of occurrence of } E_1}{\\text{Probability of occurrence of } E_3}$ is equal to \\_\\_\\_\\_."
     answer: "6"

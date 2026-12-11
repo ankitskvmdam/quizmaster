@@ -2,9 +2,10 @@ slug: "2022-06-24-s1"
 title: "JEE Main 2022 (24 Jun, Shift 1)"
 date: "2022-06-24"
 label: "24 Jun, Shift 1"
-source: "AcadXL PDF of the JEE Main 2022 paper, 24 Jun Shift 1, with its answer key."
+source: "AcadXL PDF of the JEE Main 2022 paper, 24 Jun Shift 1, with its answer key. Left out: Q37 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2022-06-24-s1-001"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "Identify the pair of physical quantities which have different dimensions:"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-002"
+    topic: "jee/physics/mechanics/circular-motion"
     difficulty: "medium"
     stem: "A boy ties a stone of mass 100g to the end of a 2m long string and whirls it around in a horizontal plane. The string can withstand the maximum tension of 80N. If the maximum speed with which the stone can revolve is $\\frac{K}{\\pi}revmin^{-1}$. The value of K is:"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-003"
+    topic: "jee/physics/mechanics/motion-in-a-plane"
     difficulty: "medium"
     stem: "A projectile is projected with velocity of $25ms^{-1}$ at an angle $\\theta$ with the horizontal. After $t$ seconds its inclination with horizontal becomes zero. If $R$ represents horizontal range of the projectile, the value of $\\theta$ will be: [use $useg = 10ms^{-2}$]"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-004"
+    topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
     stem: "A block of mass $10kg$ starts sliding on a surface with an initial velocity of $9.8ms^{-1}$. The coefficient of friction between the surface and block is $0.5$. The distance covered by the block before coming to rest is: [use $g = 9.8ms^{-2}$]"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-005"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "A particle experiences a variable force $\\vec{F} = (4x\\hat{i} + 3y^{2}\\hat{j})$ in a horizontal $x - y$ plane. Assume distance in meters and force is newton. If the particle moves from point $(1, 2)$ to point $(2, 3)$ in the $x - y$ plane, then Kinetic Energy changes by:"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-006"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "The approximate height from the surface of earth at which the weight of the body becomes $\\frac{1}{3}$ of its weight on the surface of earth is: [Radius of earth R = 6400km and $\\sqrt{3}$ = 1.732]"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-007"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "The bulk modulus of a liquid is 3 $\\times 10^{10}Nm^{-2}.$ The pressure required to reduce the volume of liquid by 2 is:"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-008"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "Two metallic blocks $M_1$ and $M_2$ of same area of cross-section are connected to each other (as shown in figure). If the thermal conductivity of $M_2$ is K then the thermal conductivity of $M_1$ will be: [Assume steady state heat conduction]\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2022-06-24-s1/p3_q3_1.png)"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-009"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "A Carnot engine whose heat sinks at 27°C, has an efficiency of 25. By how many degrees should the temperature of the source be changed to increase the efficiency by 100 of the original efficiency?"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-010"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "The equations of two waves are given by: $y_1 = 5 \\sin 2\\pi (x - vt) \\, cm$ $y_2 = 3 \\sin 2\\pi (x - vt + 1.5) \\, cm$ These waves are simultaneously passing through a string. The amplitude of the resulting wave is:"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-011"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "A vertical electric field of magnitude $4.9 \\times 10^5 \\, NC^{-1}$ just prevents a water droplet of a mass $0.1g$ from falling. The value of charge on the droplet will be: (Given $g = 9.8 \\, ms^{-2}$)"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-012"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "A parallel plate capacitor is formed by two plates each of area $30\\pi cm^2$ separated by $1 mm$. A material of dielectric strength $3.6 \\times 10^7 V m^{-1}$ is filled between the plates. If the maximum charge that can be stored on the capacitor without causing any dielectric breakdown is $7 \\times 10^{-6} C$, the value of dielectric constant of the material is: [Use $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9 Nm^2C^{-2}$]"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-013"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "Two identical cells each of emf $1.5 V$ are connected in parallel across a parallel combination of two resistors each of resistance $20 \\Omega$. A voltmeter connected in the circuit measures $1.2 V$. The internal resistance of each cell is:"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-014"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "The magnetic field at the centre of a circular coil of radius $r$, due to current $I$ flowing through it, is $B$. The magnetic field at a point along the axis at a distance $\\frac{r}{2}$ from the centre is:"
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-015"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "Given below are two statements: One is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): In a uniform magnetic field, speed and energy remains the same for a moving charged particle. Reason (R): Moving charged particle experiences magnetic force perpendicular to its direction of motion."
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-016"
+    topic: "jee/physics/electricity/alternating-current"
     difficulty: "medium"
     stem: "A resistance of $40\\Omega$ is connected to a source of alternating current rated $220V$, $50Hz$. Find the time taken by the current to change from its maximum value to the rms value:"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-017"
+    topic: "jee/physics/electricity/electromagnetic-waves"
     difficulty: "medium"
     stem: "A plane electromagnetic wave travels in a medium of relative permeability $1.61$ and relative permittivity $6.44$. If magnitude of magnetic intensity is $4.5 \\times 10^{-2}Am^{-1}$ at a point, what will be the approximate magnitude of electric field intensity at that point? (Given: Permeability of free space $\\mu_0 = 4\\pi \\times 10^{-7}NA^{-2}$, speed of light in vacuum $c = 3 \\times 10^{8}ms^{-1}$)"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-018"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "Choose the correct option from the following options given below:"
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-019"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "Nucleus A is having mass number 220 and its binding energy per nucleon is 5.6MeV. It splits in two fragments B and C of mass numbers 105 and 115. The binding energy of nucleons in B and C is 6.4MeV per nucleon. The energy Q released per fission will be:"
     options:
@@ -225,66 +244,77 @@ questions:
     explanation: "Answer: (C). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-021"
+    topic: "jee/physics/mechanics/motion-in-a-straight-line"
     difficulty: "medium"
     stem: "From the top of a tower, a ball is thrown vertically upward which reaches the ground in 6s. A second ball thrown vertically downward from the same position with the same speed reaches the ground in 1.5s. A third ball released, from the rest from the same location, will reach the ground in \\_\\_\\_\\_ s."
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-022"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "A ball of mass 100g is dropped from a height $h = 10\\,cm$ on a platform fixed at the top of a vertical spring (as shown in figure). The ball stays on the platform and the platform is depressed by a distance $\\frac{h}{2}$. The spring constant is \\_\\_\\_\\_ $N\\,m^{-1}$ (Use $g = 10\\,m\\,s^{-2}$)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2022-06-24-s1/p8_q2_1.png)"
     answer: "120"
     explanation: "Answer: 120. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-023"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A metre scale is balanced on a knife edge at its centre. When two coins, each of mass 10g are put one on the top of the other at the 10.0cm mark the scale is found to be balanced at 40.0cm mark. The mass of the metre scale is found to be $x \\times 10^{-2}\\,kg$. The value of $x$ is \\_\\_\\_\\_."
     answer: "6"
     explanation: "Answer: 6. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-024"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "0.056kg of Nitrogen is enclosed in a vessel at a temperature of $127\\degree$ C. The amount of heat required to double the speed of its molecules is \\_\\_\\_\\_ kcal."
     answer: "12"
     explanation: "Answer: 12. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-025"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "In a potentiometer arrangement, a cell gives a balancing point at 75cm length of wire. This cell is now replaced by another cell of unknown emf. If the ratio of the emf's of two cells respectively is 3 : 2, the difference in the balancing length of the potentiometer wire in above two cases will be \\_\\_\\_\\_ cm."
     answer: "25"
     explanation: "Answer: 25. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-026"
+    topic: "jee/physics/electricity/alternating-current"
     difficulty: "medium"
     stem: "As shown in the figure an inductor of inductance 200mH is connected to an AC source of emf 220V and frequency 50Hz. The instantaneous voltage of the source is 0V when the peak value of current is $\\frac{\\sqrt{a}}{\\pi}$ A. The value of a is \\_\\_\\_\\_.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2022-06-24-s1/p9_q3_1.png)"
     answer: "242"
     explanation: "Answer: 242. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-027"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "Two identical thin biconvex lenses of focal length 15cm and refractive index 1.5 are in contact with each other. The space between the lenses is filled with a liquid of refractive index 1.25. The focal length of the combination is \\_\\_\\_\\_ cm."
     answer: "10"
     explanation: "Answer: 10. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-028"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "Sodium light of wavelengths 650nm and 655nm is used to study diffraction at a single slit of aperture 0.5mm. The distance between the slit and the screen is 2.0m. The separation between the positions of the first maxima of diffraction pattern obtained in the two cases is \\_\\_\\_\\_ $\\times 10^{-5}$ m"
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-029"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "When light of frequency twice the threshold frequency is incident on the metal plate, the maximum velocity of emitted electron is v1. When the frequency of incident radiation is increased to five times the threshold value, the maximum velocity of emitted electron becomes v2. If v2 = x v1, the value of x will be \\_\\_\\_\\_."
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-030"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "A transistor is used in common-emitter mode in an amplifier circuit. When a signal of 10mV is added to the base-emitter voltage, the base current changes by $10\\mu$ A and the collector current changes by 1.5m.A. The load resistance is $5k\\Omega.$ The voltage gain of the transistor will be \\_\\_\\_\\_."
     answer: "750"
     explanation: "Answer: 750. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-031"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "If a rocket runs on a fuel ($C_{15}H_{30}$) and liquid oxygen, the weight of oxygen required and $CO_2$ released for every litre of fuel respectively are: (Given : density of the fuel is $0.756g/mL$)"
     options:
@@ -296,6 +326,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-032"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "Consider the following pairs of electrons (A) (a) $n = 3, l = 1, m_l = 1, m_s = +\\frac{1}{2}$ (b) $n = 3, l = 2, m_l = 1, m_s = +\\frac{1}{2}$ (B) (a) $n = 3, l = 2, m_l = -2, m_s = -\\frac{1}{2}$ (b) $n = 3, l = 2, m_l = -1, m_s = -\\frac{1}{2}$ (C) (a) $n = 4, l = 2, m_l = 2, m_s = +\\frac{1}{2}$ (b) $n = 3, l = 2, m_l = 2, m_s = +\\frac{1}{2}$"
     options:
@@ -307,6 +338,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-033"
+    topic: "jee/chemistry/physical-chemistry/chemical-equilibrium"
     difficulty: "medium"
     stem: "For a reaction at equilibrium\n$A(g) \\rightleftharpoons B(g) + \\frac{1}{2}C(g)$\nthe relation between dissociation constant ($K$), degree of dissociation ($\\alpha$) and equilibrium pressure ($p$) is given by :"
     options:
@@ -318,6 +350,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-034"
+    topic: "jee/chemistry/inorganic-chemistry/hydrogen"
     difficulty: "medium"
     stem: "The highest industrial consumption of molecular hydrogen is to produce compound of element :"
     options:
@@ -329,6 +362,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-035"
+    topic: "jee/chemistry/inorganic-chemistry/s-block-elements"
     difficulty: "medium"
     stem: "Which of the following statements are correct? (A) Both LiCl and MgCl2 are soluble in ethanol. (B) The oxides Li2O and MgO combine with excess of oxygen to give superoxide. (C) LiF is less soluble in water than other alkali metal fluorides. (D) Li2O is more soluble in water than other alkali metal oxides."
     options:
@@ -340,6 +374,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-036"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "Identify the correct statement for B2H6 from those given below. (A) In B2H6, all B–H bonds are equivalent. (B) In B2H6, there are four 3-centre-2-electron bonds. (C) B2H6 is a Lewis acid. (D) B2H6 can be synthesized from both BF3 and NaBH4. (E) B2H6 is a planar molecule."
     options:
@@ -350,18 +385,8 @@ questions:
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2022 (24 Jun, Shift 1)."
 
-  - slug: "jee-main-2022-06-24-s1-037"
-    difficulty: "medium"
-    stem: "Which of the following is an example of conjugated diketone?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2022-06-24-s1/p14_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2022-06-24-s1/p14_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2022-06-24-s1/p14_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2022-06-24-s1/p14_q1_4.png)"
-    options:
-      A: "$\\mathrm{CH_3-C(=O)-CH_2-CH_2-CH_2-C(=O)-CH_3}$"
-      B: "$\\mathrm{CH_3-C(=O)-CH_2- \\chemfig{*6(-=-=-=)}-C(=O)}$"
-      C: "$\\mathrm{\\chemfig{*6(-=-=-=)}-C(=O)-C(=O)}$"
-      D: "$\\mathrm{\\chemfig{苯环-C(=O)-CH_2-CH_2-C(=O)-CH_3}}$"
-    answer: "C"
-    explanation: "Answer: (C). From JEE Main 2022 (24 Jun, Shift 1)."
-
   - slug: "jee-main-2022-06-24-s1-038"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "In the given reaction sequence, the major product 'C' is :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2022-06-24-s1/p14_q2_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2022-06-24-s1/p14_q2_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2022-06-24-s1/p14_q2_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2022-06-24-s1/p14_q2_4.png)"
     options:
@@ -373,6 +398,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-039"
+    topic: "jee/chemistry/physical-chemistry/surface-chemistry"
     difficulty: "medium"
     stem: "Given below are two statements: Statement I : Emulsions of oil in water are unstable and sometimes they separate into two layers on standing. Statement II : For stabilisation of an emulsion, excess of electrolyte is added."
     options:
@@ -384,6 +410,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-040"
+    topic: "jee/chemistry/inorganic-chemistry/isolation-of-elements"
     difficulty: "medium"
     stem: "List - I (Ore Name) A. Sphalerite B. Calamine C. Galena D. Siderite List - II (Chemical Formula) I. FeCO3 II. PbS III. ZnCO3 IV. ZnS"
     options:
@@ -395,6 +422,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-041"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "Which one of the following elemental forms is not present in the enamel of the teeth?"
     options:
@@ -406,6 +434,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-042"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "The most stable trihalide of nitrogen is."
     options:
@@ -417,6 +446,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-043"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "Given below are the oxides : $Na_2O, As_2O_3, N_2O, NO$ and $Cl_2O_7$. Number of amphoteric oxides is :"
     options:
@@ -428,6 +458,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-044"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "List - I\n(Complex / Molecule)\nA. $[PtCl_4]^{2-}$\nB. $BrF_5$\nC. $PCl_5$\nD. $[Co(NH_3)_6]^{3+}$\nList - II\n(Hybridization)\nI. $sp^3$ d\nII. $d^2 sp^3$\nIII. $dsp^2$\nIV. $sp^3 d^2$"
     options:
@@ -439,6 +470,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-045"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "The major product of the above reactions is"
     options:
@@ -450,6 +482,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-046"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "Two statements are given belwo : Statement I: The melting point of monocarboxylic acid with even number of carbon atoms is higher than that of with odd number of carbon atoms acid immediately below and above it in the series. Statement II: The solubility of monocarboxylic acids in water decreases with increase in molar mass."
     options:
@@ -461,6 +494,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-047"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "A polysaccharide 'X' on boiling with dil $H_2SO_4$ at 393K under 2 - 3atm pressure yields 'Y' 'Y' on treatment with bromine water gives gluconic acid. 'X' contains $\\beta$-glycosidic linkages only. Compound 'X' is :"
     options:
@@ -472,6 +506,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-048"
+    topic: "jee/chemistry/organic-chemistry/polymers"
     difficulty: "medium"
     stem: "Which of the following is an example of polyester?"
     options:
@@ -483,6 +518,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-049"
+    topic: "jee/chemistry/organic-chemistry/chemistry-in-everyday-life"
     difficulty: "medium"
     stem: "Which of the following is not a broad spectrum antibiotic?"
     options:
@@ -494,6 +530,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-050"
+    topic: "jee/chemistry/inorganic-chemistry/salt-analysis"
     difficulty: "medium"
     stem: "During the qualitative analysis of salt with cation $y^{2+}$, addition of a reagent ($X$) to alkaline solution of the salt gives a bright red precipitate. The reagent ($X$) and the cation ($y^{2+}$) present respectively are:"
     options:
@@ -505,66 +542,77 @@ questions:
     explanation: "Answer: (A). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-051"
+    topic: "jee/chemistry/physical-chemistry/chemical-equilibrium"
     difficulty: "medium"
     stem: "$2O_3(g) \\rightleftharpoons 3O_2(g)$\nAt $300K$, ozone is fifty percent dissociated. The standard free energy change at this temperature and $1atm$ pressure is ($-\\ldots\\ldots Jmol^{-1}$). (Nearest integer)"
     answer: "747"
     explanation: "Answer: 747. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-052"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "A $0.166g$ sample of an organic compound was digested with conc. $H_2SO_4$ and then distilled with $NaOH$. The ammonia gas evolved was passed through $50.0mL$ of $0.5NH_2SO_4$. The used acid required $30.0mL$ of $0.25N NaOH$ for complete neutralization. The mass percentage of nitrogen in the organic compound is"
     answer: "63"
     explanation: "Answer: 63. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-053"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "Number of electrophilic centres in the given compound is \\_\\_\\_\\_\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2022-06-24-s1/p20_q4_1.png)"
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-054"
+    topic: "jee/chemistry/organic-chemistry/hydrocarbons"
     difficulty: "medium"
     stem: "The major product 'A' of the following given reaction has $......sp^2$ hybridized carbon atoms. 2,7-Dimethyl-2,6-octadiene $\\rightarrow H^+ A_{MajorProduct}$"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-055"
+    topic: "jee/chemistry/physical-chemistry/solid-state"
     difficulty: "medium"
     stem: "Atoms of element X form hcp lattice and those of element Y occupy 2/3 of its tetrahedral voids. The percentage of element X in the lattice is (Nearest integer)"
     answer: "43"
     explanation: "Answer: 43. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-056"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "The osmotic pressure of blood is 7.47 bar at 300K. To inject glucose to a patient intravenously, it has to be isotonic with blood. The concentration of glucose solution in $....gL^{-1}$ is (Molar mass of glucose = $180gmol^{-1},$ R = $0.083Lbar^{-1}mol^{-1})$ (Nearest integer)"
     answer: "54"
     explanation: "Answer: 54. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-057"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "The cell potential for the following cell Pt | $H_2(g)$ | $H^+(aq)$ || $Cu^{2+}(0.01M)$ | Cu(s) is 0.576V at 298K. The pH of the solution is (Nearest integer) (Given: $E^o_{Cu^{2+}/Cu}$ = 0.34V and $\\frac{2.303RT}{F}$ = 0.06V)"
     answer: "5"
     explanation: "Answer: 5. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-058"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "The rate constants for decomposition of acetaldehyde have been measured over the temperature range 700 – 1000K. The data has been analysed by plotting lnk vs $\\frac{10^3}{T}$ graph. The value of activation energy for the reaction is kJmol$^{-1}$. (Nearest integer) (Given: R = 8.31JK$^{-1}$mol$^{-1}$)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2022-06-24-s1/p22_q1_1.png)"
     answer: "154"
     explanation: "Answer: 154. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-059"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "The difference in oxidation state of chromium in chromate and dichromate salts is"
     answer: "0"
     explanation: "Answer: 0. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-060"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "In the cobalt-carbonyl complex: $[Co_2(CO)_8]$, number of Co – Co bonds is \"X\" and terminal CO ligands is \"Y\". X + Y ="
     answer: "7"
     explanation: "Answer: 7. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-061"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "If the sum of the squares of the reciprocals of the roots $\\alpha$ and $\\beta$ of the equation $3x^2 + \\lambda x - 1 = 0$ is 15, then $6(\\alpha^3 + \\beta^3)^2$ is equal to"
     options:
@@ -576,6 +624,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-062"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "Let $A = \\{z \\in C : 1 \\leq |z - (1 + i)| \\leq 2\\}$ and $B = \\{z \\in A : |z - (1 - i)| = 1\\}$. Then, $B$"
     options:
@@ -587,6 +636,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-063"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "If $\\{a_i\\}_{i=1}^n$, where $n$ is an even integer, is an arithmetic progression with common difference 1, and $\\sum_{i=1}^n a_i = 192$, $\\sum_{i=1}^{n/2} a_{2i} = 120$, then $n$ is equal to"
     options:
@@ -598,6 +648,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-064"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "The remainder when $3^{2022}$ is divided by 5 is"
     options:
@@ -609,6 +660,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-065"
+    topic: "jee/mathematics/trigonometry/trigonometric-functions-and-equations"
     difficulty: "medium"
     stem: "Let $S = \\{\\theta \\in [-\\pi, \\pi] - \\{\\pm \\frac{\\pi}{2}\\} : \\sin \\theta \\tan \\theta + \\tan \\theta = \\sin 2\\theta\\}$. If $T = \\sum_{\\theta \\in S} \\cos 2\\theta$, then $T + n(S)$ is equal to"
     options:
@@ -620,6 +672,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-066"
+    topic: "jee/mathematics/coordinate-geometry/parabola"
     difficulty: "medium"
     stem: "Let $x^2 + y^2 + Ax + By + C = 0$ be a circle passing through $(0, 6)$ and touching the parabola $y = x^2$ at $(2, 4)$. Then $A + C$ is equal to \\_\\_\\_\\_"
     options:
@@ -631,6 +684,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-067"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Let $\\lambda x - 2y = \\mu$ be a tangent to the hyperbola $a^2x^2 - y^2 = b^2$. Then $\\left(\\frac{\\lambda}{a}\\right)^2 - \\left(\\frac{\\mu}{b}\\right)^2$ is equal to"
     options:
@@ -653,6 +707,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-069"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let $S = \\{\\sqrt{n} : 1 \\leq n \\leq 50 \\text{ and } n \\text{ is odd}\\}$. Let $a \\in S$ and $A = \\begin{bmatrix} 1 & 0 & a \\\\ -1 & 1 & 0 \\\\ -a & 0 & 1 \\end{bmatrix}$. If $\\sum_{a \\in S} \\det(\\text{adj } A) = 100\\lambda$, then $\\lambda$ is equal to"
     options:
@@ -664,6 +719,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-070"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "The number of values of $\\alpha$ for which the system of equations\n$x + y + z = \\alpha$\n$\\alpha x + 2\\alpha y + 3z = -1$\n$x + 3\\alpha y + 5z = 4$\nis inconsistent, is"
     options:
@@ -675,6 +731,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-071"
+    topic: "jee/mathematics/trigonometry/inverse-trigonometric-functions"
     difficulty: "medium"
     stem: "The set of all values of $k$ for which $(\\tan^{-1}x)^3 + (\\cot^{-1}x)^3 = k\\pi^3, x \\in \\mathbb{R}$, is the interval"
     options:
@@ -686,6 +743,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-072"
+    topic: "jee/mathematics/trigonometry/inverse-trigonometric-functions"
     difficulty: "medium"
     stem: "The domain of $f(x) = \\dfrac{\\cos^{-1} \\left( \\dfrac{x^2 - 5x + 6}{x^2 - 9} \\right)}{\\log(x^2 - 3x + 2)}$ is"
     options:
@@ -697,6 +755,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-073"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "The sum of absolute maximum and absolute minimum values of the function $f(x) = |2x^2 + 3x - 2| + \\sin x \\cos x$ in the interval $[0,1]$ is"
     options:
@@ -708,6 +767,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-074"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "If the tangent at the point $(x_1,y_1)$ on the curve $y = x^3 + 3x^2 + 5$ passes through the origin, then $(x_1,y_1)$ does NOT lie on the curve"
     options:
@@ -719,6 +779,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-075"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "For the function $f(x) = 4\\log_e (x - 1) - 2x^2 + 4x + 5, x > 1$, which one of the following is NOT correct?"
     options:
@@ -730,6 +791,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-076"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "If $x = x(y)$ is the solution of the differential equation $y \\frac{dx}{dy} = 2x + y^3 (y + 1) e^{y}, x(1) = 0$; then $x(e)$ is equal to"
     options:
@@ -741,6 +803,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-077"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "The surface area of a balloon of spherical shape being inflated, increases at a constant rate. If initially, the radius of balloon is 3 units and after 5 seconds, it becomes 7 units, then its radius after 9 seconds is"
     options:
@@ -752,6 +815,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-078"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $\\hat{a}, \\hat{b}$ be unit vectors. If $\\vec{c}$ be a vector such that the angle between $\\hat{a}$ and $\\vec{c}$ is $\\frac{\\pi}{12}$, and $\\hat{b} = \\vec{c} + 2 (\\vec{c} \\times \\hat{a})$, then $|6\\vec{c}|^2$ is equal to:"
     options:
@@ -763,6 +827,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-079"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "If a random variable $X$ follows the Binomial distribution $B(33,p)$ such that $3P(X=0)=P(X=1)$, then the value of $\\frac{P(X=15)}{P(X=18)}-\\frac{P(X=16)}{P(X=17)}$ is equal to"
     options:
@@ -774,6 +839,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-080"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "Bag $A$ contains 2 white, 1 black and 3 red balls and bag $B$ contains 3 black, 2 red and $n$ white balls. One bag is chosen at random and 2 balls drawn from it at random are found to be 1 red and 1 black. If the probability that both balls come from Bag $A$ is $\\frac{6}{11}$, then $n$ is equal to \\_\\_\\_\\_"
     options:
@@ -785,60 +851,70 @@ questions:
     explanation: "Answer: (C). From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-081"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "In an examination, there are 5 multiple choice questions with 3 choices, out of which exactly one is correct. There are 3 marks for each correct answer, $-2$ marks for each wrong answer and 0 mark if the question is not attempted. Then, the number of ways a student appearing in the examination gets 5 marks is \\_\\_\\_\\_"
     answer: "40"
     explanation: "Answer: 40. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-082"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "Let $A\\left(\\frac{3}{\\sqrt{a}},\\sqrt{a}\\right)$, $a>0$, be a fixed point in the $xy$-plane. The image of $A$ in $y$-axis be $B$ and the image of $B$ in $x$-axis be $C$. If $D(3\\cos\\theta, a\\sin\\theta)$, is a point in the fourth quadrant such that the maximum area of $\\Delta ACD$ is 12 square units, then $a$ is equal to \\_\\_\\_\\_"
     answer: "8"
     explanation: "Answer: 8. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-083"
+    topic: "jee/mathematics/coordinate-geometry/ellipse"
     difficulty: "medium"
     stem: "If two tangents drawn from a point $(\\alpha, \\beta)$ lying on the ellipse $25x^2 + 4y^2 = 1$ to the parabola $y^2 = 4x$ are such that the slope of one tangent is four times the other, then the value of $(10\\alpha + 5)^2 + (16\\beta^2 + 50)^2$ equals \\_\\_\\_\\_"
     answer: "2929"
     explanation: "Answer: 2929. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-084"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "The number of one-one functions $f: \\{a, b, c, d\\} \\to \\{0, 1, 2, \\dots, 10\\}$ such that $2f(a) - f(b) + 3f(c) + f(d) = 0$ is \\_\\_\\_\\_"
     answer: "31"
     explanation: "Answer: 31. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-085"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "The number of points where the function $f(x) = \\begin{cases} |2x^2 - 3x - 7| & \\text{if } x \\leq -1 \\\\ [4x^2 - 1] & \\text{if } -1 < x < 1, \\text{ where } [t] \\text{ denotes the greatest integer } \\leq t, \\\\ |x + 1| + |x - 2| & \\text{if } x \\geq 1 \\end{cases}$ is discontinuous is \\_\\_\\_\\_"
     answer: "7"
     explanation: "Answer: 7. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-086"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "Let $\\max_{0 \\leq x \\leq 2} \\left\\{ \\frac{9 - x^2}{5 - x} \\right\\} = \\alpha$ and $\\min_{0 \\leq x \\leq 2} \\left\\{ \\frac{9 - x^2}{5 - x} \\right\\} = \\beta$. If $\\int_{\\beta - \\frac{1}{3}}^{2\\alpha - 1} \\max \\left\\{ \\frac{9 - x^2}{5 - x}, x \\right\\} dx = \\alpha_1 + \\alpha_2 \\log_e \\left( \\frac{8}{15} \\right)$, then $\\alpha_1 + \\alpha_2$ is equal to \\_\\_\\_\\_"
     answer: "34"
     explanation: "Answer: 34. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-087"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "If $f(\\theta) = \\sin \\theta + \\int_{-\\frac{1}{2}\\pi}^{\\frac{1}{2}\\pi} (\\sin \\theta + t \\cos \\theta) \\cdot f(t) dt$, then $\\left| \\int_0^\\frac{\\pi}{2} f(\\theta) d\\theta \\right|$ is \\_\\_\\_\\_"
     answer: "1"
     explanation: "Answer: 1. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-088"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "Let $S$ be the region bounded by the curves $y = x^3$ and $y^2 = x$. The curve $y = 2|x|$ divides $S$ into two regions of areas $R_1$ and $R_2$. If $\\max |R_1, R_2| = R_2$, then $\\frac{R_2}{R_1}$ is equal to \\_\\_\\_\\_"
     answer: "19"
     explanation: "Answer: 19. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-089"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If the shortest distance between the lines $\\vec{r} = (-\\hat{i} + 3\\hat{k}) + \\lambda (\\hat{i} - a\\hat{j})$ and $\\vec{r} = (-\\hat{j} + 2\\hat{k}) + \\mu (\\hat{i} - \\hat{j} + \\hat{k})$ is $\\sqrt{\\frac{2}{3}}$, then the integral value of $a$ is equal to \\_\\_\\_\\_"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2022 (24 Jun, Shift 1)."
 
   - slug: "jee-main-2022-06-24-s1-090"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let a line having direction ratios $1, -4, 2$ intersect the lines $\\frac{x-7}{3} = \\frac{y-1}{-1} = \\frac{z+2}{1}$ and $\\frac{x}{2} = \\frac{y-7}{3} = \\frac{z}{1}$ at the points $A$ and $B$. Then $(AB)^2$ is equal to \\_\\_\\_\\_"
     answer: "84"

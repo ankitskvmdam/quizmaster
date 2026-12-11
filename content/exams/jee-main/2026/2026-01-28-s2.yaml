@@ -5,6 +5,7 @@ label: "28 Jan, Shift 2"
 source: "AcadXL PDF of the JEE Main 2026 paper, 28 January Shift 2, with its answer key. Left out: Q13 (its picture options could not be separated)."
 questions:
   - slug: "jee-main-2026-01-28-s2-001"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "Match List - I with List - II.\nList - I\nA. Coefficient of viscosity\nB. Surface tension\nC. Pressure\nD. Surface energy\nList - II\nI. $[ML^{-1}T^{-1}]$\nII. $[ML^{0}T^{-2}]$\nIII. $[ML^{-1}T^{-2}]$\nIV. $[ML^{2}T^{-2}]$\nChoose the correct answer from the options given below :"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-002"
+    topic: "jee/physics/mechanics/motion-in-a-plane"
     difficulty: "medium"
     stem: "A particle starts moving from time $t=0$ and its coordinate is given as $x(t)=4t^3-3t$\nA. The particle returns to its original position (origin) 0.866 units later\nB. The particle is 1 unit away from origin at its turning point\nC. Acceleration of the particle is non-negative\nD. The particle is 0.5 units away from origin at its turning point\nE. Particle never turns back as acceleration is non-negative\nChoose the correct answer from the options given below :"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-003"
+    topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
     stem: "A small block of mass $m$ slides down from the top of a frictionless inclined surface, while the inclined plane is moving towards left with constant acceleration $a_0$. The angle between the inclined plane and ground is $\\theta$ and its base length is $L$. Assuming that initially the small block is at the top of the inclined plane, the time it takes to reach the lowest point of the inclined plane is .\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-28-s2/p2_q1_1.png)"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-004"
+    topic: "jee/physics/mechanics/vector-algebra"
     difficulty: "medium"
     stem: "When the position vector $\\vec{r} = x\\hat{i} + y\\hat{j} + z\\hat{k}$ changes sign as $-\\vec{r}$, which one of the following vector will not flip under sign change?"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-005"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "The mean free path of a molecule of diameter $5 \\times 10^{-10}$ m at the temperature $41^\\circ$C and pressure $1.38 \\times 10^{5}$ Pa, is given as \\_\\_\\_\\_ m."
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-006"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "As shown in the figure, a spring is kept in a stretched position with some extension by holding the masses $1$ kg and $0.2$ kg with a separation more than spring natural length and are released. Assuming the horizontal surface to be frictionless, the angular frequency (in SI unit) of the system is: $k = 150$ N/m\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-28-s2/p3_q2_1.png)"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-007"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "The time period of a simple harmonic oscillator is $T = 2\\pi \\sqrt{\\frac{k}{m}}$. Measured value of mass ($m$) of the object is $10$ g with an accuracy of $10$ mg and time for $50$ oscillations of the spring is found to be $60$ s using a watch of $2$ s resolution. Percentage error in determination of spring constant ($k$) is \\_\\_\\_\\_ %."
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-008"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "The speed of a longitudinal wave in a metallic bar is 400 m/s. If the density and Young's modulus of the bar material are increased by 0.5% and 1%, respectively then the speed of the wave is changed approximately to \\_\\_\\_\\_ m/s."
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-009"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "Identify the correct statements: A. Electrostatic field lines form closed loops. B. The electric field lines point radially outward when charge is greater than zero. C. The Gauss - Law is valid only for inverse - square force. D. The workdone in moving a charged particle in a static electric field around a closed path is zero. E. The motion of a particle under Coulomb's force must take place in a plane."
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-010"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "Identify the correct statements: A. Effective capacitance of a series combination of capacitors is always smaller than the smallest capacitance of the capacitor in the combination. B. When a dielectric medium is placed between the charged plates of a capacitor, displacement of charges cannot occur due to insulation property of dielectric. C. Increasing of area of capacitor plate or decreasing of thickness of dielectric is an alternate method to increase the capacitance. D. For a point charge, concentric spherical shells centered at the location of the charge are equipotential surfaces."
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-011"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "A Wheatstone bridge is initially at room temperature and all arms of the bridge have same value of resistances ($R_1 = R_2 = R_3 = R_4$). When $R_3$ resistance is heated to some temperature, its resistance value has gone up by 10%. The potential difference ($V_a - V_b$) (after $R_3$ is heated) is \\_\\_\\_\\_ V.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-28-s2/p5_q1_1.png)"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-012"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "Which one of the following is not a measurable quantity?"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-014"
+    topic: "jee/physics/electricity/electromagnetic-waves"
     difficulty: "medium"
     stem: "A plane electromagnetic wave is moving in free space with velocity $c = 3 \\times 10^8$ m/s and its electric field is given as $\\vec{E} = 54\\sin(kz - \\omega t)\\hat{j}$ V/m, where $\\hat{j}$ is the unit vector along $y$-axis. The magnetic field vector $\\vec{B}$ of the wave is:"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-015"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "For a transparent prism, if the angle of minimum deviation is equal to its refracting angle, the refractive index $n$ of the prism satisfies."
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-016"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "A biconvex lens is formed by using two thin planoconvex lenses, as shown in the figure. The refractive index and radius of curved surfaces are also mentioned in figure. When an object is placed on the left side of lens at a distance of 30 cm from the biconvex lens, the magnification of the image will be :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-28-s2/p6_q3_1.png)"
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-017"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "Number of photons of equal energy emitted per second by a 6 mW laser source operating at 663 nm is \\_\\_\\_\\_."
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-018"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "A nucleus has mass number $\\alpha$ and radius $R_\\alpha$. Another nucleus has mass number $\\beta$ and radius $R_\\beta$. If $\\beta = 8\\alpha$ then $R_\\alpha / R_\\beta$ is:"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-019"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "Two p-n junction diodes $D_1$ and $D_2$ are connected as shown in figure. A and B are input signals and C is the output. The given circuit will function as a \\_\\_\\_\\_.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-28-s2/p7_q3_1.png)"
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-020"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "In an experiment, a set of reading are obtained as follows - 1.24 mm, 1.25 mm, 1.23 mm, 1.21 mm. The expected least count of the instrument used in recording these readings is \\_\\_\\_\\_ mm."
     options:
@@ -214,36 +233,42 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-021"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A fly wheel having mass 3 kg and radius 5 m is free to rotate about a horizontal axis. A string having negligible mass is wound around the wheel and the loose end of the string is connected to 3 kg mass. The mass is kept at rest initially and released. Kinetic energy of the wheel when the mass descends by 3 m is \\_\\_\\_\\_ J. (g = 10 $m/s^2)$"
     answer: "30"
     explanation: "Answer: 30. From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-022"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "A thermodynamic system is taken through the cyclic process ABC as shown in the figure. The total work done by the system during the cycle ABC is \\_\\_\\_\\_ J.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-28-s2/p8_q3_1.png)"
     answer: "300"
     explanation: "Answer: 300. From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-023"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "Two tuning forks A and B are sounded together giving rise to 8 beats in 2 s. When fork A is loaded with wax, the beat frequency is reduced to 4 beats in 2 s. If the original frequency of tuning fork B is 380 Hz then original frequency of tuning fork A is \\_\\_\\_\\_ Hz."
     answer: "384"
     explanation: "Answer: 384. From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-024"
+    topic: "jee/physics/electricity/alternating-current"
     difficulty: "medium"
     stem: "An inductor stores 16 J of magnetic field energy and dissipates 32 W of thermal energy due to its resistance when an a.c. current of 2 A (rms) and frequency 50 Hz flows through it. The ratio of inductive reactance to its resistance is \\_\\_\\_\\_. ($\\pi = 3.14$)"
     answer: "314"
     explanation: "Answer: 314. From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-025"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "A beam of light consisting of wavelengths 650 nm and 550 nm illuminates the Young's double slits with separation of 2 mm such that the interference fringes are formed on a screen, placed at a distance of 1.2 m from the slits. The least distance of a point from the central maximum, where the bright fringes due to both the wavelengths coincide, is \\_\\_\\_\\_ $\\times 10^{-5}$ m."
     answer: "429"
     explanation: "Answer: 429. From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-026"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "For the given reaction: $CaCO_3 + 2HCl \\rightarrow CaCl_2 + H_2O + CO_2$ If 90 g $CaCO_3$ is added to 300 mL of HCl which contains 38.55% HCl by mass and has density 1.13 g $mL^{-1},$ then which of the following option is correct? Given molar mass of H, Cl, Ca and O are 1, 35.5, 40 and 16 g $mol^{-1}$ respectively."
     options:
@@ -255,6 +280,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-027"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "The wavelength of photon 'A' is 400 nm. The frequency of photon 'B' is $10^{16}$ $s^{-1}.$ The wave number of photon 'C' is $10^4$ $cm^{-1}.$ The correct order of energy of these photons is:"
     options:
@@ -266,6 +292,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-028"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "Consider the elements N, P, O, S, Cl and F. The number of valence electrons present in the elements with most and least metallic character from the above list is respectively."
     options:
@@ -277,6 +304,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-029"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "Match List - I with List - II according to shape."
     options:
@@ -288,6 +316,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-030"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "The plot of $log_{10}$ K vs 1/T gives a straight line. The intercept and slope respectively are (where K is equilibrium constant)."
     options:
@@ -299,6 +328,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-031"
+    topic: "jee/chemistry/physical-chemistry/chemical-equilibrium"
     difficulty: "medium"
     stem: "Observe the following equilibrium in a 1 L flask. A(g) $\\rightleftharpoons$ B(g). At T(K), the equilibrium concentrations of A and B are 0.5 M and 0.375 M respectively. 0.1 moles of A is added into the flask and heated to T(K) to establish the equilibrium again. The new equilibrium concentrations (in M) of A and B are respectively"
     options:
@@ -310,6 +340,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-032"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "Consider the following reactions $Na_2 B_4O_7 \\xrightarrow{\\Delta}$ 2X + Y $CuSO_4$ + Y $\\xrightarrow{Non-Luminous$ flame} Z + $SO_3$ 2Z + 2X + Carbon $\\xrightarrow{Luminous$ flame} 2Q + $Na_2 B_4O_7$ + CO The oxidation states of Cu in Z and Q, respectively are:"
     options:
@@ -321,6 +352,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-033"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "The cyclic cations having the same number of hyperconjugation are :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-28-s2/p12_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-28-s2/p12_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-28-s2/p12_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-28-s2/p12_q1_4.png)"
     options:
@@ -332,6 +364,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-034"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "Identify the correct statements : The presence of $-NO_2$ group in benzene ring"
     options:
@@ -343,6 +376,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-035"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "Consider the following aqueous solutions. I. 2.2 g Glucose in 125 mL of solution. II. 1.9 g Calcium chloride in 250 mL of solution. III. 9.0 g Urea in 500 mL of solution. IV. 20.5 g Aluminium sulphate in 750 mL of solution. The correct increasing order of boiling point of these solutions will be : [Given : Molar mass in $gmol^{-1}$ : H = 1, C = 12, N = 14, O = 16, Cl = 35.5, Ca = 40, Al = 27 and S = 32]"
     options:
@@ -354,6 +388,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-036"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "Given below are two statements : Statement I : The increasing order of boiling point of hydrogen halides is HCl < HBr < HI < HF. Statement II : The increasing order of melting point of hydrogen halides is HCl < HBr < HF < HI."
     options:
@@ -365,6 +400,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-037"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "Consider the following statements about manganate and permanganate ions. Identify the correct statements. A. The geometry of both manganate and permanganate ions is tetrahedral. B. The oxidation states of Mn in manganate and permanganate are +7 and +6, respectively. C. Oxidation of Mn (II) salt by peroxodisulphate gives manganate ion as the final product. D. Manganate ion is paramagnetic and permanganate ions is diamagnetic. E. Acidified permanganate ion reduces oxalate, nitrite and iodide ions."
     options:
@@ -376,6 +412,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-038"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "The correct increasing order of spin-only magnetic moment values of the complex ions $[MnBr_4]^{2-}$ (A), $[Cu(H_2O)_6]^{2+}$ (B), $[Ni(CN)_4]^{2-}$ (C) and $[Ni(H_2O)_6]^{2+}$ (D) is :"
     options:
@@ -387,6 +424,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-039"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "Which of the following reaction is NOT correctly represented?"
     options:
@@ -398,6 +436,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-040"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "The reactions which produce alcohol as the product are:\nA. $CH_4 + O_2 \\xrightarrow[\\Delta]{Mo_2O_3}$\nB. $2CH_3CH_3 + 3O_2 \\xrightarrow[\\Delta]{(CH_3COO)_2Mn}$\nC. $(CH_3)_3CH \\xrightarrow{KMnO_4}$\nD. $2CH_4 + O_2 \\xrightarrow{Cu/523\\ K/100\\ atm.}$\nE. $CH_3-CH=CH-CH_3 \\xrightarrow{KMnO_4/H^+}$\nChoose the correct answer from the options given below :"
     options:
@@ -409,6 +448,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-041"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "The correct order of acidic strength of the major products formed in the given reactions, is:"
     options:
@@ -420,6 +460,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-042"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "Total number of alkali insoluble solid sulphonamides obtained by reaction of given amines with Hinsberg's reagent is \\_\\_\\_\\_."
     options:
@@ -431,6 +472,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-043"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "A student performed analysis of aliphatic organic compound 'X' which on analysis gave C = 61.01%, H = 15.25%, N = 23.74%. This compound, on treatment with HNO2/H2O produced another compound 'Y' which did not contain any nitrogen atom. However, the compound 'Y' upon controlled oxidation produced another compound 'Z' that responded to iodoform test. The structure of 'X' is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-28-s2/p16_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-28-s2/p16_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-28-s2/p16_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-28-s2/p16_q1_4.png)"
     options:
@@ -442,6 +484,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-044"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "Structures of four disaccharides are given below. Among the given disaccharides, the non-reducing sugar is:"
     options:
@@ -453,6 +496,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-045"
+    topic: "jee/chemistry/organic-chemistry/practical-organic-chemistry"
     difficulty: "medium"
     stem: "A student has been given $0.314$ g of an organic compound and asked to estimate Sulphur. During the experiment, the student has obtained $0.4813$ g of barium sulphate. The percentage of sulphur present in the compound is \\_\\_\\_\\_. (Given Molar mass in $g\\,mol^{-1}$ S : 32, $BaSO_4$ : 233)"
     options:
@@ -464,36 +508,42 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-046"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "Two positively charged particles $m_1$ and $m_2$ have been accelerated across the same potential difference of 200 keV as shown below. [Given mass of $m_1 = 1$ amu and $m_2 = 4$ amu] The deBroglie wavelength of $m_1$ will be $x$ times of $m_2$. The value of $x$ is \\_\\_\\_\\_ (nearest integer)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-28-s2/p17_q2_1.png)"
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-047"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "A volume of $x$ mL of $5\\ M\\ NaHCO_3$ solution was mixed with $10\\ mL$ of $2\\ M\\ H_2CO_3$ solution to make an electrolytic buffer. If the same buffer was used in the following electrochemical cell to record a cell potential of $235.3\\ mV$, then the value of $x = \\ _{mL}$ (nearest integer)."
     answer: "78"
     explanation: "Answer: 78. From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-048"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "For strong electrolyte $\\Lambda_m$ increases slowly with dilution and can be represented by the equation $\\Lambda_m = \\Lambda_m^o - A c^{1/2}$ Molar conductivity values of the solutions of strong electrolyte AB at $18^\\circ C$ are given below:"
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-049"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "$A \\longrightarrow B$ (first reaction)\n$C \\longrightarrow D$ (second reaction)\nConsider the above two first-order reactions. The rate constant for first reaction at 500 K is double of the same at 300 K. At $500\\ K$, $50\\%$ of the reaction becomes complete in 2 hour. The activation energy of the second reaction is half of that of first reaction. If the rate constant at 500 K of the second reaction becomes double of the rate constant of first reaction at the same temperature; then rate constant for the second reaction at 300 K is \\_\\_\\_\\_ $\\times 10^{-1}$ hour $^{-1}$ (nearest integer)."
     answer: "5"
     explanation: "Answer: 5. From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-050"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "The number of isoelectronic species among $Sc^{3+}$, $Cr^{2+}$, $Mn^{3+}$, $Co^{3+}$ and $Fe^{3+}$ is 'n'. If 'n' moles of AgCl is formed during the reaction of complex with formula $CoCl_3(en)_2NH_3$ with excess of $AgNO_3$ solution, then the number of electrons present in the $t_{2g}$ orbital of the complex is \\_\\_\\_\\_."
     answer: "6"
     explanation: "Answer: 6. From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-051"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "Let $A = \\{z \\in \\mathbb{C} : |z-2| \\leqslant 4\\}$ and $B = \\{z \\in \\mathbb{C} : |z-2| + |z+2| = 5\\}$. Then the max $\\{|z_1 - z_2| : z_1 \\in A$ and $z_2 \\in B\\}$ is :"
     options:
@@ -505,6 +555,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-052"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "$\\frac{6}{3^{26}} + \\frac{10\\cdot 1}{3^{25}} + \\frac{10\\cdot 2}{3^{24}} + \\frac{10\\cdot 2^2}{3^{23}} + \\ldots + \\frac{10\\cdot 2^{24}}{3}$ is equal to :"
     options:
@@ -516,6 +567,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-053"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "Let the arithmetic mean of $\\frac{1}{a}$ and $\\frac{1}{b}$ be $\\frac{5}{16}, a > 2$. If $\\alpha$ is such that $a, 4, \\alpha, b$ are in A.P., then the equation $\\alpha x^2 - ax + 2(\\alpha - 2b) = 0$ has:"
     options:
@@ -527,6 +579,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-054"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "The sum of the coefficients of $x^{499}$ and $x^{500}$ in $(1 + x)^{1000} + x(1 + x)^{999} + x^2(1 + x)^{998} + \\cdots + x^{1000}$ is:"
     options:
@@ -538,6 +591,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-055"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Given below are two statements : Statement I: $25^{13} + 20^{13} + 8^{13} + 3^{13}$ is divisible by 7. Statement II: The integral part of $(7 + 4\\sqrt{3})^{25}$ is an odd number."
     options:
@@ -549,6 +603,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-056"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "Let the circle $x^2 + y^2 = 4$ intersect $x$-axis at the points A(a,0), a > 0 and B(b,0). Let P(2 cos α, 2 sin α), 0 < α < π/2 and Q(2 cos β, 2 sin β) be two points such that (α - β) = π/2. Then the point of intersection of AQ and BP lies on:"
     options:
@@ -560,6 +615,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-057"
+    topic: "jee/mathematics/coordinate-geometry/parabola"
     difficulty: "medium"
     stem: "Let A be the focus of the parabola $y^2 = 8x$. Let the line $y = mx + c$ intersect the parabola at two distinct points B and C. If the centroid of the triangle ABC is (7/3, 4/3), then $(BC)^2$ is equal to:"
     options:
@@ -571,6 +627,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-058"
+    topic: "jee/mathematics/coordinate-geometry/hyperbola"
     difficulty: "medium"
     stem: "Let the ellipse E : $\\frac{x^2}{144} + \\frac{y^2}{169} = 1$ and the hyperbola H : $\\frac{x^2}{16} - \\frac{y^2}{\\lambda^2} = -1$ have the same foci. If e and L respectively denote the eccentricity and the length of the latus rectum of H, then the value of 24(e + L) is:"
     options:
@@ -582,6 +639,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-059"
+    topic: "jee/mathematics/coordinate-geometry/ellipse"
     difficulty: "medium"
     stem: "An ellipse has its center at (1, -2), one focus at (3, -2) and one vertex at (5, -2). Then the length of its latus rectum is:"
     options:
@@ -593,6 +651,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-060"
+    topic: "jee/mathematics/trigonometry/inverse-trigonometric-functions"
     difficulty: "medium"
     stem: "Considering the principal values of inverse trigonometric functions, the value of the expression $\\tan\\left(2\\sin^{-1}\\left(\\frac{2}{\\sqrt{13}}\\right) - 2\\cos^{-1}\\left(\\frac{3}{\\sqrt{10}}\\right)\\right)$ is equal to:"
     options:
@@ -604,6 +663,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-061"
+    topic: "jee/mathematics/calculus/indefinite-integrals"
     difficulty: "medium"
     stem: "The sum of all the elements in the range of $f(x) = \\operatorname{Sgn}(\\sin x) + \\operatorname{Sgn}(\\cos x) + \\operatorname{Sgn}(\\tan x) + \\operatorname{Sgn}(\\cot x), x \\neq \\frac{n\\pi}{2}, n \\in \\mathbb{Z}$, where $\\operatorname{Sgn}(t) = \\begin{cases} 1, & \\text{if } t > 0 \\\\ -1, & \\text{if } t < 0 \\end{cases}$ is:"
     options:
@@ -615,6 +675,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-062"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Given below are two statements: Statement I: The function $f : \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = \\frac{x}{1+|x|}$ is one-one. Statement II: The function $f : \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = \\frac{x^2 + 4x - 30}{x^2 - 8x + 18}$ is many-one."
     options:
@@ -626,6 +687,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-063"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Let $f(x) = \\lim_{\\theta \\to 0} \\left( \\frac{\\cos \\pi x - x^{(2/\\theta)} \\sin (x-1)}{1 + x^{(2/\\theta)} (x-1)} \\right)$, $x \\in \\mathbb{R}$. Consider the following two statements : (I) $f(x)$ is discontinuous at $x = 1$. (II) $f(x)$ is continuous at $x = -1$."
     options:
@@ -637,6 +699,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-064"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "Let $f(x) = \\int \\frac{\\mathrm{d}x}{x^{(2/3)} + 2x^{(1/2)}}$ be such that $f(0) = -26 + 24 \\log_e (2)$. If $f(1) = a + b \\log_e (3)$, where $a, b \\in \\mathbb{Z}$, then $a + b$ is equal to :"
     options:
@@ -648,6 +711,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-065"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "Let $[\\cdot]$ denote the greatest integer function. Then $\\int_{-\\frac{3\\pi}{2}}^{\\frac{3\\pi}{2}} \\left( \\frac{12 (3 + |x|)}{3 + |\\sin x| + |\\cos x|} \\right) dx$ is equal to :"
     options:
@@ -659,6 +723,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-066"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "Let $P_1 : y = 4x^2$ and $P_2 : y = x^2 + 27$ be two parabolas. If the area of the bounded region enclosed between $P_1$ and $P_2$ is six times the area of the bounded region enclosed between the line $y = \\alpha x, \\alpha > 0$ and $P_1$, then $\\alpha$ is equal to:"
     options:
@@ -670,6 +735,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-067"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "Let $y = y(x)$ be the solution of the differential equation $x \\frac{dy}{dx} - y = x^2 \\cot x, x \\in (0, \\pi)$. If $y\\left(\\frac{\\pi}{2}\\right) = \\frac{\\pi}{2}$, then $6y\\left(\\frac{\\pi}{6}\\right) - 8y\\left(\\frac{\\pi}{4}\\right)$ is equal to:"
     options:
@@ -681,6 +747,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-068"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $P$ be a point in the plane of the vectors $\\overrightarrow{AB} = 3\\hat{i} + \\hat{j} - \\hat{k}$ and $\\overrightarrow{AC} = \\hat{i} - \\hat{j} + 3\\hat{k}$ such that $P$ is equidistant from the lines AB and AC. If $|\\overrightarrow{AP}| = \\frac{\\sqrt{5}}{2}$, then the area of the triangle ABP is:"
     options:
@@ -692,6 +759,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-069"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $Q(a, b, c)$ be the image of the point $P(3, 2, 1)$ in the line $\\frac{x - 1}{1} = \\frac{y}{2} = \\frac{z - 1}{1}$. Then the distance of $Q$ from the line $\\frac{x - 9}{3} = \\frac{y - 9}{2} = \\frac{z - 5}{-2}$ is"
     options:
@@ -703,6 +771,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-070"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "The probability distribution of a random variable X is given below: $\\begin{array}{c|ccccccc} X & 4k & \\frac{30}{7}k & \\frac{32}{7}k & \\frac{34}{7}k & \\frac{36}{7}k & \\frac{38}{7}k & 40k & 6k \\\\ \\hline P(X) & \\frac{2}{15} & \\frac{1}{15} & \\frac{2}{15} & \\frac{1}{5} & \\frac{1}{15} & \\frac{2}{15} & \\frac{1}{5} & \\frac{1}{15} \\\\ \\end{array}$ If E(X) = $\\frac{263}{15},$ then P(X < 20) is equal to:"
     options:
@@ -714,30 +783,35 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-071"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "Three persons enter in a lift at the ground floor. The lift will go upto 10th floor. The number of ways, in which the three persons can exit the lift at three different floors, if the lift does not stop at first, second and third floors, is equal to \\_\\_\\_\\_."
     answer: "210"
     explanation: "Answer: 210. From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-072"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "If $\\sum_{r=1}^{25} \\left(\\frac{r}{r^4 + r^2 + 1}\\right) = \\frac{p}{q},$ where p and q are positive integers such that gcd(p, q) = 1, then p + q is equal to \\_\\_\\_\\_."
     answer: "976"
     explanation: "Answer: 976. From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-073"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let A = $\\begin{bmatrix} 3 & -4 \\\\ 1 & -1 \\end{bmatrix}$ and B be two matrices such that $A^{100}$ = 100B + I. Then the sum of all the elements of $B^{100}$ is \\_\\_\\_\\_."
     answer: "0"
     explanation: "Answer: 0. From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-074"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Let $f$ be a differentiable function satisfying $f(x) = 1 - 2x + \\int_0^x e^{(x-t)} f(t)\\,dt$, $x \\in \\mathbb{R}$ and let $g(x) = \\int_0^x (f(t) + 2)^{15} (t - 4)^6 (t + 12)^{17}\\,dt$, $x \\in \\mathbb{R}$. If $p$ and $q$ are respectively the points of local minima and local maxima of $g$, then the value of $|p + q|$ is equal to \\_\\_\\_\\_."
     answer: "9"
     explanation: "Answer: 9. From JEE Main 2026 (28 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-28-s2-075"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If the distance of the point $P(43, \\alpha, \\beta)$, $\\beta < 0$, from the line $\\vec{r} = 4\\hat{i} - \\hat{k} + \\mu(2\\hat{i} + 3\\hat{k})$, $\\mu \\in \\mathbb{R}$ along a line with direction ratios $3, -1, 0$ is $13\\sqrt{10}$, then $\\alpha^2 + \\beta^2$ is equal to \\_\\_\\_\\_"
     answer: "170"

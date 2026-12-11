@@ -5,6 +5,7 @@ label: "19 May, Online"
 source: "AcadXL PDF of the AIEEE 2012 paper, 19 May (online), with its answer key. Left out: Q13 (its picture options could not be separated), Q20 (its formula did not convert cleanly), Q56 (its picture options could not be separated), Q72 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2012-05-19-online-001"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "The amount of heat produced in an electric circuit depends upon the current (I), resistance (R) and time (t). If the error made in the measurements of the above quantities are 2%, 1% and 1% respectively then the maximum possible error in the total heat produced will be"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-002"
+    topic: "jee/physics/mechanics/motion-in-a-straight-line"
     difficulty: "medium"
     stem: "A goods train accelerating uniformly on a straight railway track, approaches an electric pole standing on the side of track. Its engine passes the pole with velocity u and the guard's room passes with velocity v . The middle wagon of the train passes the pole with a velocity."
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-003"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "Two point masses of mass $m_1 = fM$ and $m_2 = (1 - f)M(f < 1)$ are in outer space (far from gravitational influence of other objects) at a distance $R$ from each other. They move in circular orbits about their centre of mass with angular velocities $\\omega_1$ for $m_1$ and $\\omega_2$ for $m_2$. In that case"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-004"
+    topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
     stem: "A block of weight $W$ rests on a horizontal floor with coefficient of static friction $\\mu$. It is desired to make the block move by applying minimum amount of force. The angle $\\theta$ from the horizontal at which the force should be applied and magnitude of the force $F$ are respectively."
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-005"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "Sand is being dropped on a conveyor belt at the rate of $2$ kg per second. The force necessary to keep the belt moving with a constant speed of $3$ ms$^{-1}$ will be"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-006"
+    topic: "jee/physics/mechanics/center-of-mass"
     difficulty: "medium"
     stem: "A moving particle of mass $m$, makes a head on elastic collision with another particle of mass $2m$, which is initially at rest. The percentage loss in energy of the colliding particle on collision, is close to"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-007"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "A steel wire can sustain 100 kg weight without breaking. If the wire is cut into two equal parts, each part can sustain a weight of"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-008"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "A large number of droplets, each of radius, $r$, coalesce to form a bigger drop of radius, $R$. An engineer designs a machine so that the energy released in this process is converted into the kinetic energy of the drop. Velocity of the drop is ($T = \\text{surface tension}, \\rho = \\text{density}$)"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-009"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "A large cylindrical rod of length $L$ is made by joining two identical rods of copper and steel of length $\\left(\\frac{L}{2}\\right)$ each. The rods are completely insulated from the surroundings. If the free end of copper rod is maintained at $100^\\circ \\text{C}$ and that of steel at $0^\\circ \\text{C}$ then the temperature of junction is (Thermal conductivity of copper is 9 times that of steel)"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-010"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "The pressure of an ideal gas varies with volume as $P = \\alpha V$, where $\\alpha$ is a constant. One mole of the gas is allowed to undergo expansion such that its volume becomes 'm' times its initial volume. The work done by the gas in the process is"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-011"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "This question has Statement 1 and Statement 2. Of the four choices given after the Statements, choose the one that best describes the two Statements.\nStatement 1: An inventor claims to have constructed an engine that has an efficiency of $30\\%$ when operated between the boiling and freezing points of water. This is not possible.\nStatement 2: The efficiency of a real engine is always less than the efficiency of a Carnot engine operating between the same two temperatures."
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-012"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "A ring is suspended from a point S on its rim as shown in the figure. When displaced from equilibrium, it oscillates with time period of 1 second. The radius of the ring is (take g = $\\pi^2$ )\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2012-05-19-online/p5_q1_1.png)"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-014"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "A uniform tube of length 60.5 cm is held vertically with its lower end dipped in water. A sound source of frequency 500 Hz sends sound waves into the tube. When the length of tube above water is 16 cm and again when it is 50 cm, the tube resonates with the source of sound. Two lowest frequencies (in Hz), to which tube will resonate when it is taken out of water, are (approximately)."
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-015"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "The flat base of a hemisphere of radius $a$ with no charge inside it lies in a horizontal plane. A uniform electric field $\\vec{E}$ is applied at an angle $\\frac{\\pi}{4}$ with the vertical direction. The electric flux through the curved surface of the hemisphere is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2012-05-19-online/p6_q2_1.png)"
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-016"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "A charge of total amount $Q$ is distributed over two concentric hollow spheres of radii $r$ and $R (R > r)$ such that the surface charge densities on the two spheres are equal. The electric potential at the common centre is"
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-017"
+    topic: "jee/physics/electricity/alternating-current"
     difficulty: "medium"
     stem: "A generator has armature resistance of $0.1\\Omega$ and develops an induced emf of 120 V when driven at its rated speed. Its terminal voltage when a current of 50 A is being drawn is"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-018"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "A 6.0 volt battery is connected to two light bulbs as shown in figure. Light bulb 1 has resistance 3 ohm while light bulb 2 has resistance 6ohm. Battery has negligible internal resistance. Which bulb will glow brighter?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2012-05-19-online/p7_q2_1.png)"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-019"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "A proton and a deuteron are both accelerated through the same potential difference and enter in a magnetic field perpendicular to the direction of the field. If the deuteron follows a path of radius R, assuming the neutron and proton masses are nearly equal, the radius of the proton's path will be"
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-021"
+    topic: "jee/physics/electricity/electromagnetic-induction"
     difficulty: "medium"
     stem: "A coil of self inductance $L$ is connected at one end of two rails as shown in figure. A connector of length $l$, mass $m$ can slide freely over the two parallel rails. The entire set up is placed in a magnetic field of induction $B$ going into the page. At an instant $t = 0$ an initial velocity $v_0$ is imparted to it and as a result of that it starts moving along $x$-axis. The displacement of the connector is represented by the figure."
     options:
@@ -214,6 +233,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-022"
+    topic: "jee/physics/electricity/electromagnetic-waves"
     difficulty: "medium"
     stem: "An electromagnetic wave with frequency $\\omega$ and wavelength $\\lambda$ travels in the $+y$ direction. Its magnetic field is along $+x$-axis. The vector equation for the associated electric field (of amplitude $E_0$) is"
     options:
@@ -225,6 +245,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-023"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "A glass prism of refractive index 1.5 is immersed in water (refractive index $\\frac{4}{3}$) as shown in figure. A light beam incident normally on the face AB is totally reflected to reach the face BC, if\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2012-05-19-online/p10_q2_1.png)"
     options:
@@ -236,6 +257,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-024"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "Two coherent plane light waves of equal amplitude makes a small angle $\\alpha(<<1)$ with each other. They fall almost normally on a screen. If $\\lambda$ is the wavelength of light waves, the fringe width $\\Delta x$ of interference patterns of the two sets of waves on the screen is"
     options:
@@ -247,6 +269,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-025"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "This question has Statement 1 and Statement 2. Of the four choices given after the Statements, choose the one that best describes the two Statements.\nStatement 1: A metallic surface is irradiated by a monochromatic light of frequency $v > v_0$ (the threshold frequency). If the incident frequency is now doubled, the photocurrent and the maximum kinetic energy are also doubled.\nStatement 2: The maximum kinetic energy of photoelectrons emitted from a surface is linearly dependent on the frequency of the incident light. The photocurrent depends only on the intensity of the incident light."
     options:
@@ -258,6 +281,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-026"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "Ionisation energy of Li (Lithium) atom in ground state is $5.4\\,eV$. Binding energy of an electron in $Li^+$ ion in ground state is $75.6\\,eV$. Energy required to remove all three electrons of Lithium (Li) atom is"
     options:
@@ -269,6 +293,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-027"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "The decay constants of a radioactive substance for $\\alpha$ and $\\beta$ emission are $\\lambda_\\alpha$ and $\\lambda_\\beta$ respectively. If the substance emits $\\alpha$ and $\\beta$ simultaneously, then the average half life of the material will be"
     options:
@@ -280,6 +305,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-028"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "Which one of the following is the Boolean expression for NOR gate?"
     options:
@@ -291,6 +317,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-029"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "Given the electric field of a complete amplitude modulated wave as $\\vec{E} = i E_c \\left(1 + \\frac{E_m}{E_c} \\cos \\omega_m t\\right) \\cos \\omega_c t$ Where the subscript c stands for the carrier wave and m for the modulating signal. The frequencies present in the modulated wave are"
     options:
@@ -302,6 +329,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-030"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "N divisions on the main scale of a vernier calliper coincide with (N + 1) divisions of the vernier scale. If each division of main scale is 'a' units, then the least count of the instrument is"
     options:
@@ -313,6 +341,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-031"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "When $CO_{2(g)}$ is passed over red hot coke it partially gets reduced to $CO(g)$. Upon passing $0.5\\ L$ of $CO_2(g)$ over red hot coke, the total volume of the gases increased to $700\\ mL$. The composition of the gaseous mixture at STP is"
     options:
@@ -324,6 +353,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-032"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "If the kinetic energy of an electron is increased four times, the wavelength of the de-Broglie wave associated with it would become"
     options:
@@ -335,6 +365,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-033"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "Which of the following paramagnetic ions would exhibit a magnetic moment (spin only) of the order of $5\\ BM$ ?\n(At. Nos. $Mn = 25, Cr = 24, V = 23, Ti = 22$)"
     options:
@@ -346,6 +377,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-034"
+    topic: "jee/chemistry/inorganic-chemistry/s-block-elements"
     difficulty: "medium"
     stem: "Which one of the following will react most vigorously with water?"
     options:
@@ -357,6 +389,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-035"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "Which pair of elements with the given atomic numbers is expected to have similar properties?"
     options:
@@ -368,6 +401,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-036"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "The compound of xenon with zero dipole moment is"
     options:
@@ -379,6 +413,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-037"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "Which of the following has the square planar structure?"
     options:
@@ -390,6 +425,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-038"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "Among the following, the molecule with the lowest dipole moment is"
     options:
@@ -401,6 +437,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-039"
+    topic: "jee/chemistry/physical-chemistry/gaseous-state"
     difficulty: "medium"
     stem: "An open vessel at 300 K is heated till 2/5th of the air in it is expelled. Assuming that the volume of the vessel remains constant, the temperature to which the vessel is heated, is"
     options:
@@ -412,6 +449,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-040"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "The enthalpy of neutralisation of $NH_4OH$ with $HCl$ is $-51.46\\ kJ\\ mol^{-1}$ and the enthalpy of neutralisation of $NaOH$ with $HCl$ is $-55.90\\ kJ\\ mol^{-1}$. The enthalpy of ionisation of $NH_4OH$ is"
     options:
@@ -423,6 +461,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-041"
+    topic: "jee/chemistry/physical-chemistry/chemical-equilibrium"
     difficulty: "medium"
     stem: "The value of $K_p$ for the equilibrium reaction $N_2O_4(g) \\rightleftharpoons 2NO_2(g)$ is 2. The percentage dissociation of $N_2O_4(g)$ at a pressure of $0.5\\ atm$ is"
     options:
@@ -434,6 +473,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-042"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "If $K_{sp}$ of $CaF_2$ at $25^\\circ C$ is $1.7 \\times 10^{-10}$, the combination amongst the following which gives a precipitate of $CaF_2$ is"
     options:
@@ -445,6 +485,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-043"
+    topic: "jee/chemistry/organic-chemistry/practical-organic-chemistry"
     difficulty: "medium"
     stem: "Beilstein test is used for the estimation of which one of the following elements?"
     options:
@@ -456,6 +497,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-044"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "The IUPAC name of the following compound is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2012-05-19-online/p16_q1_1.png)"
     options:
@@ -467,6 +509,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-045"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "The order of basicity of the compounds\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2012-05-19-online/p16_q2_1.png)"
     options:
@@ -478,6 +521,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-046"
+    topic: "jee/chemistry/physical-chemistry/solid-state"
     difficulty: "medium"
     stem: "Ammonium chloride crystallizes in a body centred cubic lattice with edge length of unit cell of 390 pm. If the size of chloride ion is 180pm, the size of ammonium ion would be"
     options:
@@ -489,6 +533,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-047"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "Liquids A and B form an ideal solution. At 30°C, the total vapour pressure of a solution containing 1 mol of A and 2 mol of B is 250 mmHg. The total vapour pressure becomes 300 mmHg when 1 more mol of A is added to the first solution. The vapour pressures of pure A and B at the same temperature are"
     options:
@@ -500,6 +545,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-048"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "The standard potentials of Ag⁺/Ag, Hg₂²⁺/2Hg, Cu²⁺/Cu and Mg²⁺/Mg electrodes are 0.80, 0.79, 0.34 and −2.37 V, respectively. An aqueous solution which contains one mole per litre of the salts of each of the four metals is electrolyzed. With increasing voltage, the correct sequence of deposition of the metals at the cathode is"
     options:
@@ -511,6 +557,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-049"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "For a reaction A → Products, a plot of log t₁/₂ versus log a₀ is shown in the figure. If the initial concentration of A is represented by a₀, the order of the reaction is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2012-05-19-online/p17_q3_1.png)"
     options:
@@ -522,6 +569,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-050"
+    topic: "jee/chemistry/physical-chemistry/surface-chemistry"
     difficulty: "medium"
     stem: "Fog is a colloidal solution of"
     options:
@@ -533,6 +581,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-051"
+    topic: "jee/chemistry/physical-chemistry/surface-chemistry"
     difficulty: "medium"
     stem: "On addition of 1 mL of 10%NaCl solution to 10 mL gold sol in the presence of 0.025 g of starch, the coagulation is just prevented. Starch has gold number"
     options:
@@ -544,6 +593,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-052"
+    topic: "jee/chemistry/inorganic-chemistry/isolation-of-elements"
     difficulty: "medium"
     stem: "Extraction of zinc from zinc blend is achieved by"
     options:
@@ -555,6 +605,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-053"
+    topic: "jee/chemistry/physical-chemistry/redox-reactions"
     difficulty: "medium"
     stem: "Reagent used to convert allyl alcohol to acrolein is"
     options:
@@ -566,6 +617,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-054"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "Square-planar geometry is shown by"
     options:
@@ -577,6 +629,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-055"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "The correct order of ligands in the spectrochemical series is"
     options:
@@ -588,6 +641,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-057"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "The major product obtained in the photobromination of 2-methyl butane is"
     options:
@@ -599,6 +653,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-058"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "Which of the following is a non-reducing sugar?"
     options:
@@ -610,6 +665,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-059"
+    topic: "jee/chemistry/organic-chemistry/polymers"
     difficulty: "medium"
     stem: "Which of the following is a polyamide?"
     options:
@@ -621,6 +677,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-060"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "Aspirin can be prepared by the reaction of"
     options:
@@ -632,6 +689,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-061"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Consider a quadratic equation $ax^2 + bx + c = 0$, where $2a + 3b + 6c = 0$ and let $g(x) = a\\frac{x^3}{3} + b\\frac{x^2}{2} + cx$. Statement 1: The quadratic equation has at least one root in the interval $(0, 1)$. Statement 2: The Rolle's theorem is applicable to function $g(x)$ on the interval $[0, 1]$."
     options:
@@ -643,6 +701,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-062"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "Let $p,q,r\\in R$ and $r>p>0$. If the quadratic equation $px^2 + qx + r = 0$ has two complex roots $\\alpha$ and $\\beta$, then $|\\alpha| + |\\beta|$ is"
     options:
@@ -654,6 +713,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-063"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Let $Z$ and $W$ be complex numbers such that $|Z|=|W|$, and $\\arg Z$ denotes the principal argument of $Z$. Statement 1: If $\\arg Z + \\arg W = \\pi$, then $Z=-\\bar{W}$. Statement 2: $|Z|=|W|$, implies $\\arg Z - \\bar{W}=\\pi$."
     options:
@@ -665,6 +725,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-064"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "The number of arrangements that can be formed from the letters $a,b,c,d,e,f$ taken 3 at a time without repetition and each arrangement containing at least one vowel, is"
     options:
@@ -676,6 +737,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-065"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "The sum of the series $1 + \\frac{4}{3} + \\frac{10}{9} + \\frac{28}{27} + \\ldots$ up to $n$ terms is"
     options:
@@ -687,6 +749,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-066"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "If $n = {}^m C_2$, then the value of ${}^n C_2$ is given by"
     options:
@@ -698,6 +761,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-067"
+    topic: "jee/mathematics/trigonometry/trigonometric-ratio-and-identites"
     difficulty: "medium"
     stem: "Suppose $\\theta$ and $\\phi (\\neq 0)$ are such that $\\sec(\\theta + \\phi)$, $\\sec \\theta$ and $\\sec(\\theta - \\phi)$ are in A.P. If $\\cos \\theta = k \\cos \\left(\\frac{\\phi}{2}\\right)$ for some $k$, then $k$ is equal to"
     options:
@@ -709,6 +773,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-068"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $L$ be the line $y = 2x$, in the two dimensional plane. Statement 1: The image of the point $(0, 1)$ in $L$ is the point $(\\frac{4}{5}, \\frac{3}{5})$. Statement 2: The points $(0, 1)$ and $(\\frac{4}{5}, \\frac{3}{5})$ lie on opposite sides of the line $L$ and are at equal distance from it."
     options:
@@ -720,6 +785,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-069"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "If the line $y = mx + 1$ meets the circle $x^2 + y^2 + 3x = 0$ in two points equidistant from and on opposite sides of $x$-axis, then"
     options:
@@ -731,6 +797,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-070"
+    topic: "jee/mathematics/coordinate-geometry/parabola"
     difficulty: "medium"
     stem: "The equation of the normal to the parabola, $x^2 = 8y$ at $x = 4$ is"
     options:
@@ -742,6 +809,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-071"
+    topic: "jee/mathematics/coordinate-geometry/hyperbola"
     difficulty: "medium"
     stem: "If the foci of the ellipse $\\frac{x^2}{16} + \\frac{y^2}{b^2}$ = 1 coincide with the foci of the hyperbola $\\frac{x^2}{144} - \\frac{y^2}{81} = \\frac{1}{25},$ then $b^2$ is equal to"
     options:
@@ -764,6 +832,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-074"
+    topic: "jee/mathematics/algebra/statistics"
     difficulty: "medium"
     stem: "The median of 100 observations grouped in classes of equal width is 25. If the median class interval is 20-30 and the number of observations less than 20 is 45, then the frequency of median class is"
     options:
@@ -775,6 +844,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-075"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If three distinct points A, B, C are given in the 2dimensional coordinate plane such that the ratio of the distance of each one of them from the point (1,0) to the distance from (-1,0) is equal to 1/2, then the circumcentre of the triangle ABC is at the point"
     options:
@@ -786,6 +856,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-076"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "If $A^T$ denotes the transpose of the matrix $A = \\begin{bmatrix} 0 & 0 & a \\\\ 0 & b & c \\\\ d & e & f \\end{bmatrix}$, where $a,b,c,d,e$ and $f$ are integers such that $abd \\neq 0$, then the number of such matrices for which $A^{-1} = A^T$ is"
     options:
@@ -797,6 +868,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-077"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "If $a,b,c$, are non zero complex numbers satisfying $a^2 + b^2 + c^2 = 0$ and $\\begin{vmatrix} b^2+c^2 & ab & ac \\\\ ab & c^2+a^2 & bc \\\\ ac & bc & a^2+b^2 \\end{vmatrix} = ka^2b^2c^2,$ then $k$ is equal to"
     options:
@@ -808,6 +880,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-078"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "A value of $\\tan^{-1} \\left( \\sin \\left( \\cos^{-1} \\left( \\sqrt{\\frac{2}{3}} \\right) \\right) \\right)$ is"
     options:
@@ -819,6 +892,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-079"
+    topic: "jee/mathematics/algebra/sets-and-relations"
     difficulty: "medium"
     stem: "If $P(S)$ denotes the set of all subsets of a given set $S$, then the number of one-to-one functions from the set $S = \\{1,2,3\\}$ to the set $P(S)$ is"
     options:
@@ -830,6 +904,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-080"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Let $f : [1,3] \\to \\mathbb{R}$ be a function satisfying $\\frac{x}{[x]} \\leq f(x) \\leq \\sqrt{6 - x}$, for all $x \\neq 2$ and $f(2) = 1$, where $\\mathbb{R}$ is the set of all real numbers and $[x]$ denotes the largest integer less than or equal to $x$. Statement 1: $\\lim_{x \\to 2^-} f(x)$ exists. Statement 2: $f$ is continuous at $x = 2$."
     options:
@@ -841,6 +916,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-081"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "The weight $W$ of a certain stock of fish is given by $W = nw$, where $n$ is the size of stock and $w$ is the average weight of a fish. If $n$ and $w$ change with time $t$ as $n = 2t^2 + 3$ and $w = t^2 - t + 2$, then the rate of change of $W$ with respect to $t$ at $t = 1$ is"
     options:
@@ -852,6 +928,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-082"
+    topic: "jee/mathematics/calculus/indefinite-integrals"
     difficulty: "medium"
     stem: "If $f(x) = \\int\\left(\\frac{x^2 + \\sin^2 x}{1 + x^2}\\right) \\sec^2 x\\,dx$ and $f(0) = 0$, then $f(1)$ equals"
     options:
@@ -863,6 +940,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-083"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "The value of the integral $\\int_0^{0.9} [x - 2[x]]\\,dx$, where $[.]$ denotes the greatest integer function is"
     options:
@@ -874,6 +952,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-084"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "The area of the region bounded by the curve $y = x^3$, and the lines, $y = 8$, and $x = 0$, is"
     options:
@@ -885,6 +964,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-085"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "The general solution of the differential equation $\\frac{dy}{dx} + \\frac{2}{x}y = x^2$ is"
     options:
@@ -896,6 +976,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-086"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "If $a + b + c = 0$, $|\\vec{a}| = 3$, $|\\vec{b}| = 5$ and $|\\vec{c}| = 7$, then the angle between $\\vec{a}$ and $\\vec{b}$ is"
     options:
@@ -907,6 +988,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-087"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If $\\vec{a} = \\hat{i} - 2\\hat{j} + 3\\hat{k}$, $\\vec{b} = 2\\hat{i} + 3\\hat{j} - \\hat{k}$ and $\\vec{c} = r\\hat{i} + \\hat{j} + (2r - 1)\\hat{k}$ are three vectors such that $\\vec{c}$ is parallel to the plane of $\\vec{a}$ and $\\vec{b}$, then $r$ is equal to"
     options:
@@ -918,6 +1000,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-088"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Statement 1: The shortest distance between the lines $\\frac{x}{2} = \\frac{y}{-1} = \\frac{z}{2}$ and $\\frac{x-1}{4} = \\frac{y-1}{-2} = \\frac{z-1}{4}$ is $\\sqrt{2}$.\nStatement 2: The shortest distance between two parallel lines is the perpendicular distance from any point on one of the lines to the other line."
     options:
@@ -929,6 +1012,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-089"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If the three planes $x = 5$, $2x - 5ay + 3z - 2 = 0$ and $3bx + y - 3z = 0$ contain a common line, then $(a,b)$ is equal to"
     options:
@@ -940,6 +1024,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 19 May, Online)."
 
   - slug: "jee-main-2012-05-19-online-090"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "If six students, including two particular students $A$ and $B$, stand in a row, then the probability that $A$ and $B$ are separated with one student in between them is"
     options:

@@ -5,6 +5,7 @@ label: "7 May, Online"
 source: "AcadXL PDF of the AIEEE 2012 paper, 7 May (online), with its answer key. Left out: Q9 (its picture options could not be separated), Q74 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2012-05-07-online-001"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "Given that $K = \\text{energy}$, $V = \\text{velocity}$, $T = \\text{time}$. If they are chosen as the fundamental units, then what is dimensional formula for surface tension?"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-002"
+    topic: "jee/physics/mechanics/motion-in-a-straight-line"
     difficulty: "medium"
     stem: "The graph of an object's motion (along the $x-$ axis) is shown in the figure. The instantaneous velocity of the object at points $A$ and $B$ are $v_A$ and $v_B$ respectively. Then\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2012-05-07-online/p2_q1_1.png)"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-003"
+    topic: "jee/physics/electricity/electromagnetic-induction"
     difficulty: "medium"
     stem: "An engine pumps water continuously through a hose. Water leaves the hose with velocity $v$ and $m$ is mass per unit length of the water jet. If this jet hits a surface and came to rest instantaneously, the force on the surface is"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-004"
+    topic: "jee/physics/mechanics/motion-in-a-straight-line"
     difficulty: "medium"
     stem: "A car of mass $1000\\ \\text{kg}$ is moving at a speed of $30\\ \\text{m/s}$. Brakes are applied to bring the car to rest. If the net retarding force is $5000\\ \\text{N}$, the car comes to stop after travelling $d\\ \\text{m}$ in $t\\ \\text{s}$. Then"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-005"
+    topic: "jee/physics/mechanics/vector-algebra"
     difficulty: "medium"
     stem: "A particle gets displaced by $\\Delta \\vec{r} = (2\\hat{i} + 3\\hat{j} + 4\\hat{k})$ m under the action of a force $\\vec{F} = (7\\hat{i} + 4\\hat{j} + 3\\hat{k})$. The change in its kinetic energy is"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-006"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A solid sphere having mass $m$ and radius $r$ rolls down an inclined plane. Then its kinetic energy is"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-007"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A circular hole of diameter $R$ is cut from a disc of mass $M$ and radius $R$; the circumference of the cut passes through the centre of the disc. The moment of inertia of the remaining portion of the disc about an axis perpendicular to the disc and passing through its centre is"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-008"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "Which graph correctly presents the variation of acceleration due to gravity with the distance from the centre of the earth (radius of the earth = $R_E$)?"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-010"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "A structural steel rod has a radius of 10 mm and length of 1.0 m. A 100kN force stretches it along its length. Young's modulus of structural steel is $2 \\times 10^{11} \\mathrm{Nm^{-2}}$. The percentage strain is about"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-011"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "A square hole of side length $\\ell$ is made at a depth of $h_1$ and a circular hole of radius $r$ is made at a depth of $4h$ from the surface of water in a water tank kept on a horizontal surface. If $\\ell \\ll h, r \\ll h$ and the rate of water flow from the holes is the same, then $r$ is equal to\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2012-05-07-online/p5_q2_1.png)"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-012"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "The heat radiated per unit area in 1 hour by a furnace whose temperature is 3000 K is $(\\sigma = 5.7 \\times 10^{-8} \\mathrm{W}$ \\, $\\mathrm{m}^{-2}$ \\, $\\mathrm{K}^{-4})$"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-013"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "This question has Statement 1 and Statement 2. Of the four choices given after the Statements, choose the one that best describes the two Statements.\nStatement 1: In an adiabatic process, change in internal energy of a gas is equal to work done on/ by the gas in the process.\nStatement 2: The temperature of a gas remains constant in an adiabatic process."
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-014"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "A perfect gas at 27°C is heated at constant pressure so as to double its volume. The final temperature of the gas will be, close to"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-015"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "This question has Statement 1 and Statement 2. Of the four choices given after the Statements, choose the one that best describes the two Statements. Statement 1: In the resonance tube experiment, if the tuning fork is replaced by another identical turning fork but with its arm having been filled, the length of the air column should be increased to obtain resonance again. Statement 2: On filling the arms, the frequency of a tuning fork increases."
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-016"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "Following are expressions for four plane simple harmonic waves (i) $y_1 = A \\cos 2\\pi \\left( n_1 t + \\frac{x}{\\lambda_1} \\right)$ (ii) $y_2 = A \\cos 2\\pi \\left( n_1 t + \\frac{x}{\\lambda_1} + \\pi \\right)$ (iii) $y_3 = A \\cos 2\\pi \\left( n_2 t + \\frac{x}{\\lambda_2} \\right)$ (iv) $y_4 = A \\cos 2\\pi \\left( n_2 t - \\frac{x}{\\lambda_2} \\right)$ The pairs of waves which will produce destructive interference and stationary waves respectively in a medium, are"
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-017"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "The electric potential $V(x)$ in a region around the origin is given by $V(x) = 4x^2$ volts. The electric charge enclosed in a cube of 1 m side with its centre at the origin is (in coulomb)"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-018"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "Two circuits (a) and (b) have charged capacitors of capacitance $C$, $2C$ and $3C$ with open switches. Charges on each of the capacitor are as shown in the figures. On closing the switches\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2012-05-07-online/p8_q2_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2012-05-07-online/p8_q2_2.png)"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-019"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "This question has Statement 1 and Statement 2. Of the four choices given after the Statements, choose the one that best describes the two Statements.\nStatement 1: The possibility of an electric bulb fusing is higher at the time of switching $ON$.\nStatement 2: Resistance of an electric bulb when it is not lit up is much smaller than when it is lit up."
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-020"
+    topic: "jee/physics/electricity/magnetic-properties-of-matter"
     difficulty: "medium"
     stem: "A bar magnet of length $6\\ cm$ has a magnetic moment of $4\\ J\\ T^{-1}$. Find the strength of magnetic field at a distance of $200\\ cm$ from the centre of the magnet along its equatorial line."
     options:
@@ -214,6 +233,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-021"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "The velocity of certain ions that pass undeflected through crossed electric field $E = 7.7\\,kV/m$ and magnetic field $B = 0.14\\ T$ is"
     options:
@@ -225,6 +245,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-022"
+    topic: "jee/physics/electricity/alternating-current"
     difficulty: "medium"
     stem: "In an LCR circuit shown in the following figure, what will be the readings of the voltmeter across the resistor and ammeter if an a.c. source of 220 V and 100 Hz is connected to it as shown?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2012-05-07-online/p10_q1_1.png)"
     options:
@@ -236,6 +257,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-023"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "Which of the following processes play a part in the formation of a rainbow?"
     options:
@@ -247,6 +269,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-024"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "Two polaroids have their polarizing directions parallel so that the intensity of a transmitted light is maximum. The angle through which either polaroid must be turned if the intensity is to drop by one-half is"
     options:
@@ -258,6 +281,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-025"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "In a Young's double slit experiment with light of wavelength $\\lambda,$ fringe pattern on the screen has fringe width $\\beta.$ When two thin transparent glass (refractive index $\\mu)$ plates of thickness $t_1$ and $t_2 (t_1 > t_2)$ are placed in the path of the two beams respectively, the fringe pattern will shift by a distance"
     options:
@@ -269,6 +293,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-026"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "In the Rutherford experiment, $\\alpha-particles$ are scattered from a nucleus as shown. Out of the four paths, which path is not possible?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2012-05-07-online/p11_q2_1.png)"
     options:
@@ -280,6 +305,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-027"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "The electron of a hydrogen atom makes a transition from the (n + 1)th orbit to the nth orbit. For large n the wavelength of the emitted radiation is proportional to"
     options:
@@ -291,6 +317,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-028"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "A sample originally contained $10^{20}$ radioactive atoms, which emit $\\alpha$-particles. The ratio of $\\alpha$ particles emitted in the third year to that emitted during the second year is 0.3. How many $\\alpha$ particles were emitted in the first year?"
     options:
@@ -302,6 +329,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-029"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "Which logic gate with inputs A and B performs the same operation as that performed by the following circuit?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2012-05-07-online/p12_q2_1.png)"
     options:
@@ -313,6 +341,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-030"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "Broadcasting antennas are generally"
     options:
@@ -324,6 +353,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-031"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "The ratio of number of oxygen atoms (O) in 16.0 g ozone $(O_3),$ 28.0 g carbon monoxide (CO) and 16.0 oxygen $(O_2)$ is (Atomic mass: C = 12, O = 16 and Avogadro's constant $N_A = 6.0 \\times 10^{23} mol^{-1})$"
     options:
@@ -335,6 +365,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-032"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "The concentrated sulphuric acid that is peddled commercial is $95%H_2SO_4$ by weight. If the density of this commercial acid is 1.834 g $cm^{-3},$ the molarity of this solution is"
     options:
@@ -346,6 +377,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-033"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "The limiting line in Balmer series will have a frequency of (Rydberg constant, $R_\\infty = 3.29 \\times 10^{15}$ cycles / s)"
     options:
@@ -357,6 +389,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-034"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "In which of the following arrangements, the sequence is not strictly according to the property written against it?"
     options:
@@ -368,6 +401,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-035"
+    topic: "jee/chemistry/inorganic-chemistry/s-block-elements"
     difficulty: "medium"
     stem: "Based on lattice energy and other considerations, which one of the following alkali metal chloride is expected to have the highest melting point?"
     options:
@@ -379,6 +413,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-036"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "Among the following, the species having the smallest bond is"
     options:
@@ -390,6 +425,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-037"
+    topic: "jee/chemistry/physical-chemistry/surface-chemistry"
     difficulty: "medium"
     stem: "For $1\\ mol$ of an ideal gas at a constant temperature $T$, the plot of $(\\log P)$ against $(\\log V)$ is a ( $P$ : Pressure, $V$ : Volume)"
     options:
@@ -401,6 +437,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-038"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "The electron affinity of chlorine is 3.7eV.1 gram of chlorine is completely converted to Cl$^{-}$ ion in a gaseous state. (1eV = 23.06kcalmol$^{-1}$). Energy released in the process is"
     options:
@@ -412,6 +449,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-039"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "The entropy of a sample of a certain substance increases by 0.836 J K$^{-1}$ on adding reversibly 0.3344 J of heat at constant temperature. The temperature of the sample is:"
     options:
@@ -423,6 +461,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-040"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "The solubility (in mol L$^{-1}$) of AgCl ($K_{sp} = 1.0 \\times 10^{-10}$) in a 0.1MKCl solution will be"
     options:
@@ -434,6 +473,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-041"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "Which of the oxide groups among the following cannot be reduced by carbon?"
     options:
@@ -445,6 +485,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-042"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "Among the following the order of reactivity towards nucleophilic addition is"
     options:
@@ -456,6 +497,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-043"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "The IUPAC name of the compound $\\mathrm{CH_3 - CH \\overset{O}{\\backslash} CH_2}$ is:"
     options:
@@ -467,6 +509,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-044"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "Copper wire test for halogens is known as"
     options:
@@ -478,6 +521,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-045"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "Which of the following cannot be represented by resonance structures?"
     options:
@@ -489,6 +533,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-046"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "Green house gases can be arranged in 'Global Warming Potential' sequence as"
     options:
@@ -500,6 +545,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-047"
+    topic: "jee/chemistry/physical-chemistry/solid-state"
     difficulty: "medium"
     stem: "A solid has a 'bcc' structure. If the distance of nearest approach between two atoms is 1.73Å, the edge length of the cell is"
     options:
@@ -511,6 +557,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-048"
+    topic: "jee/chemistry/physical-chemistry/solid-state"
     difficulty: "medium"
     stem: "Among the following which is the best description of water in the solid phase?"
     options:
@@ -522,6 +569,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-049"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "A battery is constructed of Cr and Na2Cr2O7. The unbalanced chemical equation when such a battery discharges is following: Na2Cr2O7 + Cr + H+ → Cr3+ + H2O + Na+. If one Faraday of electricity is passed through the battery during the charging, the number of moles of Cr3+ removed from the solution is"
     options:
@@ -533,6 +581,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-050"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "Reaction rate between two substance A and B is expressed as following: rate = $k[A]^{n}[B]^{m}.$ If the concentration of A is doubled and concentration of B is made half of initial concentration, the ratio of the new rate to the earlier rate will be:"
     options:
@@ -544,6 +593,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-051"
+    topic: "jee/chemistry/physical-chemistry/chemical-equilibrium"
     difficulty: "medium"
     stem: "$K_1, K_2$ and $K_3$ are the equilibrium constants of the following reactions (I), (II) and (III) respectively: (I) $N_2 + 2O_2 \\rightleftharpoons 2NO_2$ (II) $2NO_2 \\rightleftharpoons N_2 + 2O_2$ (III) $NO_2 \\rightleftharpoons \\frac{1}{2} N_2 + O_2$ The correct relation from the following is"
     options:
@@ -555,6 +605,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-052"
+    topic: "jee/chemistry/physical-chemistry/surface-chemistry"
     difficulty: "medium"
     stem: "If x is the mass of the gas adsorbed on mass m of the adsorbent at pressure p, Freundlich adsorption isotherm gives a straight line on plotting"
     options:
@@ -566,6 +617,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-053"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "Which is not the correct Statement? (At. nos. Ce = 58, Lu = 71, La = 57, Yb = 70)"
     options:
@@ -577,6 +629,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-054"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "The $d$-electron configurations of $\\mathrm{Cr}^{2+}$, $\\mathrm{Mn}^{2+}$, $\\mathrm{Fe}^{2+}$ and $\\mathrm{Co}^{2+}$ are $d^4$, $d^5$, $d^6$ and $d^7$ respectively. (Atomic no. Cr = 24, Mn = 25, Fe = 26, Co = 27). Which one of the following will exhibit the lowest paramagnetic behaviour?"
     options:
@@ -588,6 +641,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-055"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "How many cyclic structures are possible for $\\mathrm{C_4H_6}$?"
     options:
@@ -599,6 +653,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-056"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "$\\mathrm{C_2H_5Br} \\xrightarrow{\\mathrm{AgCN}} X \\xrightarrow[\\mathrm{Zn-Rg/HCl}]{\\mathrm{Reduction}} Y$, Here $Y$ is"
     options:
@@ -610,6 +665,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-057"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "The most basic compound among the following is"
     options:
@@ -621,6 +677,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-058"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "All of the following statements apply to proteins except"
     options:
@@ -632,6 +689,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-059"
+    topic: "jee/chemistry/organic-chemistry/polymers"
     difficulty: "medium"
     stem: "Which one of the following is a chain growth polymerisation?"
     options:
@@ -643,6 +701,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-060"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "Which one of the following compounds is an antifertility drug?"
     options:
@@ -654,6 +713,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-061"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "The value of $k$ for which the equation $(K - 2)x^2 + 8x + K + 4 = 0$ has both roots real, distinct and negative is"
     options:
@@ -665,6 +725,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-062"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "Let $Z_1$ and $Z_2$ be any two complex number. Statement 1: $|Z_1 - Z_2| \\ge |Z_1| - |Z_2|$ Statement 2: $|Z_1 + Z_2| \\le |Z_1| + |Z_2|$"
     options:
@@ -676,6 +737,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-063"
+    topic: "jee/mathematics/algebra/sets-and-relations"
     difficulty: "medium"
     stem: "If the number of 5-element subsets of the set $A = \\{a_1, a_2, \\dots, a_{20}\\}$ of 20 distinct elements is $k$ times the number of 5-element subsets containing $a_4$, then $k$ is"
     options:
@@ -687,6 +749,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-064"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "The sum of the series $1^2 + 2.2^2 + 3^2 + 2.4^2 + 5^2 + 2.6^2 + \\dots + 2(2m)^2$ is"
     options:
@@ -698,6 +761,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-065"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "The difference between the fourth term and the first term of a Geometrical Progression is 52. If the sum of its first three terms is 26, then the sum of the first six terms of the progression is"
     options:
@@ -709,6 +773,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-066"
+    topic: "jee/mathematics/trigonometry/inverse-trigonometric-functions"
     difficulty: "medium"
     stem: "If $f(y) = 1 - (y - 1) + (y - 1)^2 - (y - 1)^3 + \\cdots - (y - 1)^{17}$ then the coefficient of $y^2$ in it is"
     options:
@@ -720,6 +785,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-067"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "The point of intersection of the lines $(a^3 + 3)x + ay + a - 3 = 0$ and $(a^5 + 2)x + (a + 2)y + 2a + 3 = 0$ (a real) lies on the $y$-axis for"
     options:
@@ -731,6 +797,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-068"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "If the straight lines $x + 3y = 4, 3x + y = 4$ and $x + y = 0$ form a triangle, then the triangle is"
     options:
@@ -742,6 +809,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-069"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "The equation of the circle passing through the point $(1, 2)$ and through the points of intersection of $x^2 + y^2 - 4x - 6y - 21 = 0$ and $3x + 4y + 5 = 0$ is given by"
     options:
@@ -753,6 +821,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-070"
+    topic: "jee/mathematics/coordinate-geometry/ellipse"
     difficulty: "medium"
     stem: "Statement 1: $y = mx - \\frac{1}{m}$ is always a tangent to the parabola, $y^2 = -4x$ for all non-zero values of $m$. Statement 2: Every tangent to the parabola, $y^2 = -4x$ will meet its axis at a point whose abscissa is non-negative."
     options:
@@ -764,6 +833,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-071"
+    topic: "jee/mathematics/coordinate-geometry/hyperbola"
     difficulty: "medium"
     stem: "If the eccentricity of a hyperbola $\\frac{x^2}{9} - \\frac{y^2}{b^2} = 1$, which passes through $(K, 2)$, is $\\frac{\\sqrt{13}}{3}$, then the value of $K^2$ is"
     options:
@@ -775,6 +845,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-072"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "$\\lim_{x \\to 0} \\left(\\frac{x - \\sin x}{x}\\right) \\sin \\left(\\frac{1}{x}\\right)$"
     options:
@@ -797,6 +868,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-075"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If two vertical poles 20 m and 80 m high stand apart on a horizontal plane, then the height (in m) of the point of intersection of the lines joining the top of each pole to the foot of other is"
     options:
@@ -808,6 +880,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-076"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Let X and Y are two events such that P(X ∪ Y =)PX ∩ (Y. ) Statement 1: P( X ∩ Y' = ÷̅P X' ∩ (Y = 0 ) Statement 2: P(X)PY ∈ 2)PX ∩ Y( )"
     options:
@@ -819,6 +892,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-077"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "If $A = \\begin{pmatrix} \\alpha - 1 \\\\ 0 \\\\ 0 \\end{pmatrix}, B = \\begin{pmatrix} \\alpha + 1 \\\\ 0 \\\\ 0 \\end{pmatrix}$ be two matrices, then $AB^T$ is a non-zero matrix for $|\\alpha|$ not equal to"
     options:
@@ -830,6 +904,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-078"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "If the system of equations $x + y + z = 6$, $x + 2y + 3z = 10$, $x + 2y + \\lambda z = 0$ has a unique solution, then $\\lambda$ is not equal to"
     options:
@@ -841,6 +916,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-079"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Let $f(x) = \\sin x, g(x) = x$. Statement 1: $f(x) \\leq g(x)$ (for $x$ in $(0, \\infty)$) Statement 2: $f(x) \\leq 1$ for $x$ in $(0, \\infty)$ but $g(x) \\to \\infty$ as $x \\to \\infty$."
     options:
@@ -852,6 +928,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-080"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "The range of the function $f(x) = \\frac{x}{1+|x|}, x \\in R$, is"
     options:
@@ -863,6 +940,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-081"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "If $x + |y| = 2y$, then $y$ as a function of $x$, at $x = 0$ is"
     options:
@@ -874,6 +952,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-082"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "If a circular iron sheet of radius 30 cm is heated such that its area increases at the uniform rate of $6\\pi$cm$^2$/hr, then the rate (in mm/hr) at which the radius of the circular sheet increases is"
     options:
@@ -885,6 +964,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-083"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Let $f(x)$ be an indefinite integral of $\\cos^3 x$. Statement 1: $f(x)$ is a periodic function of period $\\pi$. Statement 2: $\\cos^3 x$ is a periodic function."
     options:
@@ -896,6 +976,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-084"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "If $\\int_{e}^{x} t f(t) dt = \\sin x - x \\cos x - \\frac{x^2}{2}$, for all $x \\in R \\setminus \\{0\\}$, then the value of $f\\left(\\frac{\\pi}{6}\\right)$ is"
     options:
@@ -907,6 +988,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-085"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "The parabola $y^2 = x$ divides the circle $x^2 + y^2 = 2$ into two parts whose areas are in the ratio"
     options:
@@ -918,6 +1000,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-086"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "Let $y(x)$ be a solution of $\\frac{(2+\\sin x) \\, dy}{(1+y) \\, dx} = \\cos x$. If $y(0) = 2$, then $y\\left(\\frac{\\pi}{2}\\right)$ equals"
     options:
@@ -929,6 +1012,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-087"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If $\\vec{a} = \\hat{i} - 2\\hat{j} + 3\\hat{k}$, $\\vec{b} = 2\\hat{i} + 3\\hat{j} - \\hat{k}$ and $\\vec{c} = \\lambda \\hat{i} + \\hat{j} + (2\\lambda - 1)\\hat{k}$ are coplanar vectors, then $\\lambda$ is equal to"
     options:
@@ -940,6 +1024,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-088"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "$ABCD$ is parallelogram. The position vectors of $A$ and $C$ are respectively, $3\\hat{i}+3\\hat{j}+5\\hat{k}$ and $\\hat{i}-5\\hat{j}-5\\hat{k}$. If $M$ is the midpoint of the diagonal $DB$, then the magnitude of the projection of $\\overrightarrow{OM}$ on $\\overrightarrow{OC}$, where $O$ is the origin, is"
     options:
@@ -951,6 +1036,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-089"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "A line with positive direction cosines passes through the point $P(2,-1,2)$ and makes equal angles with the coordinate axes. If the line meets the plane $2x+y+z=9$ at point $Q$, then the length $PQ$ equals"
     options:
@@ -962,6 +1048,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2012 (AIEEE, 7 May, Online)."
 
   - slug: "jee-main-2012-05-07-online-090"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "The values of a for which the two points $(1,a,1)$ and $(-3,0,a)$ lie on the opposite sides of the plane $3x+4y-12z+13=0$, satisfy"
     options:

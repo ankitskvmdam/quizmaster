@@ -5,6 +5,7 @@ label: "19 Apr, Online"
 source: "AcadXL PDF of the JEE Main 2014 paper, 19 Apr (online), with its answer key. Left out: Q11 (its formula did not convert cleanly), Q20 (its picture options could not be separated), Q48 (its formula did not convert cleanly), Q56 (its picture options could not be separated)."
 questions:
   - slug: "jee-main-2014-04-19-online-001"
+    topic: "jee/physics/mechanics/motion-in-a-straight-line"
     difficulty: "medium"
     stem: "A bullet loses $\\left( \\frac{1}{n} \\right)^{th}$ of its velocity passing through one plank. Considering uniform retardation, the number of such planks that are required to stop the bullet can be:"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-002"
+    topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
     stem: "A heavy box is to be dragged along a rough horizontal floor. To do so, the person A pushes it at an angle $30^\\circ$ from the horizontal and requires a minimum force $F_A$, while the person B pulls the box at an angle $60^\\circ$ from the horizontal and needs minimum force $F_B$. If the coefficient of friction between the box and the floor is $\\frac{\\sqrt{3}}{5}$, the ratio $\\frac{F_A}{F_B}$ is"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-003"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A particle is released on a vertical smooth semicircular track from point X so that, OX makes angle $\\theta$ from the vertical (see figure). The normal reaction of the track on the particle vanishes at the point Y where OY makes an angle $\\phi$ with the horizontal. Then\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-19-online/p2_q1_1.png)"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-004"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "A ball of mass 160g is thrown up at an angle of 60° to the horizontal at a speed of $10ms^{-1}.$ The angular momentum of the ball at the highest point of the trajectory with respect to the point from which the ball is thrown is nearly (g = $10ms^{-2})$"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-005"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "Consider a cylinder of mass M resting on a rough horizontal rug that is pulled out from under it with acceleration 'a' perpendicular to the axis of the cylinder. What is Ffriction at point P? It is assumed that the cylinder does not slip.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-19-online/p3_q1_1.png)"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-006"
+    topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
     stem: "The gravitational field in a region is given by $\\vec{g} = (5\\hat{i} + 12\\hat{j}) Nkg^{-1}.$ The change in the gravitational potential energy of a particle of mass 2kg when it is taken from the origin to a point (7m, -3m) is"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-007"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "List – I (Event)\n(a) The rotation period of earth\n(b) Revolution period of earth\n(c) Period of a light wave\n(d) Period of a sound wave"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-008"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "The velocity of water in a river is $18\\ kmh^{-1}$ near the surface. If the river is $5\\ m$ deep, find the shearing stress between the horizontal layers of water. The coefficient of viscosity of water=$10^{-2}\\ poise$."
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-009"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "In the diagram shown, the difference in the two tubes of the manometer is 5cm, the cross-section of the tube at A and B is $6mm^2$ and $10mm^2$ respectively. The rate at which water flows through the tube is (g = $10ms^{-2})$\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-19-online/p5_q1_1.png)"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-010"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "A large number of liquid drops each of radius r coalesce to form a single drop of the radius R. The energy released in the process is converted into kinetic energy of the big drop so formed. The speed of the big drop is (given surface tension of the liquid T, density $\\rho)$"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-012"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "A monoatomic gas is compressed from a volume of $2m^3$ to a volume of $1m^3$ at a constant pressure of $100N/m^2$. Then it is heated at constant volume by supplying $150J$ of energy. As a result, the internal energy of the gas"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-013"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "A gas molecule of mass $M$ at the surface of the earth has kinetic energy equivalent to $0^\\circ C$. If it were to go up straight without colliding with any other molecules, how high it would rise? Assume that the height attained is much less than the radius of the earth. ($k_B$ is Boltzmann constant)"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-014"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "A body is in simple harmonic motion with time period $T = 0.5\\,s$ and amplitude $A = 1\\,cm$. Find the average velocity in the interval in which it moves from equilibrium position to half of its amplitude."
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-015"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "The total length of a sonometer wire fixed between two bridges is $110\\,cm$. Now, two more bridges are placed to divide the length of the wire in the ratio $6 : 3 : 2$. If the tension in the wire is $400\\,N$ and the mass per unit length of the wire is $0.01\\,kgm^{-1}$, then the minimum common frequency with which all the three parts can vibrate, is"
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-016"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "The electric field in a region of space is given by, $\\vec{E} = E_0\\hat{i} + 2E_0\\hat{j}$ where $E_0 = 100\\,NC^{-1}$. The flux of this field through a circular surface of radius $0.02\\,m$ parallel to the $Y-Z$ plane is nearly"
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-017"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "The gap between the plates of a parallel plate capacitor of area $A$ and distance between plates $d$, is filled with a dielectric whose relative permittivity varies linearly from $\\varepsilon_1$ at one plate to $\\varepsilon_2$ at the other. The capacitance of the capacitor is"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-018"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "Four bulbs $B_1, B_2, B_3$ and $B_4$ of $100\\mathrm{W}$ each are connected to $220\\mathrm{V}$ main as shown in the figure. The reading in an ideal ammeter will be\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-19-online/p8_q2_1.png)"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-019"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "An example of a perfect diamagnet is a superconductor. This implies that when a superconductor is put in a magnetic field of intensity $B$, the magnetic field $B_s$ inside the superconductor will be such that"
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-021"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "A square frame of side 10cm and a long straight wire carrying current 1A are in the plane of the paper. Starting from close to the wire, the frame moves towards the right with a constant speed of $10ms^{-1}$ (see figure). The e.m.f induced at the time the left arm of the frame is at x = 10cm from the wire is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-19-online/p10_q1_1.png)"
     options:
@@ -214,6 +233,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-022"
+    topic: "jee/physics/electricity/electromagnetic-waves"
     difficulty: "medium"
     stem: "If microwaves, X-rays, infrared, gamma rays, ultraviolet, radio waves and visible parts of the electromagnetic spectrum are denoted respectively by M, X, I, G, U, R and V the following is the arrangement in ascending order of the wavelength"
     options:
@@ -225,6 +245,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-023"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "A ray of light is incident from a denser to a rarer medium. The critical angle for total internal reflection is $\\theta_{iC}$ and Brewster's angle of incidence is $\\theta_{iB}$, such that $\\frac{\\sin\\theta_{iC}}{\\sin\\theta_{iB}} = \\eta = 1.28$. The relative refractive index of the two media is"
     options:
@@ -236,6 +257,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-024"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "The diameter of the objective lens of the microscope makes an angle $\\beta$ at the focus of the microscope. Further, the medium between the object and the lens is the oil of the refractive index $n$. Then the resolving power of the microscope."
     options:
@@ -247,6 +269,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-025"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "In Young's double-slit experiment, the distance between the two identical slits is 6.1 times larger than the slit width. Then the number of intensity maxima observed within the central maximum of the single-slit diffraction pattern is:"
     options:
@@ -258,6 +281,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-026"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "List - I (Experiment Performed)\n(a) Davisson and Germer experiment\n(b) Millikan's oil drop experiment\n(c) Rutherford experiment\n(d) Franck-Hertz experiment\nList - II (Phenomena Discovered / Associated)\n(i) Wave nature of electrons\n(ii) Charge of an electron\n(iv) Existence of the nucleus\n(iii) Quantisation of energy levels"
     options:
@@ -269,6 +293,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-027"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "A piece of wood from a recently cut tree shows 20 decays per minute. A wooden piece of the same size placed in a museum (obtained from a tree cut many years back) shows 2 decays per minute. If the half-life of $C^{14}$ is 5730years, then the age of the wooden piece placed in the museum is approximately"
     options:
@@ -280,6 +305,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-028"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "Given, A and B are input terminals Logic 1 is > 5V Logic 0 is < 1V Which logic gate operation, the following circuit does? Note: This question was awarded a bonus. C option changed.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-19-online/p13_q1_1.png)"
     options:
@@ -291,6 +317,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-029"
+    topic: "jee/physics/electricity/electromagnetic-waves"
     difficulty: "medium"
     stem: "Long-range radio transmission is possible when the radio waves are reflected from the ionosphere. For this to happen the frequency of the radio waves must be in the range:"
     options:
@@ -302,6 +329,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-030"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "In an experiment to determine the gravitational acceleration $g$ of a place with the help of a simple pendulum, the measured time period squared is plotted against the string length of the pendulum in the figure. What is the value of $g$ at the place?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-19-online/p14_q1_1.png)"
     options:
@@ -313,6 +341,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-031"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "The ionization energy of gaseous $Na$ atoms is $495.5\\,kJmol^{-1}$. The lowest possible frequency of light that ionizes a sodium atom is ($h = 6.626 \\times 10^{-34}\\,Js$, $N_A = 6.022 \\times 10^{23}\\,mol^{-1}$)"
     options:
@@ -324,6 +353,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-032"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "Which one of the following has largest ionic radius?"
     options:
@@ -335,6 +365,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-033"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "Which one of the following molecules is paramagnetic?"
     options:
@@ -346,6 +377,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-034"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "Sulphur dioxide and oxygen were allowed to diffuse through a porous partition. $20dm^3$ of $SO_2$ diffuses through the porous partition in 60 seconds. The volume of $O_2$ in $dm^3$ which diffuses under the similar condition in 30 seconds will be (atomic mass of sulphur = $32u$);"
     options:
@@ -357,6 +389,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-035"
+    topic: "jee/chemistry/physical-chemistry/chemical-equilibrium"
     difficulty: "medium"
     stem: "For the decomposition of the compound, represented as $NH_2COONH_4(s) \\rightleftharpoons 2NH_3(g) + CO_2(g)$, the $K_p = 2.9 \\times 10^{-5} atm^3$. If the reaction is started with 1 mole of the compound, the total pressure at equilibrium would be:"
     options:
@@ -368,6 +401,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-036"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "Zirconium phosphate $[Zr_3(PO_4)_4]$ dissociates into three zirconium cations of charge $+4$ and four phosphate anions of charge $-3$. If molar solubility of zirconium phosphate is denoted by $s$ and its solubility product by $K_{sp}$ then which of the following relationship between $s$ and $K_{sp}$ is correct ?"
     options:
@@ -379,6 +413,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-037"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "Consider the reaction : $H_2SO_{3(aq)} + Sn^{4+}_{(aq)} + H_2O_{(l)} \\rightarrow Sn^{2+}_{(aq)} + HSO^{-}_{4(aq)} + 3H^{+}_{(aq)}$ Which of the following statements is correct ?"
     options:
@@ -390,6 +425,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-038"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "How many electrons are involved in the following redox reaction ? $Cr_2O_7^{2-} + Fe^{2+} + C_2O_4^{2-} \\rightarrow Cr^{3+} + Fe^{3+} + CO_2$ (Unbalanced)"
     options:
@@ -401,6 +437,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-039"
+    topic: "jee/chemistry/inorganic-chemistry/s-block-elements"
     difficulty: "medium"
     stem: "Amongst LiCl, RbCl, $BeCl_2$ and $MgCl_2$ the compounds with the greatest and the least ionic character, respectively are :"
     options:
@@ -412,6 +449,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-040"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "Which of these statements is not true?"
     options:
@@ -423,6 +461,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-041"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "Example of a three-dimensional silicate is:"
     options:
@@ -434,6 +473,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-042"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "The correct IUPAC name of the following compound is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-19-online/p17_q3_1.png)"
     options:
@@ -445,6 +485,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-043"
+    topic: "jee/chemistry/physical-chemistry/solid-state"
     difficulty: "medium"
     stem: "The total number of octahedral void (s) per atom present in a cubic close packed structure is:"
     options:
@@ -456,6 +497,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-044"
+    topic: "jee/chemistry/physical-chemistry/chemical-equilibrium"
     difficulty: "medium"
     stem: "Choose the correct statement with respect to the vapour pressure of a liquid among the following:"
     options:
@@ -467,6 +509,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-045"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "The observed osmotic pressure for a 0.10M solution of $Fe(NH_4)_2(SO_4)_2$ at $25^\\circ C$ is 10.8atm. The expected and experimental (observed) values of Van't Hoff factor '$i'$ will be respectively; ($R = 0.082Latmk^{-}mol^{-1}$)"
     options:
@@ -478,6 +521,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-046"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "For an ideal solution of two components $A\\&B$, which of the following is true?"
     options:
@@ -489,6 +533,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-047"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "For the reaction, $3A + 2B \\rightarrow C + D$, the differential rate law can be written as:"
     options:
@@ -500,6 +545,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-049"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "Amongst the following, identify the species with an atom in +6 oxidation state."
     options:
@@ -511,6 +557,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-050"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "Nickel ($Z=28$) combines with a uninegative monodentate ligand to form a diamagnetic complex $[NiI_4]^{2-}$. The hybridisation involved and the number of unpaired electrons present in the complex are respectively:"
     options:
@@ -522,6 +569,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-051"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "An octahedral complex with molecular composition $M.5NH_3.Cl.SO_4$ has two isomers, A and B. The solution of A gives a white precipitate with $AgNO_3$ solution and the solution of B gives white precipitate with $BaCl_2$ solution. The type of isomerism exhibited by the complex is:"
     options:
@@ -533,6 +581,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-052"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "The major product formed when 1,1,1-trichloropropane is treated with aqueous potassium hydroxide is :"
     options:
@@ -544,6 +593,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-053"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "Williamson synthesis of ether is an example of :"
     options:
@@ -555,6 +605,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-054"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "Which one of the following substituents at para-position is most effective in stabilizing the phenoxide ion ?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2014-04-19-online/p20_q3_1.png)"
     options:
@@ -566,6 +617,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-055"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "Which of the following compounds will not be soluble in sodium bicarbonate?"
     options:
@@ -577,6 +629,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-057"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "The final product formed when methylamine is treated with NaNO2 and HCl followed by hydrolysis is:"
     options:
@@ -588,6 +641,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-058"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "The reason for double helical structure of DNA is the operation of :"
     options:
@@ -599,6 +653,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-059"
+    topic: "jee/chemistry/organic-chemistry/polymers"
     difficulty: "medium"
     stem: "Which one of the following is an example of thermosetting polymer?"
     options:
@@ -610,6 +665,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-060"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "Among the following organic acids, the acid present in rancid butter is :"
     options:
@@ -621,6 +677,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-061"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "The equation $\\sqrt{3x^2 + x + 5} = x - 3$, where $x$ is real, has"
     options:
@@ -632,6 +689,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-062"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "For all complex numbers $z$ of the form $1 + i\\alpha$, $\\alpha \\in R$, if $z^2 = x + iy$, then"
     options:
@@ -643,6 +701,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-063"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "Two women and some men participated in a chess tournament in which every participant played two games with each of the other participants. If the number of games that the men played between themselves exceeds the number of games that the men played with the women by 66, then the number of men who participated in the tournament lies in the interval"
     options:
@@ -654,6 +713,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-064"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "The number of terms in an A.P. is even, the sum of the odd terms in it is 24 and that the even terms is 30. If the last term exceeds the first term by $10\\frac{1}{2}$, then the number of terms in the A.P. is"
     options:
@@ -665,6 +725,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-065"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "Let $f(n) = \\left\\lfloor \\frac{1}{3} + \\frac{3n}{100} \\right\\rfloor n$, where $\\lfloor n \\rfloor$ denotes the greatest integer less than or equal to $n$. Then $\\sum_{n=1}^{56} f(n)$ is equal to"
     options:
@@ -676,6 +737,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-066"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "The coefficient of $x^{1012}$ in the expansion of $(1 + x^n + x^{253})^{10}$, (where $n \\leq 22$ is any positive integer), is"
     options:
@@ -687,6 +749,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-067"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "The circumcentre of a triangle lies at the origin and its centroid is the midpoint of the line segment joining the points $(a^2 + 1, a^2 + 1)$ and $(2a, -2a), a \\neq 0$. Then for any $a$, the orthocentre of this triangle lies on the line"
     options:
@@ -698,6 +761,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-068"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If a line $L$ is perpendicular to the line $5x - y = 1$, and the area of the triangle formed by the line $L$ and the coordinate axes is 5 sq units, then the distance of the line $L$ from the line $x + 5y = 0$ is"
     options:
@@ -709,6 +773,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-069"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "The equation of the circle described on the chord $3x + y + 5 = 0$ of the circle $x^2 + y^2 = 16$ as the diameter is"
     options:
@@ -720,6 +785,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-070"
+    topic: "jee/mathematics/coordinate-geometry/parabola"
     difficulty: "medium"
     stem: "A chord is drawn through the focus of the parabola $y^2 = 6x$ such that its distance from the vertex of this parabola is $\\frac{\\sqrt{5}}{2}$, then its slope can be"
     options:
@@ -731,6 +797,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-071"
+    topic: "jee/mathematics/coordinate-geometry/hyperbola"
     difficulty: "medium"
     stem: "The tangent at an extremity (in the first quadrant) of the latus rectum of the hyperbola $\\frac{x^2}{4} - \\frac{y^2}{5} = 1$, meets the $x$-axis and $y$-axis at $A$ and $B$, respectively. Then $OA^2 - OB^2$, where $O$ is the origin, equals"
     options:
@@ -742,6 +809,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-072"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "The contrapositive of the statement \"if I am not feeling well, then I will go to the doctor\" is"
     options:
@@ -753,6 +821,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-073"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let $\\bar{x}$, $M$ and $\\sigma^2$ be respectively the mean, mode and variance of $n$ observations $x_1, x_2, ...., x_n$ and $d_i = -x_i - a, i = 1, 2, ...., n$, where $a$ is any number.\nStatement I: Variance of $d_1, d_2, ..., d_n$ is $\\sigma^2$.\nStatement II: Mean and mode of $d_1, d_2, ...., d_n$ are $-\\bar{x} - a$ and $-M - a$, respectively."
     options:
@@ -764,6 +833,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-074"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let $A$ and $B$ be any two $3 \\times 3$ matrices. If $A$ is symmetric and $B$ is skew symmetric, then the matrix $AB - BA$ is"
     options:
@@ -775,6 +845,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-075"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "If $\\Delta_r = \\begin{vmatrix} r & 2r - 1 & 3r - 2 \\\\ n & n - 1 & a \\\\ \\frac{1}{2}n(n - 1) & (n - 1)^2 & \\frac{1}{2}(n - 1)(3n + 4) \\end{vmatrix}$, then the value of $\\sum_{r=1}^{n-1} \\Delta_r$"
     options:
@@ -786,6 +857,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-076"
+    topic: "jee/mathematics/trigonometry/inverse-trigonometric-functions"
     difficulty: "medium"
     stem: "The principal value of $\\tan^{-1} \\left( \\cot \\frac{43\\pi}{4} \\right)$ is"
     options:
@@ -797,6 +869,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-077"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = \\frac{|x| - 1}{|x| + 1}$, then $f$ is"
     options:
@@ -808,6 +881,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-078"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "The function $f(x) = |\\sin4x| + |\\cos2x|$ is a periodic function with a fundamental period"
     options:
@@ -819,6 +893,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-079"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "Let $f : R \\to R$ be a function such that $|f(x)| \\leq x^2$, for all $x \\in R$. Then, at $x = 0$, $f$ is"
     options:
@@ -830,6 +905,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-080"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "If the function $f(x) = \\begin{cases} \\dfrac{\\sqrt{2 + \\cos x} - 1}{(\\pi - x)^2}, & x \\neq \\pi \\\\ k, & x = \\pi \\end{cases}$ is continuous at $x = \\pi$, then $k$ equals"
     options:
@@ -841,6 +917,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-081"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "If non-zero real numbers $b$ and $c$ are such that $\\min f(x) > \\max g(x)$, where $f(x) = x^2 + 2bx + 2c^2$ and $g(x) = -x^2 - 2cx + b^2$, $(x \\in R)$; then $\\left| \\dfrac{c}{b} \\right|$ lies in the interval"
     options:
@@ -852,6 +929,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-082"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "If the volume of a spherical ball is increasing at the rate of $4\\pi\\, cc/\\sec$ then the rate of increase of its radius (in $cm/\\sec$), when the volume is $288\\pi\\, cc$ is"
     options:
@@ -863,6 +941,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-083"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "If $m$ is a non-zero number and $\\int \\frac{x^{5m-1}+2x^{4m-1}}{(x^{2m}+x^m+1)^3}dx = f(x)+c$, then $f(x)$ is equal to"
     options:
@@ -874,6 +953,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-084"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "Let, the function $F$ be defined as $F(x)=\\int_1^x \\frac{e^t}{t}dt, x>0$, then the value of the integral $\\int_1^x \\frac{e^t}{t+a}dt$, where $a>0$, is"
     options:
@@ -885,6 +965,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-085"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "The area of the region (in square units) above the x-axis bounded by the curve $y = \\tan x, 0 \\leq x \\leq \\frac{\\pi}{2}$ and the tangent to the curve at $x = \\frac{\\pi}{4}$"
     options:
@@ -896,6 +977,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-086"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "If $\\frac{dy}{dx} + y \\tan x = \\sin 2x$ and $y(0) = 1$, then $y(\\pi)$ is equal to"
     options:
@@ -907,6 +989,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-087"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If $\\vec{x} = 3\\hat{i} - 6\\hat{j} - \\hat{k}, \\vec{y} = \\hat{i} + 4\\hat{j} - 3\\hat{k}$ and $\\vec{z} = 3\\hat{i} - 4\\hat{j} - 12\\hat{k}$, then the magnitude of the projection of $\\vec{x} \\times \\vec{y}$ on $\\vec{z}$ is"
     options:
@@ -918,6 +1001,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-088"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Equation of the line of the shortest distance between the lines $\\frac{x}{1} = \\frac{y}{-1} = \\frac{z}{1}$ and $\\frac{x - 1}{0} = \\frac{y + 1}{-2} = \\frac{z}{1}$ is"
     options:
@@ -929,6 +1013,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-089"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If the angle between the line $2(x + 1) = y = z + 4$ and the plane $2x - y + \\sqrt{\\lambda}z + 4 = 0$ is $\\frac{\\pi}{6}$, then the value of $\\lambda$ is"
     options:
@@ -940,6 +1025,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2014 (19 Apr, Online)."
 
   - slug: "jee-main-2014-04-19-online-090"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let $A$ and $E$ be any two events with positive probabilities\nStatement I: $P(E/A) \\ge P(A/E) P(E)$.\nStatement II: $P(A/E) \\ge P(A \\cap E)$."
     options:

@@ -5,6 +5,7 @@ label: "8 Jan, Shift 1"
 source: "AcadXL PDF of the JEE Main 2020 paper, 8 Jan Shift 1, with its answer key. Left out: Q20 (its picture options could not be separated), Q58 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2020-01-08-s1-001"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "The dimension of stopping potential $V_0$ in photoelectric effect in units of Planck's constant '$h$', speed of light '$c$' and Gravitational constant '$G$' and ampere $A$ is:"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-002"
+    topic: "jee/physics/mechanics/circular-motion"
     difficulty: "medium"
     stem: "A particle of mass $m$ is fixed to one end of a light spring having force constant $k$ and unstretched length $l$. The other end is fixed. The system is given an angular speed $\\omega$ about the fixed end of the spring such that it rotates in a circle in gravity free space. Then the stretch in the spring is:"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-003"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "Consider a uniform rod of mass $M = 4m$ and length $l$ pivoted about its centre. A mass $m$ moving with velocity $v$ making angle $\\theta = \\frac{\\pi}{4}$ to the rod's long axis collides with one end of the rod and sticks to it. The angular speed of the rod-mass system just after the collision is:"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-004"
+    topic: "jee/physics/mechanics/center-of-mass"
     difficulty: "medium"
     stem: "The coordinates of the centre of mass of a uniform flag-shaped lamina (thin flat plate) of mass $4kg$. (The coordinates of the same are shown in the figure) are:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-01-08-s1/p2_q2_1.png)"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-005"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "Consider two solid spheres of radii $R_1 = 1m, R_2 = 2m$ and masses $M_1$ and $M_2$, respectively. The gravitational field due to sphere (1) and (2) are shown. The value of $\\frac{M_1}{M_2}$ is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-01-08-s1/p3_q1_1.png)"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-006"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "Consider a solid sphere of radius $R$ and mass density $\\rho(r) = \\rho_0 \\left(1 - \\frac{r^2}{R^2}\\right)$, $0 < r \\leq R$. The minimum density of a liquid in which it will float is:"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-007"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "A leak proof cylinder of length $1\\,m$, made of a metal which has very low coefficient of expansion is floating vertically in water at $0^\\circ C$ such that its height above the water surface is $20\\,cm$. When the temperature of water is increased to $4^\\circ C$, the height of the cylinder above the water surface becomes $21\\,cm$. The density of water at $T = 4^\\circ C$, relative to the density at $T = 0^\\circ C$ is close to:"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-008"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "A thermodynamic cycle $xyz$ is shown on a $V - T$ diagram.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-01-08-s1/p5_q1_1.png)"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-009"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "The plot that depicts the behavior of the mean free time $\\tau$ (time between two successive collisions) for the molecules of an ideal gas, as a function of temperature ($T$), qualitatively, is: (Graphs are schematic and not drawn to scale)"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-010"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "In finding the electric field using Gauss law the formula $\\left|\\vec{E}\\right| = \\frac{q_{enc}}{\\epsilon_0 |A|}$ is applicable. In the formula $\\epsilon_0$ is permittivity of free space, $A$ is the area of Gaussian surface and $q_{enc}$ is charge enclosed by the Gaussian surface. This equation can be used in which of the following situation?"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-011"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "Three charged particles A, B and C with charges -4q, 2q and -2q are present on the circumference of a circle of radius d. The charged particles A, C and centre O of the circle formed an equilateral triangle as shown in the figure. The electric field at the point O is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-01-08-s1/p7_q1_1.png)"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-012"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "Effective capacitance of parallel combination of two capacitors $C_1$ and $C_2$ is $10\\mu$ F. When these capacitors are individually connected to a voltage source of 1V, the energy stored in the capacitor $C_2$ is 4 times that of $C_1.$ If these capacitors are connected in series, their effective capacitance will be:"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-013"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "The length of a potentiometer wire is 1200cm and it carries a current of 60mA. For a cell of emf5V and internal resistance of $20\\Omega$ the null point on it is found to be at 1000cm. The resistance of whole wire is:"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-014"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "Proton with kinetic energy of 1MeV moves from south to north. It gets an acceleration of $10^{12}m/s^2$ by an applied magnetic field (west to east). The value of magnetic field: (Rest mass of proton is $1.6 \\times 10^{-27}kg$)"
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-015"
+    topic: "jee/physics/electricity/electromagnetic-induction"
     difficulty: "medium"
     stem: "At time $t = 0$ magnetic field of 1000Gauss is passing perpendicularly through the area defined by the closed loop shown in the figure. If the magnetic field reduces linearly to 500Gauss, in the next 5s, then induced EMF in the loop is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-01-08-s1/p8_q3_1.png)"
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-016"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "The magnifying power of a telescope with tube length 60cm is 5. What is the focal length of its eye piece?"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-017"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "The critical angle of a medium for a specific wavelength, if the medium has relative permittivity 3 and relative permeability $\\frac{4}{3}$ for this wavelength, will be:"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-018"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "When photon of energy 4.0eV strikes the surface of a metal A, the ejected photoelectrons have maximum kinetic energy $T_A eV$ and de-Br\"oglie wavelength $\\lambda_A$. The maximum kinetic energy of photoelectrons liberated from another metal B by photon of energy 4.50eV is $T_B = (T_A - 1.5) eV$. If the de-Br\"oglie wavelength of these photoelectrons $\\lambda_B = 2 \\lambda_A$, then the work function of metal B is:"
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-019"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "The graph which depicts the results of Rutherford gold foil experiment with $\\alpha$ -particles is: $\\theta : Scattering \\ angle$ $Y : Number \\ of \\ scattered \\ \\alpha -$particles detected (Plots are schematic and not to scale)"
     options:
@@ -214,36 +233,42 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-021"
+    topic: "jee/physics/mechanics/motion-in-a-plane"
     difficulty: "medium"
     stem: "A particle is moving along the $x$-axis with its coordinate with time $t$ given by $x(t) = 10 + 8t - 3t^2$. Another particle is moving along the $y$-axis with its coordinate as a function of time given by $y(t) = 5 - 8t^3$. At $t = 1\\,s$, the speed of the second particle as measured in the frame of the first particle is given as $\\sqrt{v}$. Then $v (in\\,ms^{-1})$ is \\_\\_\\_\\_."
     answer: "580"
     explanation: "Answer: 580. From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-022"
+    topic: "jee/physics/mechanics/center-of-mass"
     difficulty: "medium"
     stem: "A body $A$ of mass $m = 0.1\\,kg$ has an initial velocity of $3\\hat{i}\\,ms^{-1}$. It collides elastically with another body $B$ of the same mass which has an initial velocity of $5\\hat{j}\\,ms^{-1}$. After the collision, $A$ moves with a velocity $\\vec{v} = 4(\\hat{i} + \\hat{j})\\,ms^{-1}$. The energy of $B$ after the collision is written as $\\frac{x}{10}\\,J$. The value of $x$ is \\_\\_\\_\\_."
     answer: "1"
     explanation: "Answer: 1. From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-023"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "A one metre long (both ends open) organ pipe is kept in a gas that has double the density of air at STP. Assuming the speed of sound in air at STP is $300\\,m/s$, the frequency difference between the fundamental and second harmonic of this pipe is \\_\\_\\_\\_ Hz."
     answer: "106"
     explanation: "Answer: 106. From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-024"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "Four resistances of $15\\,\\Omega$, $12\\,\\Omega$, $4\\,\\Omega$ and $10\\,\\Omega$ respectively in cyclic order to form Wheatstone's network. The resistance that is to be connected in parallel with the resistance of $10\\,\\Omega$ to balance the network is \\_\\_\\_\\_ $\\Omega$."
     answer: "10"
     explanation: "Answer: 10. From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-025"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "A point object in air is in front of the curved surface of a plano-convex lens. The radius of curvature of the curved surface is $30\\,cm$ and the refractive index of the lens material is $1.5$, then the focal length of the lens (in cm) is \\_\\_\\_\\_."
     answer: "60"
     explanation: "Answer: 60. From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-026"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "For the Balmer series, in the spectrum of $H$ atom, $v^- = R_H \\left\\{ \\frac{1}{n_1^2} - \\frac{1}{n_2^2} \\right\\}$, the correct statements among (I) to (IV) are, (I) As wavelength decreases, the lines in the series converge. (II) The integer $n_1$ is equal to 2/ (III) The lines of the longest wavelength correspond to $n_2 = 3$. (IV) The ionization energy of hydrogen can be calculated from the wave number of these lines."
     options:
@@ -255,6 +280,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-027"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "The third ionization enthalpy is minimum for:"
     options:
@@ -266,6 +292,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-028"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "The first ionization energy (in $kJ/mol$) of $Na, Mg, Al$ and $Si$ respectively are:"
     options:
@@ -277,6 +304,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-029"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "The predominant intermolecular forces present in ethyl acetate, a liquid, are:"
     options:
@@ -288,6 +316,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-030"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "The stoichiometry and solubility product of a salt with the solubility curve given below is, respectively:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-01-08-s1/p13_q1_1.png)"
     options:
@@ -299,6 +328,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-031"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "The strength of an aqueous NaOH solution is most accurately determined by titrating: (Note: consider that an appropriate indicator is used)"
     options:
@@ -310,6 +340,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-032"
+    topic: "jee/chemistry/inorganic-chemistry/s-block-elements"
     difficulty: "medium"
     stem: "When gypsum is heated to 393K, it forms:"
     options:
@@ -321,6 +352,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-033"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "A flask contains a mixture of isohexane and 3-methylpentane. One of the liquids boils at 63°C while the other boils at 60°C. What is the best way to separate the two liquids and which one will be distilled out first?"
     options:
@@ -332,6 +364,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-034"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "Arrange the following compounds in increasing order of $C - OH$ bond length: methanol, phenol, $p$-ethoxyphenol"
     options:
@@ -343,6 +376,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-035"
+    topic: "jee/chemistry/inorganic-chemistry/environmental-chemistry"
     difficulty: "medium"
     stem: "Among the gases $(a) - (e)$, the gases that cause greenhouse effect are:"
     options:
@@ -354,6 +388,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-036"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "A graph of vapour pressure and temperature for three different liquids $X, Y$ and $Z$ is shown below:\nThe following inferences are made: $(A)$ $X$ has higher intermolecular interactions compared to $Y$. $(B)$ $X$ has lower intermolecular interactions compared to $Y$. $(C)$ $Z$ has lower intermolecular interactions compared to $Y$. The correct inferences is/are:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-01-08-s1/p15_q1_1.png)"
     options:
@@ -365,6 +400,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-037"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "The rate of a certain biochemical reaction at physiological temperature $(T)$ occurs $10^6$ times faster with enzyme than without. The change in the activation energy upon adding enzyme is:"
     options:
@@ -376,6 +412,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-038"
+    topic: "jee/chemistry/physical-chemistry/surface-chemistry"
     difficulty: "medium"
     stem: "As per Hardy-Schulze formulation, the flocculation values of the following for ferric hydroxide sol are in the order:"
     options:
@@ -387,6 +424,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-039"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "The number of bonds between sulphur and oxygen atoms in $S_2O_8^{2-}$ and the number of bonds between sulphur and sulphur atoms in rhombic sulphur, respectively are:"
     options:
@@ -398,6 +436,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-040"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "The complex that can show $fac$- and $mer$-isomers is:"
     options:
@@ -409,6 +448,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-041"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "The decreasing order of reactivity towards dehydrohalogenation ($E_1$) reaction of the following compounds is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-01-08-s1/p16_q3_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-01-08-s1/p16_q3_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-01-08-s1/p16_q3_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-01-08-s1/p16_q3_4.png)"
     options:
@@ -420,6 +460,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-042"
+    topic: "jee/chemistry/organic-chemistry/hydrocarbons"
     difficulty: "medium"
     stem: "The major product of the following reaction is: $\\begin{array}{c} \\mathrm{H_3C} \\\\ | \\\\ \\mathrm{CH_3} \\\\ | \\\\ \\mathrm{CH_3} \\\\ | \\\\ \\mathrm{CH_2} \\\\ | \\\\ \\mathrm{OH} \\\\\\end{array} \\xrightarrow[\\mathrm{Dil, H_2SO_4}]{}$\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-01-08-s1/p17_q1_1.png)"
     options:
@@ -431,6 +472,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-043"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "The most suitable reagent for the given conversion is: $\\begin{array}{c} \\mathrm{CONH_2} \\\\ | \\\\ \\mathrm{CH_3} \\\\ | \\\\ \\mathrm{C=O} \\\\\\end{array}$\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-01-08-s1/p17_q2_1.png)"
     options:
@@ -442,6 +484,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-044"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "The major products A and B in the following reactions are\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-01-08-s1/p18_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-01-08-s1/p18_q1_2.png)"
     options:
@@ -453,6 +496,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-045"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "Which of the following statement is not true for glucose?"
     options:
@@ -464,36 +508,42 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-046"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "The volume (in mL) of 0.125 M AgNO3 required to quantitatively precipitate chloride ions in 0.3 g of [Co(NH3)6]Cl3 is \\_\\_\\_\\_."
     answer: "27"
     explanation: "Answer: 27. From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-047"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "The magnitude of work done by a gas that undergoes a reversible expansion along the path ABC shown in the figure is \\_\\_\\_\\_.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2020-01-08-s1/p19_q1_1.png)"
     answer: "48"
     explanation: "Answer: 48. From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-048"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "Ferrous sulphate heptahydrate is used to fortify foods with iron. The amount (in grams) of the salt required to achieve $10ppm$ of iron in $100kg$ of wheat is \\_\\_\\_\\_."
     answer: "4.95"
     explanation: "Answer: 4.95. From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-049"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "What would be the electrode potential for the given half-cell reaction at $pH = 5$? $2H_2O \\rightarrow O_2 + 4H^+ + 4e^-; E_{red}^0 = 1.23V$ ($R = 8.314Jmol^{-1}K^{-1}; Temp = 298K; oxygen\\ underset{standard}{under} atm.pressure\\ of\\ 1bar$)"
     answer: "0.93"
     explanation: "Answer: 0.93. From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-050"
+    topic: "jee/chemistry/organic-chemistry/chemistry-in-everyday-life"
     difficulty: "medium"
     stem: "The number of chiral centres in penicillin is \\_\\_\\_\\_."
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-051"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "If the equation $x^2 + bx + 45 = 0$, $b \\in R$ has conjugate complex roots and they satisfy $|z + 1| = 2\\sqrt{10}$, then"
     options:
@@ -505,6 +555,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-052"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "Let $f : R \\to R$ be such that for all $x \\in R\\ (2^{1+x} + 2^{1-x})$, $f(x)$ and $(3^x + 3^{-x})$ are in A.P., then the minimum value of $f(x)$ is"
     options:
@@ -516,6 +567,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-053"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "If $a$, $b$ and $c$ are the greatest values of $^{19}C_p$, $^{20}C_q$ and $^{21}C_r$ respectively, then:"
     options:
@@ -527,6 +579,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-054"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "Let two points be $A(1, -1)$ and $B(0, 2)$. If a point $P(x', y')$ be such that the area of $\\Delta PAB = 5$ sq. units and it lies on the line $3x + y - 4\\lambda = 0$, then a value of $\\lambda$ is"
     options:
@@ -538,6 +591,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-055"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "For $a > 0$, let the curves $C_1 : y^2 = ax$ and $C_2 : x^2 = ay$ intersect at origin $O$ and a point $P$. Let the line $x = b (0 < b < a)$ intersect the chord $OP$ and the $x$-axis at points $Q$ and $R$, respectively. If the line $x = b$ bisects the area bounded by the curves, $C_1$ and $C_2$, and the area of $\\Delta OQR = \\frac{1}{2}$, then 'a' satisfies the equation:"
     options:
@@ -549,6 +603,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-056"
+    topic: "jee/mathematics/coordinate-geometry/parabola"
     difficulty: "medium"
     stem: "The locus of a point which divides the line segment joining the point $(0, -1)$ and a point on the parabola $x^2 = 4y$ internally in the ratio $1 : 2$ is:"
     options:
@@ -560,6 +615,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-057"
+    topic: "jee/mathematics/coordinate-geometry/ellipse"
     difficulty: "medium"
     stem: "Let the line $y = mx$ and the ellipse $2x^2 + y^2 = 1$ intersect at a point $P$ in the first quadrant. If the normal to this ellipse at $P$ meets the co-ordinate axes at $\\left(-\\frac{1}{3\\sqrt{2}}, 0\\right)$ and $(0, \\beta)$, then $\\beta$ is equal to"
     options:
@@ -582,6 +638,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-060"
+    topic: "jee/mathematics/algebra/statistics"
     difficulty: "medium"
     stem: "The mean and the standard deviation (s.d.) of 10 observations are 20 and 2 respectively. Each of these 10 observations is multiplied by p and then reduced by q, where p $\\neq$ 0 and q $\\neq$ 0. If the new mean and new s.d. become half of their original values, then q is equal to"
     options:
@@ -593,6 +650,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-061"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "For which of the following ordered pairs $(\\mu, \\delta),$ the system of linear equations\nx + 2y + 3z = 1\n3x + 4y + 5z = $\\mu$\n4x + 4y + 4z = $\\delta$\nis inconsistent?"
     options:
@@ -604,6 +662,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-062"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "The inverse function of $f(x) = \\frac{8^{2x} - 8^{-2x}}{8^{2x} + 8^{-2x}}, x \\in (-1, 1)$, is \\_\\_\\_\\_."
     options:
@@ -615,6 +674,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-063"
+    topic: "jee/mathematics/calculus/differentiation"
     difficulty: "medium"
     stem: "Let $f(x) = \\left(\\sin\\left(\\tan^{-1}x\\right) + \\sin\\left(\\cot^{-1}x\\right)\\right)^2 - 1, |x| > 1$. If $\\frac{dy}{dx} = \\frac{1}{2}\\frac{d}{dx}\\left(\\sin^{-1}(f(x))\\right)$ and $y\\left(\\sqrt{3}\\right) = \\frac{\\pi}{6}$, then $y\\left(-\\sqrt{3}\\right)$ is equal to:"
     options:
@@ -626,6 +686,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-064"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Let $f(x) = x\\cos^{-1}\\left(-\\sin |x|\\right), x \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, then which of the following is true?"
     options:
@@ -637,6 +698,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-065"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "If $c$ is a point at which Rolle's theorem holds for the function, $f(x) = \\log_e\\left(\\frac{x^2+\\alpha}{7x}\\right)$ in the interval $[3,4]$, where $\\alpha \\in R$, then $f$ is equal to"
     options:
@@ -648,6 +710,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-066"
+    topic: "jee/mathematics/calculus/indefinite-integrals"
     difficulty: "medium"
     stem: "If $\\int \\frac{\\cos x dx}{\\sin^3 x(1+\\sin^6 x)^{2/3}} = f(x) (1 + \\sin^6 x)^{1/3} + c$, where $c$ is a constant of integration, then $\\lambda f\\left(\\frac{\\pi}{3}\\right)$ is equal to"
     options:
@@ -659,6 +722,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-067"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "Let $y = y(x)$ be a solution of the differential equation, $\\sqrt{1 - x^2} \\frac{dy}{dx} + \\sqrt{1 - y^2} = 0$, $|x| < 1$. If $y\\left(\\frac{1}{2}\\right) = \\frac{\\sqrt{3}}{2}$, then $y\\left(-\\frac{1}{\\sqrt{2}}\\right)$ is equal to"
     options:
@@ -670,6 +734,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-068"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let the volume of a parallelepiped whose coterminal edges are given by $\\vec{u} = \\hat{i} + \\hat{j} + \\lambda \\hat{k}$, $\\vec{v} = \\hat{i} + \\hat{j} + 3 \\hat{k}$ and $\\vec{w} = 2 \\hat{i} + \\hat{j} + \\hat{k}$ be 1 cu. unit. If $\\theta$ be the angle between the edges $\\vec{u}$ and $\\vec{w}$, then the value of $\\cos \\theta$ can be"
     options:
@@ -681,6 +746,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-069"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "The shortest distance between the lines $\\frac{x - 3}{3} = \\frac{y - 8}{-1} = \\frac{z - 3}{1}$ and $\\frac{x + 3}{-3} = \\frac{y + 7}{2} = \\frac{z - 6}{4}$ is"
     options:
@@ -692,6 +758,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-070"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "Let $A$ and $B$ be two independent events such that $P(A) = \\frac{1}{3}$ and $P(B) = \\frac{1}{6}$. Then, which of the following is true?"
     options:
@@ -703,30 +770,35 @@ questions:
     explanation: "Answer: (B). From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-071"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "The least positive value of 'a' for which the equation, $2x^2 + (a - 10)x + \\frac{33}{2} = 2a$ has real roots is"
     answer: "8"
     explanation: "Answer: 8. From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-072"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "An urn contains 5 red marbles, 4 black marbles and 3 white marbles. Then, the number of ways in which 4 marbles can be drawn so that at the most three of them are red is"
     answer: "490"
     explanation: "Answer: 490. From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-073"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "The sum $\\sum_{k=1}^{20}$ (1 + 2 + 3 + $\\ldots$ + k) is"
     answer: "1540"
     explanation: "Answer: 1540. From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-074"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "The number of all $3 \\times 3$ matrices $A$, with entries from the set $\\{-1, 0, 1\\}$ such that the sum of the diagonal elements of $AA^T$ is 3, is"
     answer: "672"
     explanation: "Answer: 672. From JEE Main 2020 (8 Jan, Shift 1)."
 
   - slug: "jee-main-2020-01-08-s1-075"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Let the normal at a point $P$ on the curve $y^2 - 3x^2 + y + 10 = 0$ intersect the $y$-axis at $\\left(0, \\frac{3}{2}\\right)$. If $m$ is the slope of the tangent at $P$ to the curve, then $|m|$ is equal to"
     answer: "4"

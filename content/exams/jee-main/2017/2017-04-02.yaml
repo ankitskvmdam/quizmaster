@@ -5,6 +5,7 @@ label: "2 Apr"
 source: "AcadXL PDF of the JEE Main 2017 paper, 2 Apr, with its answer key. Left out: Q13 (its picture options could not be separated), Q40 (its formula did not convert cleanly), Q41 (its formula did not convert cleanly), Q57 (its picture options could not be separated), Q59 (its picture options could not be separated)."
 questions:
   - slug: "jee-main-2017-04-02-001"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "The following observations were taken for determining surface tension $T$ of water by capillary method: diameter of capillary, $D = 1.25 \\times 10^{-2}m$, rise of water, $h = 1.45 \\times 10^{-2}m$. Using $g = 9.80ms^{-2}$ and the simplified relation $T = \\frac{rhg}{2} \\times 10^{3}Nm^{-1}$ the possible error in surface tension is closest to:"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-002"
+    topic: "jee/physics/mechanics/motion-in-a-straight-line"
     difficulty: "medium"
     stem: "A body is thrown vertically upwards. Which one of the following graphs correctly represents the velocity($v$) vs time ($t$)?"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-003"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "A body of mass $m = 10^{-2}kg$ is moving in a medium and experiences a frictional force $F = -kv^2$. Its initial speed is $v_0 = 10ms^{-1}$. After 10s its kinetic energy is $\\frac{1}{8}mv_0^2$, then value of $k$ will be:-"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-004"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "A time dependent force $F = 6t$ acts on a particle of mass $1kg$. If the particle starts from the rest, the work done by the force during the first 1 sec will be:"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-005"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A slender uniform rod of mass $M$ and length $l$ is pivoted at one end so that it can rotate in a vertical plane (see figure). There is negligible friction at the pivot. The free end is held vertically above the pivot and then released. The angular acceleration of the rod when it makes an angle $\\theta$ with the vertical is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-02/p3_q2_1.png)"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-006"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "The moment of inertia of a uniform cylinder of length $l$ and radius $R$ about its perpendicular bisector is $I$. What is the ratio $l/R$ such that the moment of inertia is minimum?"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-007"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "The variation of acceleration due to gravity $g$ with distance $d$ from the centre of the earth is best represented by ($R=$ Earth's radius):"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-008"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "A man grows into a giant such that his linear dimensions increase by a factor of 9. Assuming that his density remains same, the stress in the leg will change by a factor of:"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-009"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "An external pressure $P$ is applied on a cube at $0^\\circ C$ so that it is equally compressed from all sides. $K$ is the bulk modulus of the material of the cube and $\\alpha$ is its coefficient of linear expansion. Suppose we want to bring the cube to its original size by heating. The temperature should be raised by:"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-010"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "A copper ball of mass $100g$ is at a temperature $T$. It is dropped in a copper calorimeter of mass $100g$, filled with $170g$ of water at room temperature. Subsequently, the temperature of the system is found to be $75^\\circ C$. $T$ is given by:"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-011"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "The temperature of an open room of volume $30m^3$ increases from $17^\\circ C$ to $27^\\circ C$ due to the sunshine. The atmospheric pressure in the room remains $1 \\times 10^5 Pa$. If $n_i$ and $n_f$ are the number of molecules in the room before and after heating, then $n_f - n_i$ will be:"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-012"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "$C_p - C_v$ = R/M and $C_v$ are specific heats at constant pressure and constant volume respectively. It is observed that, $C_p - C_v$ = a for hydrogen gas and $C_p - C_v$ = b for nitrogen gas. The correct relation between a and b is:"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-014"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "An observer is moving with half the speed of light towards a stationary microwave source emitting waves at frequency 10GHz. What is the frequency of the microwave measured by the observer? (speed of light = 3 $\\times 10^8$ m $s^{-1})$"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-015"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "An electric dipole has fixed dipole moment $\\vec{p}$, which makes angle $\\theta$ with respect to $x$-axis. When subjected to an electric field $\\vec{E}_1 = E\\hat{i}$, it experiences a torque $\\vec{T}_1 = \\tau\\hat{k}$. When subjected to another electric field $\\vec{E}_2 = \\sqrt{3}E_1\\hat{j}$, it experiences a torque $\\vec{T}_2 = -\\vec{T}_1$. The angle $\\theta$ is:"
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-016"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "In the given circuit diagram, when the current reaches a steady-state in the circuit, the charge on the capacitor of capacitance $C$ will be:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-02/p7_q2_1.png)"
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-017"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "A capacitance of $2\\mu F$ is required in an electrical circuit across a potential difference of $1.0kV$. A large number of $1\\mu F$ capacitors are available which can withstand a potential difference of not more than $300V$. The minimum number of capacitors required to achieve this is:"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-018"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "When a current of $5\\,m\\mathrm{A}$ is passed through a galvanometer having a coil of resistance $15\\Omega$, it shows full-scale deflection. The value of the resistance to be put in series with the galvanometer to convert it into a voltmeter of range $0 - 10\\mathrm{V}$ is:"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-019"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "Which of the following statements is false?"
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-020"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "In the above circuit the current in each resistance is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-02/p8_q3_1.png)"
     options:
@@ -214,6 +233,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-021"
+    topic: "jee/physics/electricity/magnetic-properties-of-matter"
     difficulty: "medium"
     stem: "A magnetic needle of magnetic moment $6.7 \\times 10^{-2} A m^2$ and moment of inertia $7.5 \\times 10^{-6} kg m^2$ is performing simple harmonic oscillations in a magnetic field of $0.01 T$. Time taken for 10 complete oscillations is:"
     options:
@@ -225,6 +245,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-022"
+    topic: "jee/physics/electricity/electromagnetic-induction"
     difficulty: "medium"
     stem: "In a coil of resistance $100 \\Omega$, a current is induced by changing the magnetic flux through it as shown in the figure. The magnitude of change in flux through the coil is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-02/p9_q2_1.png)"
     options:
@@ -236,6 +257,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-023"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "An electron beam is accelerated by a potential difference $V$ to hit a metallic target to produce X-rays. It produces continuous as well as characteristic X-rays. If $\\lambda_{min}$ is the smallest possible wavelength of X-ray in the spectrum, the variation of $\\log(\\lambda_{min})$ with $\\log(V)$ is correctly represented in:"
     options:
@@ -247,6 +269,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-024"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "A diverging lens with magnitude of focal length $25cm$ is placed at a distance of $15cm$ from a converging lens of magnitude of focal length $20cm$. A beam of parallel light falls on the diverging lens. The final image formed is:"
     options:
@@ -258,6 +281,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-025"
+    topic: "jee/physics/optics/wave-optics"
     difficulty: "medium"
     stem: "In a Young's double slit experiment, slits are separated by 0.5mm, and the screen is placed 150cm away. A beam of light consisting of two wavelengths, 650nm and 520nm, is used to obtain interference fringes on the screen. The least distance from the common central maximum to the point where the bright fringes due to both the wavelengths coincide is:"
     options:
@@ -269,6 +293,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-026"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "A particle A of mass m and initial velocity v collides with a particle B of mass $\\frac{m}{2}$ which is at rest. The collision is head on, and elastic. The ratio of the de-Broglie wavelengths $\\lambda_A$ to $\\lambda_B$ after the collision is:"
     options:
@@ -280,6 +305,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-027"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "Some energy levels of a molecule are shown in the figure. The ratio of the wavelengths $ r = \\frac{\\lambda_1}{\\lambda_2} $, is given by:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-02/p12_q1_1.png)"
     options:
@@ -291,6 +317,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-028"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "A radioactive nucleus $ A $ with a half-life $ T $, decays into a nucleus $ B $. At $ t = 0 $, there is no nucleus $ B $. At some time $ t $, the ratio of the number of $ B $ to that of $ A $ is 0.3. Then, $ t $ is given by: (Consider $ \\log_e(x) = \\log(x) $)"
     options:
@@ -302,6 +329,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-029"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "In a common emitter amplifier circuit using an $n - p - n$ transistor, the phase difference between the input and the output voltages will be:"
     options:
@@ -324,6 +352,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-031"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "The most abundant elements by mass in the body of a healthy human adult are: Oxygen (61.4%); Carbon (22.9%), Hydrogen (10.0%); and Nitrogen (2.6%). The weight which a 75kg person would gain if all $^1H$ atoms are replaced by $^2H$ atoms is:"
     options:
@@ -335,6 +364,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-032"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "1 gram of a carbonate ($M_2CO_3$) on treatment with excess $HCl$ produces 0.01186 moles of $CO_2$. The molar mass of $M_2CO_3$ in $gmol^{-1}$ is:"
     options:
@@ -346,6 +376,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-033"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "The radius of the second Bohr orbit for hydrogen atom is"
     options:
@@ -357,6 +388,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-034"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "Among the following species which option contains all isoelectronic species?"
     options:
@@ -368,6 +400,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-035"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "Which of the following species is not paramagnetic?"
     options:
@@ -379,6 +412,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-036"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "$\\Delta$ U is equal to:"
     options:
@@ -390,6 +424,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-037"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "Given: $C (graphite) + O_2 (g) \\rightarrow CO_2 (g); \\Delta_r H^0 = -393.5 kJmol^{-1}$\n$H_2 (g) + \\frac{1}{2} O_2 (g) \\rightarrow H_2O (l); \\Delta_r H^0 = -285.8 kJmol^{-1}$\n$CO_2 (g) + 2H_2O (l) \\rightarrow CH_4 (g) + 2O_2 (g); \\Delta_r H^0 = +890.3 kJmol^{-1}$\nBased on the above thermochemical equations, the value of $\\Delta_r H^0$ at 298K for the reaction\n$C (graphite) + 2H_2 (g) \\rightarrow CH_4 (g)$ will be:"
     options:
@@ -401,6 +436,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-038"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "$pK_a$ of a weak acid (HA) and $pK_b$ of a weak base (BOH) are 3.2 and 3.4 respectively. The pH of their salt (AB) solution at 25°C is"
     options:
@@ -412,6 +448,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-039"
+    topic: "jee/chemistry/inorganic-chemistry/s-block-elements"
     difficulty: "medium"
     stem: "Both lithium and magnesium display several similar properties due to the diagonal relationship; however, the one which is incorrect is:"
     options:
@@ -423,6 +460,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-042"
+    topic: "jee/chemistry/inorganic-chemistry/environmental-chemistry"
     difficulty: "medium"
     stem: "A water sample has ppm level concentration of following anions $F^- = 10$; $SO_4^{2-} = 100$; $NO_3^- = 50$. The anion/anions that make/makes the water sample unsuitable for drinking is/are"
     options:
@@ -434,6 +472,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-043"
+    topic: "jee/chemistry/physical-chemistry/solid-state"
     difficulty: "medium"
     stem: "A metal crystallizes in a face centred cubic structure. If the edge length of its unit cell is 'a', the closest approach between two atoms in the metallic crystal will be"
     options:
@@ -445,6 +484,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-044"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "The freezing point of benzene decreases by $0.45^\\circ C$ on adding $0.2g$ of acetic acid to $20g$ of benzene. If acetic acid associates to form a dimer in benzene, then what is the percentage association of acetic acid in benzene? ($K_f$ for benzene = $5.12\\ Kkgmol^{-1}$)"
     options:
@@ -456,6 +496,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-045"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "Given $E^\\circ_{Cl_2/Cl^-} = 1.36V$, $E^\\circ_{Cr^{3+}/Cr} = -0.74V$ $E^\\circ_{Cr_2O_7^{2-}/Cr^{3+}} = 1.33V$, $E^\\circ_{MnO_4^-/Mn^{2+}} = 1.51V$. Among the following, the strongest reducing agent is:"
     options:
@@ -467,6 +508,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-046"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "Two reactions $A_1$ and $A_2$ have identical pre-exponential factors. The activation energy of $A_1$ is more than $A_2$ by 10k J $mol^{-1}.$ If $k_1$ and $k_2$ are the rate constants for reactions $A_1$ and $A_2,$ respectively at 300 K, then $\\ln\\left(\\frac{k_2}{k_1}\\right)$ is equal to (R = 8.314 J $mol^{-1} K^{-1})$"
     options:
@@ -478,6 +520,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-047"
+    topic: "jee/chemistry/physical-chemistry/surface-chemistry"
     difficulty: "medium"
     stem: "The Tyndall effect is observed only when the following conditions are satisfied, (i) The diameter of the dispersed particles is much smaller than the wavelength of the light used. (ii) The diameter of the dispersed particle is not much smaller than the wavelength of the light used. (iii) The refractive indices of the dispersed phase and dispersion medium are almost similar in magnitude. (iv) The refractive indices of the dispersed phase and dispersion medium differ greatly in magnitude."
     options:
@@ -489,6 +532,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-048"
+    topic: "jee/chemistry/physical-chemistry/redox-reactions"
     difficulty: "medium"
     stem: "Which of the following reactions is an example of a redox reaction?"
     options:
@@ -500,6 +544,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-049"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "The products obtained when chlorine gas reacts with cold and dilute aqueous $NaOH$ are"
     options:
@@ -511,6 +556,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-050"
+    topic: "jee/chemistry/organic-chemistry/practical-organic-chemistry"
     difficulty: "medium"
     stem: "The sodium salt of an organic acid $X$ produces effervescence with concentrated $H_2SO_4$. $X$ reacts with the acidified aqueous $CaCl_2$ solution to give a white precipitate which decolourises acidic solution of $KMnO_4$. $X$ is"
     options:
@@ -522,6 +568,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-051"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "In the following reactions, $ZnO$ is respectively acting as a/an, (i) $ZnO + Na_2O \\rightarrow Na_2ZnO_2$ (ii) $ZnO + CO_2 \\rightarrow ZnCO_3$"
     options:
@@ -533,6 +580,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-052"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "On treatment of $100 mL$ of $0.1 M$ solution of $CoCl_3.6H_2O$ with excess $AgNO_3$; $1.2 \\times 10^{22}$ ions are precipitated. The complex is:"
     options:
@@ -544,6 +592,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-053"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "Which of the following, upon treatment with tert-BuONa followed by addition of bromine water, fails to decolourize the colour of bromine?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-02/p20_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-02/p20_q1_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-02/p20_q1_3.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-02/p20_q1_4.png)"
     options:
@@ -555,6 +604,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-054"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "3-Methyl-pent-2-ene on reaction with $HBr$ in presence of peroxide forms an addition product. The number of possible stereoisomers for the product is"
     options:
@@ -566,6 +616,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-055"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "The increasing order of the reactivity of the following halides for the $S_N1$ reaction is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-02/p20_q3_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-02/p20_q3_2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-02/p20_q3_3.png)"
     options:
@@ -577,6 +628,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-056"
+    topic: "jee/chemistry/organic-chemistry/haloalkanes-and-haloarenes"
     difficulty: "medium"
     stem: "The major product obtained in the following reaction is,\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2017-04-02/p21_q1_1.png)"
     options:
@@ -588,6 +640,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-058"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "The correct sequence of reagents for the following conversion will be"
     options:
@@ -599,6 +652,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-060"
+    topic: "jee/chemistry/organic-chemistry/polymers"
     difficulty: "medium"
     stem: "The formation of which of the following polymers involves hydrolysis reaction?"
     options:
@@ -610,6 +664,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-061"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "If, for a positive integer $n$, the quadratic equation, $x(x + 1) + (x + 1)(x + 2) + \\cdots + (x + n - 1)(x + n) = 10n$ has two consecutive integral solutions, then $n$ is equal to:"
     options:
@@ -621,6 +676,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-062"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "Let $\\omega$ be a complex number such that $2\\omega + 1 = z$ where $z = \\sqrt{-3}$. If $$\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & -\\omega^2 - 1 & \\omega^2 \\\\ 1 & \\omega^2 & \\omega^7 \\end{vmatrix} = 3k$$, then $k$ can be equal to:"
     options:
@@ -632,6 +688,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-063"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "A man $X$ has 7 friends, 4 of them are ladies and 3 are men. His wife $Y$ also has 7 friends, 3 of them are ladies and 4 are men. Assume $X$ and $Y$ have no common friends. Then the total number of ways in which $X$ and $Y$ together can throw a party inviting 3 ladies and 3 men, so that 3 friends of each of $X$ and $Y$ are in this party is:"
     options:
@@ -643,6 +700,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-064"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "For any three positive real numbers $a$, $b$ and $c$. If $9\\left(25a^2 + b^2\\right) + 25\\left(c^2 - 3ac\\right) = 15b\\left(3a + c\\right)$."
     options:
@@ -654,6 +712,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-065"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "The value of $\\left(\\begin{matrix}21\\\\1\\end{matrix}\\begin{matrix}-10\\\\1\\end{matrix}\\right) + \\left(\\begin{matrix}21\\\\2\\end{matrix}\\begin{matrix}-10\\\\2\\end{matrix}\\right) + \\left(\\begin{matrix}21\\\\3\\end{matrix}\\begin{matrix}-10\\\\3\\end{matrix}\\right) + \\cdots + \\left(\\begin{matrix}21\\\\10\\end{matrix}\\begin{matrix}-10\\\\10\\end{matrix}\\right)$ is"
     options:
@@ -665,6 +724,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-066"
+    topic: "jee/mathematics/trigonometry/trigonometric-ratio-and-identites"
     difficulty: "medium"
     stem: "If $5\\left(\\tan^2 x - \\cos^2 x\\right) = 2\\cos 2x + 9$, then the value of $\\cos 4x$ is"
     options:
@@ -676,6 +736,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-067"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "Let $k$ be an integer such that the triangle with vertices $(k, -3k)$, $(5, k)$ and $(-k, 2)$ has area 28 sq. units. Then the orthocenter of this triangle is at the point:"
     options:
@@ -687,6 +748,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-068"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "The radius of a circle, having minimum area, which touches the curve $y = 4 - x^2$ and the lines, $y = |x|$ is:"
     options:
@@ -698,6 +760,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-069"
+    topic: "jee/mathematics/coordinate-geometry/ellipse"
     difficulty: "medium"
     stem: "The eccentricity of an ellipse whose centre is at the origin is $\\frac{1}{2}$ . If one of its directrices is $x = -4$, then the equation of the normal to it at $\\left(1, \\frac{3}{2}\\right)$ is:"
     options:
@@ -709,6 +772,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-070"
+    topic: "jee/mathematics/coordinate-geometry/hyperbola"
     difficulty: "medium"
     stem: "A hyperbola passes through the point $P(\\sqrt{2}, \\sqrt{3})$ and has foci at $(\\pm 2, 0)$. Then the tangent to this hyperbola at $P$ also passes through the point"
     options:
@@ -720,6 +784,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-071"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "$\\lim_{x \\to \\frac{\\pi}{2}} \\frac{\\cot x - \\cos x}{(\\pi - 2x)^3}$ equals"
     options:
@@ -742,6 +807,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-073"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "A box contains 15 green and 10 yellow balls. If 10 balls are randomly drawn, one-by-one, with replacement, then the variance of the number of green balls drawn is:"
     options:
@@ -753,6 +819,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-074"
+    topic: "jee/mathematics/coordinate-geometry/straight-lines-and-pair-of-straight-lines"
     difficulty: "medium"
     stem: "Let a vertical tower $AB$ have its end $A$ on the level ground. Let $C$ be the mid-point of $AB$ and $P$ be a point on the ground such that $AP = 2AB$. If $\\angle BPC = \\beta$, then $\\tan \\beta$ is equal to:"
     options:
@@ -764,6 +831,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-075"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "If $A = \\begin{bmatrix} 2 & -3 \\\\ -4 & 1 \\end{bmatrix}$, then $Adj(3A^2 + 12A)$ is equal to:"
     options:
@@ -775,6 +843,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-076"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "If $S$ is the set of distinct values of $b$ for which the following system of linear equations\n$x + y + z = 1$\n$x + ay + z = 1$\n$ax + by + z = 0$\nhas no solution, then $S$ is:"
     options:
@@ -786,6 +855,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-077"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "Let $a, b, c \\in R$. If $f(x) = ax^2 + bx + c$ is such that $a + b + c = 3$ and $f(x + y) = f(x) + f(y) + xy, \\forall x, y \\in R$, then $\\sum_{n=1}^{10} f(n)$ is equal to:"
     options:
@@ -797,6 +867,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-078"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "The function $f : R \\to [-\\frac{1}{2}, \\frac{1}{2}]$ defined as $f(x) = \\frac{x}{1 + x^2}$, is:"
     options:
@@ -808,6 +879,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-079"
+    topic: "jee/mathematics/calculus/differentiation"
     difficulty: "medium"
     stem: "If for $x \\in (0, \\frac{1}{4})$, the derivative of $\\tan^{-1} \\left( \\frac{6x\\sqrt{x}}{1 - 9x^3} \\right)$ is $\\sqrt{x} \\cdot g(x)$, then $g(x)$ equals:"
     options:
@@ -819,6 +891,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-080"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "The normal to the curve $y(x - 2)(x - 3) = x + 6$ at the point where the curve intersects the $y$-axis passes through the point:"
     options:
@@ -830,6 +903,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-081"
+    topic: "jee/mathematics/calculus/application-of-derivatives"
     difficulty: "medium"
     stem: "Twenty meters of wire is available for fencing off a flower-bed in the form of a circular sector. Then the maximum area (in sq. m) of the flower-bed, is:"
     options:
@@ -841,6 +915,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-082"
+    topic: "jee/mathematics/calculus/indefinite-integrals"
     difficulty: "medium"
     stem: "Let, $I_n = \\int \\tan^n x\\,dx$ ($n > 1$). If $I_4 + I_6 = a\\tan^5 x + b x^5 + c$, then the ordered pair $(a,b)$, is equal to"
     options:
@@ -852,6 +927,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-083"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "The integral $\\int_{\\frac{\\pi}{4}}^{\\frac{3\\pi}{4}} \\frac{dx}{1+\\cos x}$ is equal to"
     options:
@@ -863,6 +939,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-084"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "The area (in sq. units) of the region $\\{(x,y): x \\geq 0, x + y \\leq 3, x^2 \\leq 4y \\text{ and } y \\leq 1 + \\sqrt{x}\\}$ is"
     options:
@@ -874,6 +951,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-085"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "If $(2 + \\sin x) \\frac{dy}{dx} + (y + 1)\\cos x = 0$ and $y(0) = 1$, then $y\\left(\\frac{\\pi}{2}\\right)$ is equal to"
     options:
@@ -885,6 +963,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-086"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Given, $\\vec{a} = 2\\hat{i} + \\hat{j} - 2\\hat{k}$ and $\\vec{b} = \\hat{i} + \\hat{j}$. Let $\\vec{c}$ be a vector such that $|\\vec{c} - \\vec{a}| = 3$, $|(\\vec{a} \\times \\vec{b}) \\times \\vec{c}| = 3$ and the angle between $\\vec{c}$ and $\\vec{a} \\times \\vec{b}$ be $30^\\circ$. Then $\\vec{a} \\cdot \\vec{c}$ is equal to:"
     options:
@@ -896,6 +975,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-087"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "The distance of the point $(1,3,-7)$ from the plane passing through the point $(1,-1,-1)$, having normal perpendicular to both the lines $\\frac{x-1}{1} = \\frac{y+2}{-2} = \\frac{z-4}{3}$ and $\\frac{x-2}{2} = \\frac{y+1}{-1} = \\frac{z+7}{-1}$, is:"
     options:
@@ -907,6 +987,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-088"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If the image of the point $P(1,-2,3)$ in the plane, $2x + 3y - 4z + 22 = 0$ measured parallel to the line, $\\frac{x}{1} = \\frac{y}{4} = \\frac{z}{5}$ is $Q$, then $PQ$ is equal to:"
     options:
@@ -918,6 +999,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-089"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "If two different numbers are taken from the set {0, 1, 2, 3, ..., 10}; then the probability that their sum as well as absolute difference are both multiple of 4, is:"
     options:
@@ -929,6 +1011,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2017 (2 Apr)."
 
   - slug: "jee-main-2017-04-02-090"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "For three events, A, B and C, P(Exactly one of A or B occurs) = P(Exactly one of B or C occurs) = P(Exactly one of C or A occurs) = $\\frac{1}{4}$ and P(All the three events occur simultaneously) = $\\frac{1}{16}.$ Then the probability that at least one of the events occurs, is:"
     options:

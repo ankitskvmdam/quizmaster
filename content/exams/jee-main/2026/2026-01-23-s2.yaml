@@ -5,6 +5,7 @@ label: "23 Jan, Shift 2"
 source: "AcadXL PDF of the JEE Main 2026 paper, 23 January Shift 2, with its answer key. Left out: Q26 (its picture options could not be separated), Q34 (its picture options could not be separated)."
 questions:
   - slug: "jee-main-2026-01-23-s2-001"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "A paratrooper jumps from an aeroplane and opens a parachute after 2 s of free fall and starts deaccelerating with 3 $m/s^2.$ At 10 m height from ground, while descending with the help of parachute, the speed of paratrooper is 5 m/s. The initial height of the airplane is \\_\\_\\_\\_ m. (g = 10 $m/s^2)$"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-002"
+    topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
     stem: "A block is sliding down on an inclined plane of slope $\\theta$ and at an instant t = 0 this block is given an upward momentum so that it starts moving up on the inclined surface with velocity u. The distance (S) travelled by the block before its velocity become zero, is \\_\\_\\_\\_."
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-003"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A bead $P$ sliding on a frictionless semi-circular string ($ACB$) and it is at point $S$ at $t = 0$ and at this instant the horizontal component of its velocity is $v$. Another bead $Q$ of the same mass as $P$ is ejected from point $A$ at $t = 0$ along the horizontal string $AB$, with the speed $v$, friction between the beads and the respective strings may be neglected in both cases. Let $t_P$ and $t_Q$ be the respective times taken by beads $P$ and $Q$ to reach the point $B$, then the relation between $t_P$ and $t_Q$ is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-23-s2/p2_q1_1.png)"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-004"
+    topic: "jee/physics/mechanics/center-of-mass"
     difficulty: "medium"
     stem: "A body of mass $14\\ \\mathrm{kg}$ initially at rest explodes and breaks into three fragments of masses in the ratio $2 : 2 : 3$. The two pieces of equal masses fly off perpendicular to each other with a speed of $18\\ \\mathrm{m/s}$ each. The velocity of the heavier fragment is \\_\\_\\_\\_ $\\mathrm{m/s}$."
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-005"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "An air bubble of volume 2.9 $cm^3$ rises from the bottom of a swimming pool of 5 m deep. At the bottom of the pool water temperature is 17°C. The volume of the bubble when it reaches the surface, where the water temperature is 27°C, is \\_\\_\\_\\_ $cm^3.$"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-006"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "A small metallic sphere of diameter 2 mm and density 10.5 $g/cm^3$ is dropped in glycerine having viscosity 10 Poise and density 1.5 $g/cm^3$ respectively. The terminal velocity attained by the sphere is \\_\\_\\_\\_ cm/s."
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-007"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "The internal energy of a monoatomic gas is 3 nRT. One mole of helium is kept in a cylinder having internal cross section area of 17 $cm^2$ and fitted with a light movable frictionless piston. The gas is heated slowly by supplying 126 J heat. If the temperature rises by 4°C, then the piston will move \\_\\_\\_\\_ cm."
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-008"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "One mole of an ideal diatomic gas expands from volume V to 2V isothermally at a temperature 27°C and does W joule of work. If the gas undergoes same magnitude of expansion adiabatically from 27°C doing the same amount of work W, then its final temperature will be (close to) °C."
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-009"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "Two charges 7μC and −2μC are placed at (−9,0,0)cm and (9,0,0)cm respectively in an external field E = $\\frac{A}{r^2} \\hat{r},$ where A = 9 × $10^5 N/C·m^2.$ Considering the potential at infinity is 0, the electrostatic energy of the configuration is J."
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-010"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "Two shorts dipoles (A, B), A having charges ±2μC and length 1 cm and B having charges ±4μC and length 1 cm are placed with their centres 80 cm apart as shown in the figure. The electric field at a point P, equi-distant from the centres of both dipoles is N/C.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-23-s2/p4_q3_1.png)"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-011"
+    topic: "jee/physics/electricity/capacitor"
     difficulty: "medium"
     stem: "A parallel plate capacitor with plate separation 5 mm is charged by a battery. On introducing a mica sheet of 2 mm and maintaining the connections of the plates with the terminals of the battery, it is found that it draws 25% more charge from the battery. The dielectric constant of mica is ."
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-012"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "To compare EMF of two cells using potentiometer the balancing lengths obtained are 200 cm and 150 cm. The least count of scale is 1 cm. The percentage error in the ratio of EMFs is ."
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-013"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "The current passing through a conducting loop in the form of equilateral triangle of side $4\\sqrt{3}$ cm is 2 A. The magnetic field at its centroid is $\\alpha \\times 10^{-5}$ T. The value of $\\alpha$ is . (Given: $\\mu_0 = 4\\pi \\times 10^{-7}$ SI units)"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-014"
+    topic: "jee/physics/electricity/electromagnetic-induction"
     difficulty: "medium"
     stem: "A circular loop of radius 7 cm is placed in uniform magnetic field of 0.2 T directed perpendicular to plane of loop. The loop is converted into a square loop in 0.5 s. The EMF induced in the loop is . mV."
     options:
@@ -159,6 +173,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-015"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "Suppose a long solenoid of 100 cm length, radius 2 cm having 500 turns per unit length, carries a current $I = 10 \\sin(\\omega t)\\ A$, where $\\omega = 1000\\ rad./s$. A circular conducting loop ($B$) of radius 1 cm coaxially slid through the solenoid at a speed $v = 1\\ cm/s$. The r.m.s. current through the loop when the coil $B$ is inserted 10 cm inside the solenoid is $\\alpha / \\sqrt{2}\\ \\mu A$. The value of $\\alpha$ is \\_\\_\\_\\_."
     options:
@@ -170,6 +185,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-016"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "The ratio of speeds of electromagnetic waves in vacuum and a medium, having dielectric constant $k = 3$ and permeability of $\\mu = 2\\mu_0$, is $(\\mu_0 = \\text{permeability of vacuum})$"
     options:
@@ -181,6 +197,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-017"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "A prism of angle $75^\\circ$ and refractive index $\\sqrt{3}$ is coated with thin film of refractive index 1.5 only at the back exit surface. To have total internal reflection at the back exit surface the incident angle must be \\_\\_\\_\\_.\n(sin $15^\\circ = 0.25$ and sin $25^\\circ = 0.43$)"
     options:
@@ -192,6 +209,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-018"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "When an unpolarized light falls at a particular angle on a glass plate (placed in air), it is observed that the reflected beam is linearly polarized. The angle of refracted beam with respect to the normal is ."
     options:
@@ -203,6 +221,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-019"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "Which of the following pair of nuclei are isobars of the element?"
     options:
@@ -214,6 +233,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-020"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "For the given logic gate circuit, which of the following is the correct truth table?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-23-s2/p7_q3_1.png)"
     options:
@@ -225,36 +245,42 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-021"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "A ball of radius r and density $\\rho$ dropped through a viscous liquid of density $\\sigma$ and viscosity $\\eta$ attains its terminal velocity at time t, given by t = $A\\rho^a r^b \\eta^c \\sigma^d,$ where A is a constant and a,b,c and d are integers. The value of $\\frac{b+c}{a+d}$ is ."
     answer: "1"
     explanation: "Answer: 1. From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-022"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "Suppose there is a uniform circular disc of mass M kg and radius r m shown in figure. The shaded regions are cut out from the disc. The moment of inertia of the remainder about the axis A of the disc is given by $\\frac{x}{256}M r^2.$ The value of x is .\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-23-s2/p8_q2_1.png)"
     answer: "109"
     explanation: "Answer: 109. From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-023"
+    topic: "jee/physics/mechanics/waves"
     difficulty: "medium"
     stem: "The velocity of sound in air is doubled when the temperature is raised from 0° C to $\\alpha°$ C. The value of $\\alpha$ is ."
     answer: "819"
     explanation: "Answer: 819. From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-024"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "The size of the images of an object, formed by a thin lens are equal when the object is placed at two different positions 8 cm and 24 cm from the lens. The focal length of the lens is . cm."
     answer: "16"
     explanation: "Answer: 16. From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-025"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "The average energy released per fission for the nucleus of $^{235}_{92}U$ is 190 MeV. When all the atoms of 47 g pure $^{235}_{92}U$ undergo fission process, the energy released is $\\alpha \\times 10^{23}$MeV. The value of $\\alpha$ is \\_\\_\\_\\_."
     answer: "228"
     explanation: "Answer: 228. From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-027"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "The work functions of two metals ($M_A$ and $M_B$) are in the 1 : 2 ratio. When these metals are exposed to photons of energy 6 eV, the kinetic energy of liberated electrons of $M_A : M_B$ is in the ratio of 2.642 : 1. The work functions (in eV) of $M_A$ and $M_B$ are respectively."
     options:
@@ -266,6 +292,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-028"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "Given below are two statements: Statement I: The second ionisation enthalpy of Na is larger than the corresponding ionisation enthalpy of Mg. Statement II: The ionic radius of $O^{2-}$ is larger than that of $F^{-}.$ In the light of the above statements, choose the correct answer from the options given below"
     options:
@@ -277,6 +304,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-029"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "Elements X and Y belong to Group 15. The difference between the electronegativity values of 'X' and phosphorus is higher than that of the difference between phosphorus and 'Y'. 'X' \\& 'Y' are respectively"
     options:
@@ -288,6 +316,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-030"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "Which statements are NOT TRUE about $XeO_2F_2?$ A. It has a see-saw shape. B. Xe has 5 electron pairs in its valence shell in $XeO_2F_2.$ C. The O - Xe - O bond angle is close to 180°. D. The F - Xe - F bond angle is close to 180°. E. Xe has 16 valence electrons in $XeO_2F_2.$"
     options:
@@ -299,6 +328,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-031"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "It is noticed that $Pb^{2+}$ is more stable than $Pb^{4+}$ but $Sn^{2+}$ is less stable than $Sn^{4+}.$ Observe the following reactions. $PbO_2$ + Pb $\\rightarrow$ 2PbO; $\\Delta_r G^\\circ(1) SnO_2$ + Sn $\\rightarrow$ 2SnO; $\\Delta_r G^\\circ(2)$ Identify the correct set from the following"
     options:
@@ -310,6 +340,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-032"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "Given below are two statements: Statement I: $(CH_3)_3 \\overset{\\oplus}{C}$ is more stable than $\\overset{\\oplus}{C} H_3$ as nine hyperconjugation interactions are possible in $(CH_3)_3 \\overset{\\oplus}{C}.$ Statement II: $\\overset{\\oplus}{C} H_3$ is less stable than $(CH_3)_3 \\overset{\\oplus}{C}$ as only three hyperconjugation interactions are possible in $\\overset{\\oplus}{C} H_3.$ In the light of the above statements, choose the correct answer from the options given below"
     options:
@@ -321,6 +352,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-033"
+    topic: "jee/chemistry/organic-chemistry/practical-organic-chemistry"
     difficulty: "medium"
     stem: "In Carius method 0.2425 g of an organic compound gave 0.5253 g silver chloride. The percentage of chlorine in the organic compound is"
     options:
@@ -332,6 +364,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-035"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "Consider the above electrochemical cell where a metal electrode (M) is undergoing redox reaction by forming M⁺ (M → M⁺ + e⁻). The cation M⁺ is present in two different concentrations c₁ and c₂ as shown above. Which of the following statement is correct for generating a positive cell potential?\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-23-s2/p12_q2_1.png)"
     options:
@@ -343,6 +376,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-036"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "Observe the following reactions at T(K). I. A → products. II. 5Br⁻(aq) + BrO₃⁻(aq) + 6H⁺(aq) → 3Br₂(aq) + 3H₂O(l) Both the reactions are started at 10.00 am. The rates of these reactions at 10.10 am are same. The value of $\\frac{\\Delta [Br^-]}{\\Delta t}$ at 10.10 am is $2 \\times 10^{-4} \\ mol \\ L^{-1} \\ min^{-1}$. The concentration of A at 10.10 am is $10^{-2} \\ mol \\ L^{-1}$. What is the first order rate constant (in min⁻¹) of reaction I?"
     options:
@@ -354,6 +388,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-037"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "Given above is the concentration vs time plot for a dissociation reaction: A → nB. Based on the data of the initial phase of the reaction (initial 10 min), the value of n is \\_\\_\\_\\_.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-23-s2/p13_q2_1.png)"
     options:
@@ -365,6 +400,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-038"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "The oxidation state of chromium in the final product formed in the reaction between KI and acidified K2Cr2O7 solution is:"
     options:
@@ -376,6 +412,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-039"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "Identify the CORRECT set of details from the following: A. [Co(NH3)6]3+: Inner orbital complex; d2sp3 hybridized B. [MnCl6]3-: Outer orbital complex; sp3 d2 hybridized C. [CoF6]3- : Outer orbital complex; d2sp3 hybridized D. [FeF6]- : Outer orbital complex; sp3 d2 hybridized E. [Ni(CN)4]2- : Inner orbital complex; sp3 hybridized Choose the correct answer from the options given below:"
     options:
@@ -387,6 +424,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-040"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "A mixed ether $(P)$, when heated with excess of hot concentrated hydrogen iodide produces two different alkyl iodides which when treated with aq. NaOH give compounds $(Q)$ and $(R)$. Both $(Q)$ and $(R)$ give yellow precipitate with NaOI. Identify the mixed ether $(P)$ :"
     options:
@@ -398,6 +436,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-041"
+    topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
     stem: "Iodoform test can differentiate between\nA. Methanol and Ethanol\nB. $CH_3COOH$ and $CH_3CH_2COOH$\nC. Cyclohexene and cyclohexanone\nD. Diethyl ether and Pentan-3-one\nE. Anisole and acetone\nChoose the correct answer from the options given below:"
     options:
@@ -409,6 +448,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-042"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "Which of the following statements are TRUE about Haloform reaction?: A. Sodium hypochlorite reacts with KI to give KOI. B. KOI is a reducing agent. C. $\\alpha,\\beta$-unsaturated methylketone $\\left(CH_3 - CH = CH - \\overset{\\circ}{O} - CH_3\\right)$ will give iodoform reaction. D. Isopropyl alcohol will not give iodoform test. E. Methanoic acid will give positive iodoform test."
     options:
@@ -420,6 +460,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-043"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "Given below are two statements: Statement I: $\\begin{array}{c} \\text{NH}_2 \\\\ \\text{NH}_2 \\end{array}$ can be synthesized from $\\begin{array}{c} \\text{CH}_2\\\\ \\text{CH}_2\\\\ \\text{CH}_3 \\end{array}$ using simpler reagents in the order i) Acidic $KMnO_4,$ ii) Ammonia, iii) Bromine and alkali. Statement II: $\\begin{array}{c} \\text{CH}_3 \\\\ \\text{NH}_2 \\end{array}$ can be converted into $\\begin{array}{c} \\text{Br} \\\\ \\text{Br} \\end{array}$ using reagents in the order i) Bromine - $H_2O$ ii) $NaNO_2/HCl$ (0 - 5°C) iii) Aq. $H_3PO_2.$\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-23-s2/p16_q2_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2026-01-23-s2/p16_q2_2.png)"
     options:
@@ -431,6 +472,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-044"
+    topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
     stem: "A student has been given a compound \"x\" of molecular formula- $C_6H_7$ N. 'x' is sparingly soluble in water. However, on addition of dilute mineral acid, 'x' becomes soluble in water. 'x' when treated with $CHCl_3$ and KOH(alc), 'y' is produced. 'y' has a specific unpleasant smell. On treatment with benzenesulphonyl chloride, 'x' gives a compound 'z' which is soluble in alkali. The number of different \"H\" atoms present in 'z' is:-"
     options:
@@ -442,6 +484,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-045"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "Both human DNA and RNA are chiral molecules. The chirality in DNA and RNA arises due to the presence of"
     options:
@@ -453,36 +496,42 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-046"
+    topic: "jee/chemistry/physical-chemistry/chemical-equilibrium"
     difficulty: "medium"
     stem: "$X_2(g) + Y_2(g) \\rightleftharpoons$ 2Z(g)"
     answer: "15"
     explanation: "Answer: 15. From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-047"
+    topic: "jee/chemistry/physical-chemistry/redox-reactions"
     difficulty: "medium"
     stem: "200 cc of x $\\times 10^{-3}M$ potassium dichromate is required to oxidise 750 cc of 0.6 M Mohr's salt solution in acidic medium. Here x = ."
     answer: "375"
     explanation: "Answer: 375. From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-048"
+    topic: "jee/chemistry/organic-chemistry/hydrocarbons"
     difficulty: "medium"
     stem: "Consider the following reaction of benzene. $\\begin{array}{c} \\text{ } \\\\ \\ce{C6H6} + \\ce{H3C-C(=O)-CH2-CH2-C(=O)Cl} \\xrightarrow[\\text{Anhydrous AlCl3}]{} (P) \\\\ \\xrightarrow[\\Delta]{\\text{aq. NaOH}} (Q) \\end{array}$ In compound (Q), the percentage of oxygen is _%. (Nearest integer)"
     answer: "10"
     explanation: "Answer: 10. From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-049"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "Two liquids A and B form an ideal solution. At 320 K, the vapour pressure of the solution, containing 3 mol of A and 1 mol of B is 500 mm Hg. At the same temperature, if 1 mol of A is further added to this solution, vapour pressure of the solution increases by 20 mm Hg. Vapour pressure (in mm Hg) of B in pure state is _ . (Nearest integer)"
     answer: "200"
     explanation: "Answer: 200. From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-050"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "Total number of unpaired electrons present in the central metal atoms/ions of $[\\ce{Ni(CO)4}]$, $[\\ce{NiCl4}]^{2-}$, $[\\ce{PtCl2(NH3)2}]$, $[\\ce{Ni(CN)4}]^{2-}$ and $[\\ce{Pt(CN)4}]^{2-}$ is _ ."
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-051"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "The sum of all the real solutions of the equation $\\log_{(x+3)} (6x^2 + 28x + 30) = 5 - 2 \\log_{(6x+10)} (x^2 + 6x + 9)$ is equal to"
     options:
@@ -494,6 +543,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-052"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "If $ z = \\frac{\\sqrt{3}}{2} + \\frac{i}{2}, i = \\sqrt{-1} $, then $ (z^{201} - i)^8 $ is equal to"
     options:
@@ -505,6 +555,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-053"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "The number of ways, in which 16 oranges can be distributed to four children such that each child gets at least one orange, is"
     options:
@@ -516,6 +567,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-054"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "Let $ \\sum_{k=1}^{n} a_k = \\alpha n^2 + \\beta n $. If $ a_{10} = 59 $ and $ a_6 = 7a_1 $, then $ \\alpha + \\beta $ is equal to"
     options:
@@ -527,6 +579,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-055"
+    topic: "jee/mathematics/trigonometry/trigonometric-ratio-and-identites"
     difficulty: "medium"
     stem: "Let $ \\frac{\\pi}{2} < \\theta < \\pi $ and $ \\cot \\theta = -\\frac{1}{2\\sqrt{2}} $. Then the value of $ \\sin \\left( \\frac{15\\theta}{2} \\right) (\\cos 8\\theta + \\sin 8\\theta) + \\cos \\left( \\frac{15\\theta}{2} \\right) (\\cos 8\\theta - \\sin 8\\theta) $ is equal to"
     options:
@@ -538,6 +591,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-056"
+    topic: "jee/mathematics/calculus/indefinite-integrals"
     difficulty: "medium"
     stem: "The least value of $\\left(\\cos^{2}\\theta - 6\\sin\\theta\\cos\\theta + 3\\sin^{2}\\theta + 2\\right)$ is"
     options:
@@ -549,6 +603,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-057"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let A(1,2) and C(-3,-6) be two diagonally opposite vertices of a rhombus, whose sides AD and BC are parallel to the line $7x - y = 14$. If B($\\alpha$, $\\beta$) and D($\\gamma$, $\\delta$) are the other two vertices, then $|\\alpha + \\beta + \\gamma + \\delta|$ is equal to"
     options:
@@ -560,6 +615,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-058"
+    topic: "jee/mathematics/coordinate-geometry/circle"
     difficulty: "medium"
     stem: "If the points of intersection of the ellipses $x^{2} + 2y^{2} - 6x - 12y + 23 = 0$ and $4x^{2} + 2y^{2} - 20x - 12y + 35 = 0$ lie on a circle of radius r and centre (a,b), then the value of $ab + 18r^{2}$ is"
     options:
@@ -571,6 +627,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-059"
+    topic: "jee/mathematics/coordinate-geometry/parabola"
     difficulty: "medium"
     stem: "An equilateral triangle OAB is inscribed in the parabola $y^{2} = 4x$ with the vertex O at the vertex of the parabola. Then the minimum distance of the circle having AB as a diameter from the origin is"
     options:
@@ -582,6 +639,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-060"
+    topic: "jee/mathematics/coordinate-geometry/hyperbola"
     difficulty: "medium"
     stem: "Let PQ be a chord of the hyperbola $\\frac{x^2}{4} - \\frac{y^2}{b^2} = 1$, perpendicular to the x-axis such that OPQ is an equilateral triangle, O being the centre of the hyperbola. If the eccentricity of the hyperbola is $\\sqrt{3}$, then the area of the triangle OPQ is"
     options:
@@ -593,6 +651,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-061"
+    topic: "jee/mathematics/algebra/statistics"
     difficulty: "medium"
     stem: "If the mean and the variance of the data\n$Class\\t4-8\\t8-12\\t12-16\\t16-20\nFrequency\\t3\\t$$\\lambda$$\\t4\\t7$\nare $\\mu$ and 19 respectively, then the value of $\\lambda + \\mu$ is"
     options:
@@ -604,6 +663,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-062"
+    topic: "jee/mathematics/algebra/sets-and-relations"
     difficulty: "medium"
     stem: "Let $A = \\{0, 1, 2, \\ldots, 9\\}$. Let R be a relation on A defined by $(x, y) \\in R$ if and only if $|x - y|$ is a multiple of 3. Given below are two statements:\nStatement I: $n(R) = 36$.\nStatement II: $R$ is an equivalence relation."
     options:
@@ -615,6 +675,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-063"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "The system of linear equations\n$ x + y + z = 6 $\n$ 2x + 5y + az = 36 $\n$ x + 2y + 3z = b $ has"
     options:
@@ -626,6 +687,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-064"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "Consider two sets $ A = \\{ x \\in \\mathbb{Z} : |( |x - 3| - 3) | \\leq 1 \\} $ and\n$ B = \\{ x \\in \\mathbb{R} - \\{1,2\\} : \\frac{(x-2)(x-4)}{x-1} \\log_e(|x - 2|) = 0 \\} $. Then the number of onto functions\n$ f: A \\to B $ is equal to"
     options:
@@ -637,6 +699,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-065"
+    topic: "jee/mathematics/calculus/limits-continuity-and-differentiability"
     difficulty: "medium"
     stem: "If $ f(x) = \\begin{cases} \\dfrac{a|x| + x^2 - 2(\\sin |x|)(\\cos |x|)}{b}, & x \\neq 0 \\\\ \\dfrac{x}{b}, & x = 0 \\end{cases} $ is continuous at $ x = 0 $, then $ a + b $ is equal to"
     options:
@@ -648,6 +711,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-066"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "Let $I(x) = \\int\\frac{3dx}{(4x+6)(\\sqrt{4x^2+8x+3})}$ and $I(0) = \\frac{\\sqrt{3}}{4} + 20$. If $I\\left(\\frac{1}{2}\\right) = \\frac{a\\sqrt{2}}{b} + c$, where $a, b, c \\in \\mathbb{N}$, $\\gcd(a,b) = 1$, then $a + b + c$ is equal to"
     options:
@@ -659,6 +723,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-067"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "The area of the region enclosed between the circles $x^2 + y^2 = 4$ and $x^2 + (y - 2)^2 = 4$ is:"
     options:
@@ -670,6 +735,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-068"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $\\vec{a}, \\vec{b}, \\vec{c}$ be three vectors such that $\\vec{a} \\times \\vec{b} = 2(\\vec{a} \\times \\vec{c})$. If $|\\vec{a}| = 1$, $|\\vec{b}| = 4$, $|\\vec{c}| = 2$, and the angle between $\\vec{b}$ and $\\vec{c}$ is $60^\\circ$, then $|\\vec{a} \\cdot \\vec{c}|$ is equal to"
     options:
@@ -681,6 +747,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-069"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $\\vec{a} = \\hat{i} - 2\\hat{j} + 3\\hat{k}$, $\\vec{b} = 2\\hat{i} + \\hat{j} - \\hat{k}$, $\\vec{c} = \\lambda\\hat{i} + \\hat{j} + \\hat{k}$ and $\\vec{v} = \\vec{a} \\times \\vec{b}$. If $\\vec{v} \\cdot \\vec{c} = 11$ and the length of the projection of $\\vec{b}$ on $\\vec{c}$ is $p$, then $9p^2$ is equal to"
     options:
@@ -692,6 +759,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-070"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "Bag A contains 9 white and 8 black balls, while bag B contains 6 white and 4 black balls. One ball is randomly picked up from the bag B and mixed up with the balls in the bag A. Then a ball is randomly drawn from the bag A. If the probability, that the ball drawn is white, is $\\frac{p}{q}$, gcd(p, q) = 1, then p + q is equal to"
     options:
@@ -703,30 +771,35 @@ questions:
     explanation: "Answer: (A). From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-071"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "Let S denote the set of 4-digit numbers abcd such that a > b > c > d and P denote the set of 5 -digit numbers having product of its digits equal to 20. Then n(S) + n(P) is equal to"
     answer: "260"
     explanation: "Answer: 260. From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-072"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let A = $\\begin{bmatrix} 0 & 2 & -3 \\\\ -2 & 0 & 1 \\\\ 3 & -1 & 0 \\end{bmatrix}$ and B be a matrix such that B(I - A) = I + A. Then the sum of the diagonal elements of $B^T$ B is equal to"
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-073"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "The number of elements in the set S = {x : x ∈ [0, 100] and $\\int_0^x t^2 \\sin(x - t) dt = x^2$} is"
     answer: "16"
     explanation: "Answer: 16. From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-074"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "If the solution curve y = f(x) of the differential equation $(x^2 - 4)y' - 2xy + 2x(4 - x^2)^2 = 0, x > 2$, passes through the point (3, 15), then the local maximum value of f is"
     answer: "16"
     explanation: "Answer: 16. From JEE Main 2026 (23 Jan, Shift 2)."
 
   - slug: "jee-main-2026-01-23-s2-075"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "If the image of the point P(a,2,a) in the line $\\frac{x}{2} = \\frac{y+a}{1} = \\frac{z}{1}$ is Q and the image of Q in the line $\\frac{x-2b}{2} = \\frac{y-a}{1} = \\frac{z+2b}{-5}$ is P, then a + b is equal to \\_\\_\\_\\_."
     answer: "3"

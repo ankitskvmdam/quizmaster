@@ -228,6 +228,10 @@ def main():
             uploaded += 0 if a.no_upload else 1
             figs.setdefault(owner, []).append(f"![figure]({url})")
         stem = "\n\n".join([repair_latex(q["text"].strip()), *figs.get("question", [])]).strip()
+        # A line starting "+ " is a reaction ("+ Br₂ → A"), not a Markdown list item.
+        stem = re.sub(r"^\+ ", r"\\+ ", stem, flags=re.M)
+        # A line right after a list would fold into its last item: end the list with a blank line.
+        stem = re.sub(r"(^(?:[-*]|\d+[.)]) [^\n]*)\n(?!\n|[-*] |\d+[.)] )", r"\1\n\n", stem, flags=re.M)
         options = {}
         for o in q["options"]:
             options[o["key"]] = " ".join([repair_latex(o["text"].strip(), whole=True), *figs.get(o["key"], [])]).strip()

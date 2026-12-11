@@ -2,9 +2,10 @@ slug: "2023-04-13-s1"
 title: "JEE Main 2023 (13 Apr, Shift 1)"
 date: "2023-04-13"
 label: "13 Apr, Shift 1"
-source: "AcadXL PDF of the JEE Main 2023 paper, 13 Apr Shift 1, with its answer key. Left out: Q19 (its picture options could not be separated), Q38 (its picture options could not be separated), Q47 (its picture options could not be separated)."
+source: "AcadXL PDF of the JEE Main 2023 paper, 13 Apr Shift 1, with its answer key. Left out: Q15 (its formula did not convert cleanly), Q19 (its picture options could not be separated), Q38 (its picture options could not be separated), Q47 (its picture options could not be separated), Q49 (its formula did not convert cleanly), Q72 (its formula did not convert cleanly), Q73 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2023-04-13-s1-001"
+    topic: "jee/physics/mechanics/motion-in-a-straight-line"
     difficulty: "medium"
     stem: "Two trains $A$ and $B$ of length $l$ and $4l$ are travelling into a tunnel of length $L$ in parallel tracks from opposite directions with velocities $108kmh^{-1}$ and $72kmh^{-1}$, respectively. If train $A$ take 35s less time than train $B$ to cross the tunnel then, length $L$ of tunnel is: (Given $L = 60l$)"
     options:
@@ -16,6 +17,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-002"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A disc is rolling without slipping on a surface. The radius of the disc is $R$. At $t = 0$, the top most point on the disc is $A$ as shown in figure. When the disc completes half of its rotation, the displacement of point $A$ from its initial position is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-13-s1/p2_q1_1.png)"
     options:
@@ -27,6 +29,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-003"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "A body of mass $\\left(5\\pm0.5\\right)kg$ is moving with a velocity of $\\left(20\\pm0.4\\right)ms^{-1}$. Its kinetic energy will be"
     options:
@@ -38,6 +41,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-004"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "The ratio of powers of two motors is $\\frac{3\\sqrt{x}}{\\sqrt{x+1}}$, that are capable of raising $300kg$ water in $5$ minutes and $50kg$ water in $2$ minutes respectively from a well of $100m$ deep. The value of $x$ will be"
     options:
@@ -49,6 +53,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-005"
+    topic: "jee/physics/mechanics/center-of-mass"
     difficulty: "medium"
     stem: "A bullet of $10g$ leaves the barrel of gun with a velocity of $600ms^{-1}$. If the barrel of gun is $50cm$ long and mass of gun is $3kg$, then value of impulse supplied to the gun will be:"
     options:
@@ -60,6 +65,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-006"
+    topic: "jee/physics/mechanics/work-power-and-energy"
     difficulty: "medium"
     stem: "Two bodies are having kinetic energies in the ratio $16 : 9$. If they have same linear momentum, the ratio of their masses respectively is:"
     options:
@@ -71,6 +77,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-007"
+    topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
     stem: "A planet having mass $9M_e$ and radius $4R_e$, where $M_e$ and $R_e$ are mass and radius of earth respectively, has escape velocity in $km s^{-1}$ given by: (Given escape velocity on earth $V_e = 11.2 \\times 10^3 ms^{-1}$)"
     options:
@@ -82,6 +89,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-008"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "Under isothermal condition, the pressure of a gas is given by $P = aV^{-3}$, where $a$ is a constant and $V$ is the volume of the gas. The bulk modulus at constant temperature is equal to"
     options:
@@ -93,6 +101,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-009"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "The figure shows a liquid of given density flowing steadily in horizontal tube of varying cross-section. Cross-sectional areas at A is $1.5cm^2,$ and B is $25mm^2,$ if the speed of liquid at B is $60cms^{-1}$ then $(P_A-P_B)$ is (Given $P_A$ and $P_B$ are liquid pressures at A and B points. Density $\\rho = 1000kgm^{-3}$ and B are on the axis of tube)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-13-s1/p4_q1_1.png)"
     options:
@@ -104,6 +113,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-010"
+    topic: "jee/physics/mechanics/heat-and-thermodynamics"
     difficulty: "medium"
     stem: "The rms speed of oxygen molecule in a vessel at particular temperature is $\\left(1 + \\frac{5}{x}\\right)^\\frac{1}{2}v,$ when v is the average speed of the molecule. The value of x will be: (take $\\pi = \\frac{22}{7})$"
     options:
@@ -115,6 +125,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-011"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "Which graph represents the difference between total energy and potential energy of a particle executing SHM vs its distance from mean position?"
     options:
@@ -126,6 +137,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-012"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "Two charges of each magnitude 0.01C and separated by a distance of 0.4mm constitute an electric dipole. If the dipole is placed in an uniform electric field $\\vec{E}$ of 10dyne $\\cdot C^{-1}$ making 30° angle with $\\vec{E}$, the magnitude of torque acting on dipole is:"
     options:
@@ -137,6 +149,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-013"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "Different combination of 3 resistors of equal resistance R are shown in the figures. The increasing order for power dissipation is: (A)"
     options:
@@ -148,6 +161,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-014"
+    topic: "jee/physics/electricity/magnetics"
     difficulty: "medium"
     stem: "The source of time varying magnetic field may be (A) a permanent magnet (B) an electric field changing linearly with time (C) direct current (D) a decelerating charge particle (E) an antenna fed with a digital signal Choose the correct answer from the options given below."
     options:
@@ -158,18 +172,8 @@ questions:
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2023 (13 Apr, Shift 1)."
 
-  - slug: "jee-main-2023-04-13-s1-015"
-    difficulty: "medium"
-    stem: "Which of the following Maxwell's equation is valid for time varying conditions but not valid for static conditions:"
-    options:
-      A: "$\\fint \\vec{B} \\cdot d\\vec{l} = \\mu_0 I$"
-      B: "$\\fint \\vec{E} \\cdot d\\vec{l} = 0$"
-      C: "$\\fint \\vec{D} \\cdot d\\vec{A} = Q$"
-      D: "$\\fint \\vec{E} \\cdot d\\vec{l} = -\\frac{\\partial \\phi_B}{\\partial t}$"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2023 (13 Apr, Shift 1)."
-
   - slug: "jee-main-2023-04-13-s1-016"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "A vessel of depth $d$ is half filled with oil of refractive index $n_1$ and the other half is filled with water of refractive index $n_2$. The apparent depth of this vessel when viewed from above will be-"
     options:
@@ -181,6 +185,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-017"
+    topic: "jee/physics/modern-physics/dual-nature-of-radiation"
     difficulty: "medium"
     stem: "The difference between threshold wavelengths for two metal surfaces A and B having work function $\\phi_A = 9eV$ and $\\phi_B = 4.5eV$ in nm is:"
     options:
@@ -192,6 +197,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-018"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "92238A $\\rightarrow$ 90234B + D24 + Q"
     options:
@@ -203,6 +209,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-020"
+    topic: "jee/physics/mechanics/units-and-measurements"
     difficulty: "medium"
     stem: "List - I (Layer of atmosphere)\n(A) F₁-Layer\n(B) D-Layer\n(C) Troposphere\n(D) E-Layer\nList - II (Approximate height over earth's surface)\nI. 10 km\nII. 170–190 km\nIII. 100 km\nIV. 65–75 km"
     options:
@@ -214,66 +221,77 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-021"
+    topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
     stem: "A solid sphere is rolling on a horizontal plane without slipping. If the ratio of angular momentum about axis of rotation of the sphere to the total energy of moving sphere is π : 22 then, the value of its angular speed will be \\_\\_\\_\\_ rad s⁻¹."
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-022"
+    topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
     stem: "The elastic potential energy stored in a steel wire of length 20 m stretched through 2 cm is 80 J. The cross sectional area of the wire is \\_\\_\\_\\_ mm². (Given, Y = 2.0 × 10¹¹ N m⁻²)"
     answer: "40"
     explanation: "Answer: 40. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-023"
+    topic: "jee/physics/mechanics/simple-harmonic-motion"
     difficulty: "medium"
     stem: "At a given point of time the value of displacement of a simple harmonic oscillator is given as y = A cos (30°). If amplitude is 40 cm and kinetic energy at that time is 200 J, the value of force constant 1.0 × 10ˣ N m⁻¹. The value of x is \\_\\_\\_\\_."
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-024"
+    topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
     stem: "A thin infinite sheet charge and an infinite line charge of respective charge densities $+\\sigma$ and $+\\lambda$ are placed parallel at $5m$ distance from each other. Points $P$ and $Q$ are at $\\frac{3}{\\pi} m$ and $\\frac{4}{\\pi} m$ perpendicular distances from line charge towards sheet charge, respectively. $E_P$ and $E_Q$ are the magnitudes of resultant electric field intensities at point $P$ and $Q$ respectively. If $\\frac{E_P}{E_Q} = \\frac{4}{a}$ for $2|\\sigma| = |\\lambda|$, then the value of $a$ is \\_\\_\\_\\_."
     answer: "6"
     explanation: "Answer: 6. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-025"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "When a resistance of $5\\Omega$ is shunted with a moving coil galvanometer, it shows a full scale deflection for a current of $250m.A$, however when $1050\\Omega$ resistance is connected with it in series, it gives full scale deflection for $25$ volt. The resistance of galvanometer is \\_\\_\\_\\_ $\\Omega$."
     answer: "50"
     explanation: "Answer: 50. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-026"
+    topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
     stem: "A potential $V_0$ is applied across a uniform wire of resistance $R$. The power dissipation is $P_1$. The wire is then cut into two equal halves and a potential of $V_0$ is applied across the length of each half. The total power dissipation across two wires is $P_2$. The ratio of $P_2 : P_1$ is $\\sqrt{x} : 1$. The value of $x$ is \\_\\_\\_\\_."
     answer: "16"
     explanation: "Answer: 16. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-027"
+    topic: "jee/physics/electricity/alternating-current"
     difficulty: "medium"
     stem: "In the given figure, an inductor and resistor are connected in series with a battery of emf E volt. $\\frac{E^a}{2b} J s^{-1}$ represents the maximum rate at which the energy is stored in the magnetic field (inductor). The numerical value of $\\frac{b}{a}$ will be \\_\\_\\_\\_.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-13-s1/p12_q1_1.png)"
     answer: "25"
     explanation: "Answer: 25. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-028"
+    topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
     stem: "A fish rising vertically upward with a uniform velocity of $8ms^{-1}$, observes that a bird is diving vertically downward towards the fish with the velocity of $12ms^{-1}$. If the refractive index of water is $\\frac{4}{3}$, then the actual velocity of the diving bird to pick the fish, will be \\_\\_\\_\\_ $ms^{-1}$.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-13-s1/p12_q2_1.png)"
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-029"
+    topic: "jee/physics/modern-physics/atoms-and-nuclei"
     difficulty: "medium"
     stem: "The radius of $2^{nd}$ orbit of $He^+$ of Bohr's model is $r_1$ and that of fourth orbit of $Be^{3+}$ is represented as $r_2$. Now the ratio $\\frac{r_2}{r_1}$ is $x : 1$. The value of $x$ is \\_\\_\\_\\_."
     answer: "2"
     explanation: "Answer: 2. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-030"
+    topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
     stem: "From the given transfer characteristic of a transistor in $CE$ configuration, the value of power gain of this configuration is $10^x$, for $R_B = 10k\\Omega$, and $R_C = 1k\\Omega$. The value of $x$ is \\_\\_\\_\\_.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-13-s1/p13_q2_1.png)"
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-031"
+    topic: "jee/chemistry/physical-chemistry/structure-of-atom"
     difficulty: "medium"
     stem: "The energy of an electron in the first Bohr orbit of hydrogen atom is $-2.18 \\times 10^{-18} J$. Its energy in the third Bohr orbit is \\_\\_\\_\\_."
     options:
@@ -285,6 +303,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-032"
+    topic: "jee/chemistry/inorganic-chemistry/periodic-table-and-periodicity"
     difficulty: "medium"
     stem: "Which of the following statements are not correct? A. The electron gain enthalpy of F is more negative than that of Cl. B. Ionization enthalpy decreases in a group of periodic table. C. The electronegativity of an atom depends upon the atoms bonded to it. D. Al2O3 and NO are examples of amphoteric oxides."
     options:
@@ -296,6 +315,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-033"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
     stem: "Among the following compounds, the one which shows highest dipole moment is"
     options:
@@ -307,6 +327,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-034"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "$ClF_{5}$ at room temperature is a"
     options:
@@ -318,6 +339,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-035"
+    topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"
     difficulty: "medium"
     stem: "In which of the following processes, the bond order increases and paramagnetic character changes to diamagnetic one?"
     options:
@@ -329,6 +351,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-036"
+    topic: "jee/chemistry/inorganic-chemistry/hydrogen"
     difficulty: "medium"
     stem: "Given below are two statements: Statement I: Permutit process is more efficient compared to the synthetic resin method for the softening of water. Statement II: Synthetic resin method results in the formation of soluble sodium salts. In the light of the above statements, choose the most appropriate answer from the options given below:"
     options:
@@ -340,6 +363,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-037"
+    topic: "jee/chemistry/inorganic-chemistry/s-block-elements"
     difficulty: "medium"
     stem: "Be(OH)2 reacts with Sr(OH)2 to yield an ionic salt. Choose the incorrect option related to this reaction from the following"
     options:
@@ -351,6 +375,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-039"
+    topic: "jee/chemistry/inorganic-chemistry/environmental-chemistry"
     difficulty: "medium"
     stem: "The radical which mainly causes ozone depletion in the presence of UV radiations is:"
     options:
@@ -362,6 +387,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-040"
+    topic: "jee/chemistry/physical-chemistry/surface-chemistry"
     difficulty: "medium"
     stem: "What happens when a lyophilic sol is added to a lyophobic sol?"
     options:
@@ -373,6 +399,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-041"
+    topic: "jee/chemistry/inorganic-chemistry/isolation-of-elements"
     difficulty: "medium"
     stem: "Which one of the following is most likely a mismatch?"
     options:
@@ -384,6 +411,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-042"
+    topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
     stem: "The incorrect statement from the following for borazine is:"
     options:
@@ -395,6 +423,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-043"
+    topic: "jee/chemistry/inorganic-chemistry/d-and-f-block-elements"
     difficulty: "medium"
     stem: "The pair of lanthanides in which both elements have high third-ionization energy is:"
     options:
@@ -406,6 +435,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-044"
+    topic: "jee/chemistry/inorganic-chemistry/coordination-compounds"
     difficulty: "medium"
     stem: "The mismatched combinations are A. Chlorophyll–Co B. Water hardness–EDTA C. Photography–[Ag(CN)2]− D. Wilkinson catalyst–[(Ph3P)3RhCl] E. Chelating ligand–D–Penicillamine Choose the correct answer from the options given below."
     options:
@@ -417,6 +447,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-045"
+    topic: "jee/chemistry/organic-chemistry/alcohols-phenols-and-ethers"
     difficulty: "medium"
     stem: "2–Methyl propyl bromide reacts with $C_2H_5O^-$ and gives ‘A’ whereas on reaction with $C_2H_5OH$ it gives ‘B’. The mechanism followed in these reactions and the products ‘A’ and ‘B’ respectively are:"
     options:
@@ -428,6 +459,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-046"
+    topic: "jee/chemistry/organic-chemistry/hydrocarbons"
     difficulty: "medium"
     stem: "In the above reaction, left hand side and right hand side rings are named as 'A' and 'B' respectively. They undergo ring expansion. The correct statement for this process is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-13-s1/p19_q1_1.png)"
     options:
@@ -439,6 +471,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-048"
+    topic: "jee/chemistry/organic-chemistry/biomolecules"
     difficulty: "medium"
     stem: "$D-(+)-\\text{Glyceraldehyde} \\xrightarrow{i) HCN \\quad ii) H_2O/H^+ \\quad iii) HNO_3}$ The products formed in the above reaction are"
     options:
@@ -449,18 +482,8 @@ questions:
     answer: "A"
     explanation: "Answer: (A). From JEE Main 2023 (13 Apr, Shift 1)."
 
-  - slug: "jee-main-2023-04-13-s1-049"
-    difficulty: "medium"
-    stem: "Me\n$ \\begin{array}{c} \\text{N} \\\\ | \\\\ \\text{O} \\\\ \\end{array} $ $\\xrightarrow{(i) \\mathrm{NaOH, \\Delta}} \\text{'A'} \\xrightarrow{(ii) \\mathrm{H^+}} \\text{Major$ Product}\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-13-s1/p21_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2023-04-13-s1/p21_q1_2.png)"
-    options:
-      A: "$MeHN\\quad\\quad\\quad COOH$"
-      B: "$ \\begin{array}{c} \\text{N} \\\\ | \\\\ \\text{OH} \\\\ \\end{array} $"
-      C: "$ \\begin{array}{c} \\text{N} \\\\ | \\\\ \\text{OH} \\\\ \\end{array} $"
-      D: "$MeHN\\quad\\quad\\quad CHO$"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2023 (13 Apr, Shift 1)."
-
   - slug: "jee-main-2023-04-13-s1-050"
+    topic: "jee/chemistry/organic-chemistry/polymers"
     difficulty: "medium"
     stem: "Column - A\na. Nylon 6\nb. Vulcanized Rubber\nc. cis-1,4-polyisoprene\nd. Polychloroprene\nColumn - B\nI. Natural Rubber\nII. Cross Linked\nIII. Caprolactam\nIV. Neoprene"
     options:
@@ -472,66 +495,77 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-051"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "An organic compound gives $0.220g$ of $CO_2$ and $0.126g$ of $H_2O$ on complete combustion. If the of carbon is 24 then the of hydrogen is \\_\\_\\_\\_ $\\times 10^{-1}.$ (Nearest integer)"
     answer: "56"
     explanation: "Answer: 56. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-052"
+    topic: "jee/chemistry/physical-chemistry/gaseous-state"
     difficulty: "medium"
     stem: "A certain quantity of real gas occupies a volume of $0.15dm^3$ at $100atm$ and $500K$ when its compressibility factor is 1.07. Its volume at $300atm$ and $300K$ (When its compressibility factor is 1.4) is \\_\\_\\_\\_ $\\times 10^{-4}dm^3.(Nearest$ integer)"
     answer: "392"
     explanation: "Answer: 392. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-053"
+    topic: "jee/chemistry/physical-chemistry/thermodynamics"
     difficulty: "medium"
     stem: "$A_2 + B_2 \\rightarrow 2AB.\\Delta H_f = -200k.Jmol^{-1}.$ AB, $A_2$ and $B_2$ are diatomic molecules. If the bond enthalpies of $A_2, B_2$ and AB are in the ratio 1 : 0.5 : 1, then the bond enthalpy of $A_2$ is \\_\\_\\_\\_ $k.Jmol^{-1}$ (Nearest integer)"
     answer: "800"
     explanation: "Answer: 800. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-054"
+    topic: "jee/chemistry/physical-chemistry/ionic-equilibrium"
     difficulty: "medium"
     stem: "25.0mL of 0.050M $Ba(NO_3)_2$ is mixed with 25.0mL of 0.020M NaF. $K_{sp}$ of $BaF_2$ is 0.5 $\\times 10^{-6}$ at 298K. The ratio of $[Ba^{2+}] [F^-]^2$ and $K_{sp}$ is \\_\\_\\_\\_."
     answer: "5"
     explanation: "Answer: 5. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-055"
+    topic: "jee/chemistry/physical-chemistry/some-basic-concepts-of-chemistry"
     difficulty: "medium"
     stem: "20mL of calcium hydroxide was consumed when it was reacted with 10mL of unknown solution of $H_2SO_4.$ Also 20mL standard solution of 0.5M HCl containing 2 drops of phenolphthalein was titrated with calcium hydroxide, the mixture showed pink colour when burette displayed the value of 35.5mL whereas the burette showed 25.5mL initially. The concentration of $H_2SO_4$ is \\_\\_\\_\\_ M. (Nearest integer)"
     answer: "1"
     explanation: "Answer: 1. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-056"
+    topic: "jee/chemistry/organic-chemistry/practical-organic-chemistry"
     difficulty: "medium"
     stem: "$KMnO_4$ is titrated with ferrous ammonium sulphate hexahydrate in presence of dilute $H_2SO_4.$ Number of water molecules produced for 2 molecules of $KMnO_4$ is \\_\\_\\_\\_"
     answer: "68"
     explanation: "Answer: 68. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-057"
+    topic: "jee/chemistry/physical-chemistry/solutions"
     difficulty: "medium"
     stem: "Solution of 12g of non-electrolyte (A) prepared by dissolving it in 1000mL of water exerts the same osmotic pressure as that of 0.05M glucose solution at the same temperature. The empirical formula of A is $CH_2O.$ The molecular mass of A is \\_\\_\\_\\_ g. (Nearest integer)"
     answer: "240"
     explanation: "Answer: 240. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-058"
+    topic: "jee/chemistry/physical-chemistry/electrochemistry"
     difficulty: "medium"
     stem: "A metal surface of $100cm^2$ area has to be coated with nickel layer of thickness $0.001mm$. A current of $2A$ was passed through a solution of $Ni(NO_3)_2$ for '$x'$ seconds to coat the desired layer. The value of $x$ is \\_\\_\\_\\_. (Nearest integer)"
     answer: "16"
     explanation: "Answer: 16. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-059"
+    topic: "jee/chemistry/physical-chemistry/chemical-kinetics-and-nuclear-chemistry"
     difficulty: "medium"
     stem: "$t_{87.5}$ is the time required for the reaction to undergo 87.5 completion and $t_{50}$ is the time required for the reaction to undergo 50 completion. The relation between $t_{87.5}$ and $t_{50}$ for a first order reaction is $t_{87.5} = x \\times t_{50}$. The value of $x$ is \\_\\_\\_\\_. (Nearest integer)"
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-060"
+    topic: "jee/chemistry/organic-chemistry/hydrocarbons"
     difficulty: "medium"
     stem: "For the given reaction $$\\begin{array}{c} \\mathrm{CH_3} - \\overset{\\mathrm{CH_3}}{\\underset{\\mathrm{CH_3}}{|}} \\mathrm{C} - \\mathrm{CH} - \\overset{\\mathrm{CH_3}}{\\underset{\\mathrm{H}}{|}} \\mathrm{C} - \\mathrm{CH_3} \\\\ | \\\\ \\mathrm{OH} \\end{array} \\xrightarrow[\\Delta]{\\mathrm{H^+}}$$ The, total number of possible products formed by tertiary carbocation of $A$ is \\_\\_\\_\\_."
     answer: "5"
     explanation: "Answer: 5. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-061"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "Let $s_1, s_2, s_3, \\ldots, s_{10}$ respectively be the sum of 12 terms of $10A.P.s$ whose first terms are $1, 2, 3, \\ldots, 10$ and the common differences are $1, 3, 5, \\ldots, 19$ respectively. Then $\\sum_{i=1}^{10} s_i$ is equal to"
     options:
@@ -543,6 +577,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-062"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "Fractional part of the number $\\frac{4^{2022}}{15}$ is equal to"
     options:
@@ -554,6 +589,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-063"
+    topic: "jee/mathematics/coordinate-geometry/parabola"
     difficulty: "medium"
     stem: "Let $PQ$ be a focal chord of the parabola $y^2 = 36x$ of length 100, making an acute angle with the positive $x$-axis. Let the ordinate of $P$ be positive and $M$ be the point on the line segment $PQ$ such that $PM : MQ = 3 : 1$. Then which of the following points does NOT lie on the line passing through $M$ and perpendicular to the line $PQ$?"
     options:
@@ -565,6 +601,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-064"
+    topic: "jee/mathematics/coordinate-geometry/ellipse"
     difficulty: "medium"
     stem: "Let the tangent and normal at the point $(3\\sqrt{3}, 1)$ on the ellipse $\\frac{x^2}{36} + \\frac{y^2}{4} = 1$ meet the $y$-axis at the points $A$ and $B$ respectively. Let the circle $C$ be drawn taking $AB$ as a diameter and the line $x = 2\\sqrt{5}$ intersect $C$ at the points $P$ and $Q$. If the tangents at the points $P$ and $Q$ on the circle intersect at the point $(\\alpha, \\beta)$, then $\\alpha^2 - \\beta^2$ is equal to"
     options:
@@ -587,6 +624,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-066"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "Let $B = \\begin{bmatrix} 1 & 3 & \\alpha \\\\ 1 & 2 & 3 \\\\ \\alpha & \\alpha & 4 \\end{bmatrix}$, $\\alpha > 2$ be the adjoint of a matrix $A$ and $|A| = 2$. Then $[\\alpha \\ -2\\alpha \\ \\alpha] B \\begin{bmatrix} \\alpha \\\\ -2\\alpha \\\\ \\alpha \\end{bmatrix}$ is equal to"
     options:
@@ -598,6 +636,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-067"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "The number of symmetric matrices of order 3, with all the entries from the set {0,1,2,3,4,5,6,7,8,9} is"
     options:
@@ -609,6 +648,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-068"
+    topic: "jee/mathematics/algebra/matrices-and-determinants"
     difficulty: "medium"
     stem: "For the system of linear equations\n$2x + 4y + 2az = b$\n$x + 2y + 3z = 4$\n$2x + 5y + 2z = 8$\nwhich of the following is NOT correct?"
     options:
@@ -620,6 +660,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-069"
+    topic: "jee/mathematics/calculus/differentiation"
     difficulty: "medium"
     stem: "For the differentiable function $f : \\mathbb{R} - 0 \\to \\mathbb{R}$, let $3f(x) + 2f\\left(\\frac{1}{x}\\right) = \\frac{1}{x} - 10$, then $\\left| f(3) + f'\\left(\\frac{1}{4}\\right) \\right|$ is equal to"
     options:
@@ -631,6 +672,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-070"
+    topic: "jee/mathematics/calculus/functions"
     difficulty: "medium"
     stem: "For $x \\in \\mathbb{R}$, two real valued functions $f(x)$ and $g(x)$ are such that, $g(x) = \\sqrt{x} + 1$ and $f \\circ g(x) = x + 3 - \\sqrt{x}$. Then $f(0)$ is equal to"
     options:
@@ -642,6 +684,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-071"
+    topic: "jee/mathematics/algebra/quadratic-equation-and-inequalities"
     difficulty: "medium"
     stem: "The set of all $a \\in \\mathbb{R}$ for which the equation $x|x - 1| + |x + 2| + a = 0$ has exactly one real root, is"
     options:
@@ -652,29 +695,8 @@ questions:
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2023 (13 Apr, Shift 1)."
 
-  - slug: "jee-main-2023-04-13-s1-072"
-    difficulty: "medium"
-    stem: "$\\max_{0 \\leq$ x $\\leq \\pi} \\left\\{$ x - 2 $\\sin$ x $\\cos$ x + $\\frac{1}{3} \\sin$ 3x $\\right\\}$ ="
-    options:
-      A: "$\\frac{\\pi + 2 - 3\\sqrt{3}}{6}$"
-      B: "$\\pi$"
-      C: "0"
-      D: "$\\frac{5\\pi + 2 + 3\\sqrt{3}}{6}$"
-    answer: "D"
-    explanation: "Answer: (D). From JEE Main 2023 (13 Apr, Shift 1)."
-
-  - slug: "jee-main-2023-04-13-s1-073"
-    difficulty: "medium"
-    stem: "$\\int_0^{\\infty} \\frac{6}{e^{3x} + 6e^{2x} + 11e^x$ + 6} dx ="
-    options:
-      A: "$\\log_e \\left( \\frac{32}{27} \\right)$"
-      B: "$\\log_e \\left( \\frac{512}{81} \\right)$"
-      C: "$\\log_e \\left( \\frac{256}{81} \\right)$"
-      D: "$\\log_e \\left( \\frac{302}{27} \\right)$"
-    answer: "A"
-    explanation: "Answer: (A). From JEE Main 2023 (13 Apr, Shift 1)."
-
   - slug: "jee-main-2023-04-13-s1-074"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "Among (S1): $\\lim_{n\\to\\infty} \\frac{1}{n^2}(2 + 4 + 6 + \\dots$ + 2n) = 1 (S2): $\\lim_{n\\to\\infty} \\frac{1}{n^{16}}(1^{15} + 2^{15} + 3^{15} + \\dots + n^{15}) = \\frac{1}{16}$"
     options:
@@ -686,6 +708,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-075"
+    topic: "jee/mathematics/calculus/area-under-the-curves"
     difficulty: "medium"
     stem: "The area of the region enclosed by the curve $f(x) = \\max(\\sin x, \\cos x)$ for $-\\pi \\leq x \\leq \\pi$ and the $x$-axis is"
     options:
@@ -697,6 +720,7 @@ questions:
     explanation: "Answer: (B). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-076"
+    topic: "jee/mathematics/calculus/differential-equations"
     difficulty: "medium"
     stem: "Let $y = y_1(x)$ and $y = y_2(x)$ be the solution curves the differential equation $\\frac{dy}{dx} = y + 7$ with initial conditions $y_1(0) = 0$ and $y_2(0) = 1$ respectively. Then the curves $y = y_1(x)$ and $y = y_2(x)$ intersect at"
     options:
@@ -708,6 +732,7 @@ questions:
     explanation: "Answer: (A). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-077"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $\\vec{a} = \\hat{i} + 4\\hat{j} + 2\\hat{k}$, $\\vec{b} = 3\\hat{i} - 2\\hat{j} + 7\\hat{k}$ and $\\vec{c} = 2\\hat{i} - \\hat{j} + 4\\hat{k}$. If a vector $\\vec{d}$ satisfies $\\vec{d} \\times \\vec{b} = \\vec{c} \\times \\vec{b}$ and $\\vec{d} \\cdot \\vec{a} = 24$, then $|\\vec{d}|^2$ is equal to"
     options:
@@ -719,6 +744,7 @@ questions:
     explanation: "Answer: (D). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-078"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "The distance of the point $(-1, 2, 3)$ from the plane $\\vec{r} \\cdot (\\hat{i} - 2\\hat{j} + 3\\hat{k}) = 10$ parallel to the line of the shortest distance between the lines $\\vec{r} = (\\hat{i} - \\hat{j}) + \\lambda(2\\hat{i} + \\hat{k})$ and $\\vec{r} = (2\\hat{i} - \\hat{j}) + \\mu(\\hat{i} - \\hat{j} + \\hat{k})$ is"
     options:
@@ -730,6 +756,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-079"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let the equation of plane passing through the line of intersection of the planes $x + 2y + az = 2$ and $x - y + z = 3$ be $5x - 11y + bz = 6a - 1$. For $c \\in \\mathbb{Z}$, if the distance of this plane from the point $(a, -c, c)$ is $\\frac{2}{\\sqrt{a}}$, then $\\frac{a + b}{c}$ is equal to"
     options:
@@ -741,6 +768,7 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-080"
+    topic: "jee/mathematics/algebra/probability"
     difficulty: "medium"
     stem: "A coin is biased so that the head is 3 times as likely to occur as tail. This coin is tossed until a head or three tails occur. If $X$ denotes the number of tosses of the coin, then the mean of $X$ is"
     options:
@@ -752,60 +780,70 @@ questions:
     explanation: "Answer: (C). From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-081"
+    topic: "jee/mathematics/algebra/complex-numbers"
     difficulty: "medium"
     stem: "Let $w = z\\bar{z} + k_1 z + k_2 i \\bar{z} + \\lambda(1+i), k_1, k_2 \\in \\mathbb{R}$ . Let $Re(w) = 0$ be the circle $C$ of radius 1 in the first quadrant touching the line $y = 1$ and the $y\\text{-axis}$. If the curve $Im(w) = 0$ intersects $C$ at $A$ and $B$, then $30(AB)^2$ is equal to ."
     answer: "24"
     explanation: "Answer: 24. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-082"
+    topic: "jee/mathematics/algebra/permutations-and-combinations"
     difficulty: "medium"
     stem: "The number of seven digit positive integers formed using the digits 1, 2, 3 and 4 only and sum of the digits equal to 12 is ."
     answer: "413"
     explanation: "Answer: 413. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-083"
+    topic: "jee/mathematics/algebra/sequences-and-series"
     difficulty: "medium"
     stem: "The sum to 20 terms of the series $2 \\cdot 2^2 - 3^2 + 2 \\cdot 4^2 - 5^2 + 2 \\cdot 6^2 - \\cdots\\cdots$ is equal to ."
     answer: "1310"
     explanation: "Answer: 1310. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-084"
+    topic: "jee/mathematics/algebra/binomial-theorem"
     difficulty: "medium"
     stem: "Let $\\alpha$ be the constant term in the binomial expansion of $\\left(\\sqrt{x}-\\frac{6}{x^{\\frac{3}{2}}}\\right)^n$, $n \\le 15$. If the sum of the coefficients of the remaining terms in the expansion is $649$ and the coefficient of $x^{-n}$ is $\\lambda\\alpha$, then $\\lambda$ is equal to \\_\\_\\_\\_."
     answer: "36"
     explanation: "Answer: 36. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-085"
+    topic: "jee/mathematics/coordinate-geometry/hyperbola"
     difficulty: "medium"
     stem: "Let $m_1$ and $m_2$ be the slopes of the tangents drawn from the point $P(4, 1)$ to the hyperbola $H: \\frac{y^2}{25}-\\frac{x^2}{16}=1$. If $Q$ is the point from which the tangents drawn to $H$ have slopes $|m_1|$ and $|m_2|$ and they make positive intercepts $\\alpha$ and $\\beta$ on the $x$-axis, then $\\frac{(PQ)^2}{\\alpha\\beta}$ is equal to \\_\\_\\_\\_."
     answer: "8"
     explanation: "Answer: 8. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-086"
+    topic: "jee/mathematics/algebra/statistics"
     difficulty: "medium"
     stem: "Let the mean of the data\n\n| $x$ | Frequency ($f$) |\n|---|---|\n| 1 | 4 |\n| 3 | 24 |\n| 5 | 28 |\n| 7 | $\\alpha$ |\n| 9 | 8 |\n\nbe $5$. If $m$ and $\\sigma^2$ are respectively the mean deviation about the mean and the variance of the data, then $\\frac{3\\alpha}{m+\\sigma^2}$ is equal to \\_\\_\\_\\_."
     answer: "8"
     explanation: "Answer: 8. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-087"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "If $S = \\left\\{ x \\in \\mathbb{R} : \\sin^{-1}\\left( \\frac{x + 1}{\\sqrt{x^2 + 2x + 2}} \\right) - \\sin^{-1}\\left( \\frac{x}{\\sqrt{x^2 + 1}} \\right) = \\frac{\\pi}{4} \\right\\}$ then $\\sum_{x \\in S} \\left( \\sin\\left( (x^2 + x + 5) \\frac{\\pi}{2} \\right) - \\cos\\left( (x^2 + x + 5) \\pi \\right) \\right)$ is equal to \\_\\_\\_\\_."
     answer: "4"
     explanation: "Answer: 4. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-088"
+    topic: "jee/mathematics/calculus/definite-integration"
     difficulty: "medium"
     stem: "Let for $x \\in \\mathbb{R}$, $S_0(x) = x$, $S_k(x) = C_k x + k \\int_0^x S_{k-1}(t) dt$ where $C_0 = 1$, $C_k = 1 - \\int_0^1 S_{k-1}(x) dx$, $k = 1, 2, 3, \\ldots$. Then $S_2(3) + 6 C_3$ is equal to \\_\\_\\_\\_."
     answer: "18"
     explanation: "Answer: 18. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-089"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let $\\vec{a} = 3 \\hat{i} + \\hat{j} - \\hat{k}$ and $\\vec{c} = 2 \\hat{i} - 3 \\hat{j} + 3 \\hat{k}$. If $\\vec{b}$ is a vector such that $\\vec{a} = \\vec{b} \\times \\vec{c}$ and $|\\vec{b}|^2 = 50$, then $\\left| 72 - \\vec{b} + \\vec{c} \\right|^2$ is equal to \\_\\_\\_\\_."
     answer: "66"
     explanation: "Answer: 66. From JEE Main 2023 (13 Apr, Shift 1)."
 
   - slug: "jee-main-2023-04-13-s1-090"
+    topic: "jee/mathematics/algebra/3d-geometry"
     difficulty: "medium"
     stem: "Let the image of the point $\\left( \\frac{5}{3}, \\frac{5}{3}, \\frac{8}{3} \\right)$ in the plane $x - 2y + z - 2 = 0$ be $P$. If the distance of the point $Q(6, -2, \\alpha)$, $\\alpha > 0$, from $P$ is 13, then $\\alpha$ is equal to \\_\\_\\_\\_."
     answer: "15"
