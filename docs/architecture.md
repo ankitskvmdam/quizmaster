@@ -102,6 +102,19 @@ reason in the paper's `source`, questions it can't show faithfully; `scripts/pap
 that still won't render, for `--skip`. JEE Main marking is +4 / −1 for every question
 (`content/exams/jee-main/exam.yaml`).
 
+`scripts/papers-batch.py` imports every paper folder at once, naming each paper from its folder
+(`JEE-Main-2024-27-Jan-Shift-1-…` → `2024/2024-01-27-s1.yaml`). The run that matters:
+
+    IMAGEKIT_URL_ENDPOINT=… python -I scripts/papers-batch.py <question-papers> --no-upload --overwrite
+    npx tsx scripts/paper-render-check.tsx --json resources/jee-main/paper-skips.json content/exams/jee-main
+    IMAGEKIT_URL_ENDPOINT=… python -I scripts/papers-batch.py <question-papers> --overwrite --skips resources/jee-main/paper-skips.json
+
+Before wrapping maths the importer also turns fill-in blanks (`$____$`) into text, drops `\(`/`\[` delimiters
+inside `$…$`, and treats any `\n` that is not a KaTeX command (`\nu`, `\neq`, …) as a line break. A question whose
+answer key is two options (a dropped or bonus question) is left out. `\ce{…}` renders through KaTeX's mhchem
+extension, which needs one KaTeX in `node_modules` (`overrides` in `package.json`); `\chemfig` and TikZ can't
+render, so those questions are left out. The Tests page for an exam shows one year at a time (`?year=`).
+
 `scripts/jee-classify-papers.py` tags each paper question with a JEE chapter (`topic: jee/<subject>/<group>/<chapter>`),
 so it also joins that chapter's practice. A question that is also in the dataset (best same-year match) takes its
 chapter, and the dataset copy is listed in `resources/jee-main/paper-matches.json`; `jee-practice.py

@@ -91,11 +91,45 @@ MATHY_WORD = re.compile(r"\S*(?:\\[A-Za-z]+|[_^]\{?[\w\-+]+\}?)\S*")
 MATH_JOINER = re.compile(r"^[=<>+\-*/×]$|^\d+(?:\.\d+)?$")
 
 
+# Control sequences that start with "n". Any other "\n" is an escaped line break ("\nwhere", "\nThe", "\n2").
+N_COMMANDS = ("e|eq|u|abla|ot|otin|i|leq|geq|less|gtr|ewline|olimits|mid|parallel|sim|cong|subseteq|supseteq|exists|"
+              "atural|earrow|warrow|eg|Rightarrow|Leftarrow|rightarrow|leftarrow|leftrightarrow|vdash|prec|succ|"
+              "geqslant|leqslant|ormalsize")
+LINE_BREAK = re.compile(rf"\\n(?!(?:{N_COMMANDS})(?![A-Za-z]))")
+BLANK = re.compile(r"\$\s*\\?_(?:\s*\\?_)*\s*([.,]?)\s*\$")
+DELIMITER = re.compile(r"\\[()\[\]]")
+BLANK_RUN = re.compile(r"(?:\\?_\s*){2,}")
+BLANK_MARK = "\x00"  # a fill-in blank, kept out of the maths wrapping; written as \_\_\_\_ at the end
+MATHY = re.compile(r"[\\^_{}=<>+\-*/0-9]")
+
+
+def normalize(text: str) -> str:
+    """Before wrapping: blanks written as maths ($____$), escaped line breaks, \\( \\) and \\[ \\] delimiters (made $
+    outside maths, dropped inside it), and a few commands KaTeX lacks."""
+    text = BLANK.sub(lambda m: f" {BLANK_MARK}{m.group(1)} ", text)
+    text = text.replace("\\textdegree", "^\\circ").replace("\\-", "")
+    text = re.sub(r"\\mu(?=[A-Z])", r"\\mu ", text)
+    out = []
+    for i, part in enumerate(MATH_SEGMENT.split(text)):
+        if i % 2:
+            fence = "$$" if part.startswith("$$") else "$"
+            inner = DELIMITER.sub(" ", LINE_BREAK.sub(" ", part[len(fence):-len(fence)]))
+            # A blank inside maths ($____m.$, $x = ____$): the blank goes out as text, the rest stays maths.
+            bits = BLANK_RUN.split(inner)
+            if len(bits) > 1:
+                out.append(f" {BLANK_MARK} ".join(f"{fence}{b.strip()}{fence}" if MATHY.search(b) else b.strip() for b in bits))
+                continue
+            out.append(f"{fence}{inner}{fence}")
+        else:
+            out.append(BLANK_RUN.sub(f" {BLANK_MARK} ", DELIMITER.sub("$", LINE_BREAK.sub("\n", part))))
+    return "".join(out)
+
+
 def repair_latex(text: str, whole: bool = False) -> str:
-    """Fix two pdf2quiz slips: a literal "\\n" before a capital letter or digit (a line break that was escaped), and
+    """Fix pdf2quiz slips (see normalize), and
     LaTeX written without $…$. An option made only of LaTeX is wrapped whole; in a sentence, each run of mathy words
     (with the operators and numbers between them) is wrapped on its own. Text already inside $…$ is left alone."""
-    text = re.sub(r"\\n(?=[A-Z0-9(\s]|$)", "\n", text)
+    text = normalize(text)
     parts = MATH_SEGMENT.split(text)
     out = []
     for i, part in enumerate(parts):
@@ -127,7 +161,11 @@ def repair_latex(text: str, whole: bool = False) -> str:
                 pieces.append(tok)
         flush()
         out.append("".join(pieces))
-    return "".join(out)
+    text = "".join(out)
+    if BLANK_MARK not in text:
+        return text
+    text = re.sub(f" *{BLANK_MARK} *", r" \\_\\_\\_\\_ ", text)
+    return re.sub(r"(\\_) +([.,;:)])", r"\1\2", text).replace("  ", " ").strip()
 
 
 def figure_owner(label: str) -> str:
@@ -195,12 +233,14 @@ def main():
             options[o["key"]] = " ".join([repair_latex(o["text"].strip(), whole=True), *figs.get(o["key"], [])]).strip()
         if options:
             answer = str(q["answer"]).strip()
-            if answer not in options:
-                sys.exit(f"Q{q['num']}: answer {answer} is not an option")
+            if answer not in options:  # two keys (a dropped or bonus question), or a misread key
+                left_out.append((q["num"], f"its answer key entry ({answer}) is not one option"))
+                continue
         else:
             answer = canonical_number(str(q["answer"]))
             if answer is None:
-                sys.exit(f"Q{q['num']}: numerical answer {q['answer']!r} is not a number")
+                left_out.append((q["num"], "its answer key entry is not a plain number"))
+                continue
         item = {
             "slug": f"{a.prefix}-{q['num']:03d}",
             "difficulty": "medium",

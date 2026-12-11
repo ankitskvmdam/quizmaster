@@ -72,7 +72,16 @@ export async function getExam(slug: string): Promise<{ slug: string; name: strin
 }
 
 /** One exam and its published papers, newest year first (then by date), with the caller's best score on each. */
-export async function getExamPapers(slug: string): Promise<{ exam: ExamCard; papers: (TestRow & { year: number })[] } | null> {
+export type PaperYear = { year: number; count: number }
+
+/**
+ * An exam's previous-year papers, one year at a time (JEE Main has 20 or more papers a year): the papers of `year`
+ * (the newest year when it is missing or has no papers) and every year with its paper count, for the year pager.
+ */
+export async function getExamPapers(
+  slug: string,
+  year?: number,
+): Promise<{ exam: ExamCard; years: PaperYear[]; year: number | null; papers: (TestRow & { year: number })[] } | null> {
   const [supabase, lang] = await Promise.all([createClient(), getContentLang()])
   const { data: exam, error } = await supabase.from('exams').select('slug, name, name_hi, description, description_hi').eq('slug', slug).maybeSingle()
   if (error) fail('exam', error)
@@ -87,8 +96,13 @@ export async function getExamPapers(slug: string): Promise<{ exam: ExamCard; pap
     .order('paper_date', { ascending: false })
     .order('paper_label')
   if (tErr) fail('papers', tErr)
-  const best = await bestScores(supabase, data.map((t) => t.id))
-  const papers = data.map((t) => {
+  const counts = new Map<number, number>()
+  for (const t of data) counts.set(t.year ?? 0, (counts.get(t.year ?? 0) ?? 0) + 1)
+  const years = [...counts].map(([y, count]) => ({ year: y, count })).sort((a, b) => b.year - a.year)
+  const shown = year !== undefined && counts.has(year) ? year : (years[0]?.year ?? null)
+  const rows = data.filter((t) => (t.year ?? 0) === shown)
+  const best = await bestScores(supabase, rows.map((t) => t.id))
+  const papers = rows.map((t) => {
     const questionCount = t.test_questions[0]?.count ?? 0
     return {
       id: t.id,
@@ -103,19 +117,20 @@ export async function getExamPapers(slug: string): Promise<{ exam: ExamCard; pap
       bestScore: best.get(t.id) ?? null,
       isCurrentAffairs: false,
       // SSC labels already start with the day ("26 Mar, Shift 1"): don't repeat it after the full date.
-      subtitle: [t.paper_date ? dateLabel(t.paper_date) : null, (t.paper_label ?? '').replace(/^d{1,2} w{3},s*/, '')].filter(Boolean).join(' · '),
+      subtitle: [t.paper_date ? dateLabel(t.paper_date) : null, (t.paper_label ?? '').replace(/^\d{1,2} \w{3},\s*/, '')].filter(Boolean).join(' · '),
     }
   })
-  const years = papers.map((p) => p.year)
   return {
     exam: {
       slug: exam.slug,
       name: pick(lang, exam.name, exam.name_hi),
       description: pick(lang, exam.description, exam.description_hi),
-      paperCount: papers.length,
-      firstYear: years.length ? Math.min(...years) : null,
-      lastYear: years.length ? Math.max(...years) : null,
+      paperCount: data.length,
+      firstYear: years.length ? years[years.length - 1].year : null,
+      lastYear: years.length ? years[0].year : null,
     },
+    years,
+    year: shown,
     papers,
   }
 }

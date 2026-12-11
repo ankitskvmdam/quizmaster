@@ -2,6 +2,8 @@ import ReactMarkdown, { type Components } from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import remarkMath from 'remark-math'
 import rehypeKatex from 'rehype-katex'
+// \ce{…} chemical formulas and equations (JEE chemistry). Registers on the one katex instance (package.json overrides).
+import 'katex/contrib/mhchem'
 import type { Element, ElementContent } from 'hast'
 import { textLang, type ContentLang } from '@/lib/lang'
 import { cn } from '@/lib/utils'
