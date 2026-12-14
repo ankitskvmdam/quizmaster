@@ -2,8 +2,20 @@ slug: "2021-03-18-s2"
 title: "JEE Main 2021 (18 Mar, Shift 2)"
 date: "2021-03-18"
 label: "18 Mar, Shift 2"
-source: "AcadXL PDF of the JEE Main 2021 paper, 18 Mar Shift 2, with its answer key. Left out: Q1 (its figures are missing from the source), Q36 (its formula did not convert cleanly)."
+source: "AcadXL PDF of the JEE Main 2021 paper, 18 Mar Shift 2, with its answer key. Left out: Q36 (its formula did not convert cleanly), Q51 (its formula did not convert cleanly)."
 questions:
+  - slug: "jee-main-2021-03-18-s2-001"
+    topic: "jee/physics/mechanics/motion-in-a-straight-line"
+    difficulty: "medium"
+    stem: "The velocity-displacement graph of a particle is shown in the figure. The acceleration-displacement graph of the same particle is represented by :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p1_q1_1-c4f7c508.png)"
+    options:
+      A: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p1_q1_2-29b62408.png)"
+      B: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p1_q1_3-bc823376.png)"
+      C: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p1_q1_4-2b65d0ce.png)"
+      D: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p1_q1_5-694fd140.png)"
+    answer: "C"
+    explanation: "Answer: (C). From JEE Main 2021 (18 Mar, Shift 2)."
+
   - slug: "jee-main-2021-03-18-s2-002"
     topic: "jee/physics/mechanics/gravitation"
     difficulty: "medium"
@@ -21,10 +33,10 @@ questions:
     difficulty: "medium"
     stem: "A particle of mass m moves in a circular orbit under the central potential field, U(r) = $\\frac{-C}{r},$ where C is a positive constant. The correct radius - velocity graph of the particle's motion is :"
     options:
-      A: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p2_q2_1.png)"
-      B: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p2_q2_2.png)"
-      C: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p2_q2_3.png)"
-      D: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p2_q2_4.png)"
+      A: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p2_q2_1-5a7873bf.png)"
+      B: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p2_q2_2-7474ecc9.png)"
+      C: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p2_q2_3-4e679f4b.png)"
+      D: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p2_q2_4-ab7c3f86.png)"
     answer: "A"
     explanation: "Answer: (A). From JEE Main 2021 (18 Mar, Shift 2)."
 
@@ -43,7 +55,7 @@ questions:
   - slug: "jee-main-2021-03-18-s2-005"
     topic: "jee/physics/mechanics/rotational-motion"
     difficulty: "medium"
-    stem: "A solid cylinder of mass $m$ is wrapped with an inextensible light string and, is placed on a rough inclined plane as shown in the figure. The frictional force acting between the cylinder and the inclined plane is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p3_q1_1.png)"
+    stem: "A solid cylinder of mass $m$ is wrapped with an inextensible light string and, is placed on a rough inclined plane as shown in the figure. The frictional force acting between the cylinder and the inclined plane is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p3_q1_1-ccb2df3d.png)"
     options:
       A: "$\\frac{7}{2}mg$"
       B: "$5mg$"
@@ -187,7 +199,7 @@ questions:
   - slug: "jee-main-2021-03-18-s2-017"
     topic: "jee/physics/optics/geometrical-optics"
     difficulty: "medium"
-    stem: "Three rays of light, namely red (R), green (G) and blue (B) are incident on the face PQ of a right angled prism PQR as shown in figure.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p7_q2_1.png)"
+    stem: "Three rays of light, namely red (R), green (G) and blue (B) are incident on the face PQ of a right angled prism PQR as shown in figure.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p7_q2_1-9145a710.png)"
     options:
       A: "green"
       B: "red"
@@ -242,7 +254,7 @@ questions:
   - slug: "jee-main-2021-03-18-s2-022"
     topic: "jee/physics/mechanics/center-of-mass"
     difficulty: "medium"
-    stem: "The projectile motion of a particle of mass 5g is shown in the figure. The initial velocity of the particle is $5\\sqrt{2}ms^{-1}$ and the air resistance is assumed to be negligible. The magnitude of the change in momentum between the points A and B is $x \\times 10^{-2}kgms^{-1}$. The value of x, to the nearest integer, is .\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p9_q1_1.png)"
+    stem: "The projectile motion of a particle of mass 5g is shown in the figure. The initial velocity of the particle is $5\\sqrt{2}ms^{-1}$ and the air resistance is assumed to be negligible. The magnitude of the change in momentum between the points A and B is $x \\times 10^{-2}kgms^{-1}$. The value of x, to the nearest integer, is .\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p9_q1_1-4dbbdec3.png)"
     answer: "5"
     explanation: "Answer: 5. From JEE Main 2021 (18 Mar, Shift 2)."
 
@@ -256,7 +268,7 @@ questions:
   - slug: "jee-main-2021-03-18-s2-024"
     topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
-    stem: "Consider a water tank as shown in the figure. It's cross-sectional area is $0.4m^{2}$. The tank has an opening B near the bottom whose cross-section area is $1cm^{2}$. A load of $24kg$ is applied on the water at the top when the height of the water level is $40cm$ above the bottom, the velocity of water coming out the opening B is $vms^{-1}$. The value of v, to the nearest integer, is .[Take the value of g to be $10ms^{-2}$]\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p9_q3_1.png)"
+    stem: "Consider a water tank as shown in the figure. It's cross-sectional area is $0.4m^{2}$. The tank has an opening B near the bottom whose cross-section area is $1cm^{2}$. A load of $24kg$ is applied on the water at the top when the height of the water level is $40cm$ above the bottom, the velocity of water coming out the opening B is $vms^{-1}$. The value of v, to the nearest integer, is .[Take the value of g to be $10ms^{-2}$]\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p9_q3_1-ddc8a89c.png)"
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2021 (18 Mar, Shift 2)."
 
@@ -284,14 +296,14 @@ questions:
   - slug: "jee-main-2021-03-18-s2-028"
     topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
-    stem: "Consider a 72cm long wire AB as shown in the figure. The galvanometer jockey is placed at P on AB at a distance xcm from A. The galvanometer shows zero deflection.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p11_q1_1.png)"
+    stem: "Consider a 72cm long wire AB as shown in the figure. The galvanometer jockey is placed at P on AB at a distance xcm from A. The galvanometer shows zero deflection.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p11_q1_1-40df2d46.png)"
     answer: "48"
     explanation: "Answer: 48. From JEE Main 2021 (18 Mar, Shift 2)."
 
   - slug: "jee-main-2021-03-18-s2-029"
     topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
-    stem: "The typical output characteristics curve for a transistor working in the common-emitter configuration is shown in the figure.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p11_q2_1.png)"
+    stem: "The typical output characteristics curve for a transistor working in the common-emitter configuration is shown in the figure.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p11_q2_1-398e699b.png)"
     answer: "200"
     explanation: "Answer: 200. From JEE Main 2021 (18 Mar, Shift 2)."
 
@@ -376,7 +388,7 @@ questions:
   - slug: "jee-main-2021-03-18-s2-038"
     topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
-    stem: "Consider the given reaction, percentage yield of :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p15_q1_1.png)"
+    stem: "Consider the given reaction, percentage yield of :\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p15_q1_1-87b58cf8.png)"
     options:
       A: "C > A > B"
       B: "B > C > A"
@@ -462,10 +474,10 @@ questions:
     difficulty: "medium"
     stem: "Main Products formed during a reaction of 1-methoxy naphthalene with hydroiodic acid are:"
     options:
-      A: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p17_q2_1.png)"
-      B: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p17_q2_2.png)"
-      C: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p17_q2_3.png)"
-      D: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p17_q2_4.png)"
+      A: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p17_q2_1-a0bb3767.png)"
+      B: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p17_q2_2-1d41de2a.png)"
+      C: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p17_q2_3-e2dcce43.png)"
+      D: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2021-03-18-s2/p17_q2_4-9494c89f.png)"
     answer: "B"
     explanation: "Answer: (B). From JEE Main 2021 (18 Mar, Shift 2)."
 
@@ -528,13 +540,6 @@ questions:
       D: "(a) - (ii), (b) - (iv), (c) - (i), (d) - (iii)"
     answer: "C"
     explanation: "Answer: (C). From JEE Main 2021 (18 Mar, Shift 2)."
-
-  - slug: "jee-main-2021-03-18-s2-051"
-    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
-    difficulty: "medium"
-    stem: "$\\ce{COOH}$\n\n$\\ce{Br2} \\xrightarrow{\\ce{FeBr3}} $ \n\n$\\ce{COOH}$\n\n+ HBr"
-    answer: "78"
-    explanation: "Answer: 78. From JEE Main 2021 (18 Mar, Shift 2)."
 
   - slug: "jee-main-2021-03-18-s2-052"
     topic: "jee/chemistry/inorganic-chemistry/chemical-bonding-and-molecular-structure"

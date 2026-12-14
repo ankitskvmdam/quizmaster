@@ -50,11 +50,17 @@ def canonical_number(s: str) -> str | None:
     return f"-{body}" if m.group(1) == "-" and body != "0" else body
 
 
+def served_name(path: Path) -> str:
+    """p5_q1_1-<8 hex of its content>.png: a re-cropped figure gets a new name, so no cache serves the old one."""
+    import hashlib
+    return f"{path.stem}-{hashlib.sha1(path.read_bytes()).hexdigest()[:8]}{path.suffix}"
+
+
 def upload_file(path: Path, folder: str, auth: str) -> str:
     data = base64.b64encode(path.read_bytes()).decode()
     body, ctype = up.multipart({
         "file": data,
-        "fileName": path.name,
+        "fileName": served_name(path),
         "folder": folder,
         "useUniqueFileName": "false",
         "overwriteFile": "true",
@@ -224,7 +230,7 @@ def main():
             continue
         figs: dict[str, list[str]] = {}
         for img, owner in zip(files, owners):
-            url = f"{endpoint}{ik_folder}/{img.name}" if a.no_upload else upload_file(img, ik_folder, auth)
+            url = f"{endpoint}{ik_folder}/{served_name(img)}" if a.no_upload else upload_file(img, ik_folder, auth)
             uploaded += 0 if a.no_upload else 1
             figs.setdefault(owner, []).append(f"![figure]({url})")
         stem = "\n\n".join([repair_latex(q["text"].strip()), *figs.get("question", [])]).strip()

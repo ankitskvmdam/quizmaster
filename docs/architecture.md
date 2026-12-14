@@ -115,6 +115,13 @@ answer key is two options (a dropped or bonus question) is left out. `\ce{…}` 
 extension, which needs one KaTeX in `node_modules` (`overrides` in `package.json`); `\chemfig` and TikZ can't
 render, so those questions are left out. The Tests page for an exam shows one year at a time (`?year=`).
 
+Figure crops come from the boxes pdf2quiz's model gives. The local model (`box_scale` 1000) sometimes guesses them
+(four picture options in one row when the page has a 2×2 grid, boxes past 1000): flag such pages (`problems` in
+the page JSON) and run pdf2quiz's `fix_flagged.py` with a Python that has `pymupdf` (`py -3.10`), which has Claude
+re-read only those pages (about $0.03 a page), then re-import the paper. Paper figures are uploaded as
+`<name>-<8 hex of content>.png`, so a re-cropped figure gets a new URL and the year-long CDN cache never serves the
+old crop.
+
 `scripts/jee-classify-papers.py` tags each paper question with a JEE chapter (`topic: jee/<subject>/<group>/<chapter>`),
 so it also joins that chapter's practice. A question that is also in the dataset (best same-year match) takes its
 chapter, and the dataset copy is listed in `resources/jee-main/paper-matches.json`; `jee-practice.py

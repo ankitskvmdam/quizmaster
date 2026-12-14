@@ -2,7 +2,7 @@ slug: "2024-01-31-s2"
 title: "JEE Main 2024 (31 Jan, Shift 2)"
 date: "2024-01-31"
 label: "31 Jan, Shift 2"
-source: "AcadXL PDF of the JEE Main 2024 paper, 31 Jan Shift 2, with its answer key. Left out: Q11 (missing from the source), Q24 (its formula did not convert cleanly), Q39 (its figures are missing from the source), Q42 (its picture options could not be separated), Q48 (its formula did not convert cleanly), Q86 (its formula did not convert cleanly)."
+source: "AcadXL PDF of the JEE Main 2024 paper, 31 Jan Shift 2, with its answer key. Left out: Q11 (missing from the source), Q24 (its formula did not convert cleanly), Q42 (its picture options could not be separated), Q48 (its formula did not convert cleanly), Q86 (its formula did not convert cleanly)."
 questions:
   - slug: "jee-main-2024-01-31-s2-001"
     topic: "jee/physics/mechanics/vector-algebra"
@@ -31,7 +31,7 @@ questions:
   - slug: "jee-main-2024-01-31-s2-003"
     topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
-    stem: "A block of mass $5kg$ is placed on a rough inclined surface as shown in the figure. If $\\vec{F}_1$ is the force required to just move the block up the inclined plane and $\\vec{F}_2$ is the force required to just prevent the block from sliding down, then the value of $|\\vec{F}_1| - |\\vec{F}_2|$ is: [Use $g = 10ms^{-2}$]\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p2_q1_1.png)"
+    stem: "A block of mass $5kg$ is placed on a rough inclined surface as shown in the figure. If $\\vec{F}_1$ is the force required to just move the block up the inclined plane and $\\vec{F}_2$ is the force required to just prevent the block from sliding down, then the value of $|\\vec{F}_1| - |\\vec{F}_2|$ is: [Use $g = 10ms^{-2}$]\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p2_q1_1-de03d0e3.png)"
     options:
       A: "$25\\sqrt{3}N$"
       B: "$5\\sqrt{3}N$"
@@ -43,7 +43,7 @@ questions:
   - slug: "jee-main-2024-01-31-s2-004"
     topic: "jee/physics/mechanics/laws-of-motion"
     difficulty: "medium"
-    stem: "A light string passing over a smooth light fixed pulley connects two blocks of masses $m_1$ and $m_2$. If the acceleration of the system is $\\frac{g}{8}$, then the ratio of masses is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p2_q2_1.png)"
+    stem: "A light string passing over a smooth light fixed pulley connects two blocks of masses $m_1$ and $m_2$. If the acceleration of the system is $\\frac{g}{8}$, then the ratio of masses is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p2_q2_1-de03d0e3.png)"
     options:
       A: "$\\frac{9}{7}$"
       B: "$\\frac{8}{1}$"
@@ -211,7 +211,7 @@ questions:
   - slug: "jee-main-2024-01-31-s2-019"
     topic: "jee/physics/modern-physics/electronic-devices"
     difficulty: "medium"
-    stem: "The output of the given circuit diagram is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p7_q2_1.png)"
+    stem: "The output of the given circuit diagram is\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p7_q2_1-be4589af.png)"
     options:
       A: "$\\begin{array}{c|c|c} A & B & Y \\\\ \\hline 0 & 0 & 0 \\\\ 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 1 & 1 & 1 \\end{array}$"
       B: "$\\begin{array}{c|c|c} A & B & Y \\\\ \\hline 0 & 0 & 0 \\\\ 1 & 0 & 1 \\\\ 0 & 1 & 1 \\\\ 1 & 1 & 0 \\end{array}$"
@@ -249,21 +249,21 @@ questions:
   - slug: "jee-main-2024-01-31-s2-023"
     topic: "jee/physics/mechanics/properties-of-matter"
     difficulty: "medium"
-    stem: "Two blocks of mass 2kg and 4kg are connected by a metal wire going over a smooth pulley as shown in figure. The radius of wire is 4.0 $\\times 10^{-5}m$ and Young's modulus of the metal is 2.0 $\\times 10^{11}Nm^{-2}.$ The longitudinal strain developed in the wire is $\\frac{1}{\\alpha\\pi}.$ The value of $\\alpha$ is \\_\\_\\_\\_. [Use g = $10ms^{-2}]$\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p9_q1_1.png)"
+    stem: "Two blocks of mass 2kg and 4kg are connected by a metal wire going over a smooth pulley as shown in figure. The radius of wire is 4.0 $\\times 10^{-5}m$ and Young's modulus of the metal is 2.0 $\\times 10^{11}Nm^{-2}.$ The longitudinal strain developed in the wire is $\\frac{1}{\\alpha\\pi}.$ The value of $\\alpha$ is \\_\\_\\_\\_. [Use g = $10ms^{-2}]$\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p9_q1_1-d9f74523.png)"
     answer: "12"
     explanation: "Answer: 12. From JEE Main 2024 (31 Jan, Shift 2)."
 
   - slug: "jee-main-2024-01-31-s2-025"
     topic: "jee/physics/electricity/electrostatics"
     difficulty: "medium"
-    stem: "The distance between charges +q and -q is 2l and between +2q and -2q is 4l. The electrostatic potential at point P at a distance r from centre O is $-\\alpha \\left[\\frac{ql}{r^2}\\right] \\times 10^9 V$, where the value of $\\alpha$ is \\_\\_\\_\\_.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p10_q1_1.png)"
+    stem: "The distance between charges +q and -q is 2l and between +2q and -2q is 4l. The electrostatic potential at point P at a distance r from centre O is $-\\alpha \\left[\\frac{ql}{r^2}\\right] \\times 10^9 V$, where the value of $\\alpha$ is \\_\\_\\_\\_.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p10_q1_1-beed2cfb.png)"
     answer: "27"
     explanation: "Answer: 27. From JEE Main 2024 (31 Jan, Shift 2)."
 
   - slug: "jee-main-2024-01-31-s2-026"
     topic: "jee/physics/electricity/current-electricity"
     difficulty: "medium"
-    stem: "In the following circuit, the battery has an emf of $2V$ and an internal resistance of $\\frac{2}{3} \\Omega$. The power consumption in the entire circuit is \\_\\_\\_\\_ W.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p10_q2_1.png)"
+    stem: "In the following circuit, the battery has an emf of $2V$ and an internal resistance of $\\frac{2}{3} \\Omega$. The power consumption in the entire circuit is \\_\\_\\_\\_ W.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p10_q2_1-f5dfdbd9.png)"
     answer: "3"
     explanation: "Answer: 3. From JEE Main 2024 (31 Jan, Shift 2)."
 
@@ -370,7 +370,7 @@ questions:
   - slug: "jee-main-2024-01-31-s2-037"
     topic: "jee/chemistry/inorganic-chemistry/p-block-elements"
     difficulty: "medium"
-    stem: "Given below are two statements: Statement I: Group 13 trivalent halides get easily hydrolysed by water due to their covalent nature. Statement II: $AlCl_3$ upon hydrolysis in acidified aqueous solution forms octahedral $[Al(H_2O)_6]^{3+}$ ion."
+    stem: "Given below are two statements:\nStatement I: Group $13$ trivalent halides get easily hydrolysed by water due to their covalent nature.\nStatement II: $AlCl_3$ upon hydrolysis in acidified aqueous solution forms octahedral $[Al(H_2O)_6]^{3+}$ ion.\nIn the light of the above statements, choose the correct answer from the options given below:"
     options:
       A: "Statement I is true but statement II is false"
       B: "Statement I is false but statement II is true"
@@ -391,10 +391,22 @@ questions:
     answer: "D"
     explanation: "Answer: (D). From JEE Main 2024 (31 Jan, Shift 2)."
 
+  - slug: "jee-main-2024-01-31-s2-039"
+    topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
+    difficulty: "medium"
+    stem: "Identify structure of $2,3$-dibromo-$1$-phenylpentane."
+    options:
+      A: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p14_q3_1-3300318d.png)"
+      B: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p14_q3_2-4e4c5621.png)"
+      C: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p14_q3_3-3300318d.png)"
+      D: "![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p14_q3_4-4e4c5621.png)"
+    answer: "C"
+    explanation: "Answer: (C). From JEE Main 2024 (31 Jan, Shift 2)."
+
   - slug: "jee-main-2024-01-31-s2-040"
     topic: "jee/chemistry/organic-chemistry/compounds-containing-nitrogen"
     difficulty: "medium"
-    stem: "Identify A and B in the following reaction sequence.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p15_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p15_q1_2.png)"
+    stem: "Identify A and B in the following reaction sequence.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p15_q1_1-9db964c2.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p15_q1_2-1648dc63.png)"
     options:
       A: "$$\\begin{array}{c} \\text{A = } \\\\ \\text{Br} \\\\\\text{NO}_2 \\\\\\text{NO}_2 \\\\\\text{NO}_2 \\end{array}$$ $$\\begin{array}{c} \\text{B = } \\\\ \\text{Br} \\\\\\text{OH} \\\\\\text{NO}_2 \\end{array}$$"
       B: "$$\\begin{array}{c} \\text{A = } \\\\ \\text{Br} \\\\\\text{NO}_2 \\end{array}$$ $$\\begin{array}{c} \\text{B = } \\\\ \\text{Br} \\\\\\text{OH} \\\\\\text{NO}_2 \\end{array}$$"
@@ -406,7 +418,7 @@ questions:
   - slug: "jee-main-2024-01-31-s2-041"
     topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
-    stem: "Major product of the following reaction is: $\\begin{array}{c} \\text{ } \\\\ \\text{CH}_3 \\\\\\end{array} \\xrightarrow{D-Cl} ?$\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p16_q1_1.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p16_q1_2.png)"
+    stem: "Major product of the following reaction is: $\\begin{array}{c} \\text{ } \\\\ \\text{CH}_3 \\\\\\end{array} \\xrightarrow{D-Cl} ?$\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p16_q1_1-a4ba652d.png)\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p16_q1_2-c300a254.png)"
     options:
       A: "$\\begin{array}{c} \\text{ } \\\\ \\text{H} \\\\ \\text{CH}_3 \\\\\\end{array}$"
       B: "$\\begin{array}{c} \\text{ } \\\\ \\text{Cl} \\\\ \\text{CH}_3 \\\\\\end{array}$"
@@ -454,7 +466,7 @@ questions:
   - slug: "jee-main-2024-01-31-s2-046"
     topic: "jee/chemistry/organic-chemistry/basics-of-organic-chemistry"
     difficulty: "medium"
-    stem: "The correct order of reactivity in electrophilic substitution reaction of the following compounds is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p18_q1_1.png)"
+    stem: "The correct order of reactivity in electrophilic substitution reaction of the following compounds is:\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p18_q1_1-cf639ae4.png)"
     options:
       A: "B > C > A > D"
       B: "D > C > B > A"
@@ -466,7 +478,7 @@ questions:
   - slug: "jee-main-2024-01-31-s2-047"
     topic: "jee/chemistry/organic-chemistry/aldehydes-ketones-and-carboxylic-acids"
     difficulty: "medium"
-    stem: "Identify the name reaction.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p18_q2_1.png)"
+    stem: "Identify the name reaction.\n\n![figure](https://ik.imagekit.io/f501kfvtu/exams/jee-main/2024-01-31-s2/p18_q2_1-6a1dc771.png)"
     options:
       A: "Stephen reaction"
       B: "Etard reaction"
